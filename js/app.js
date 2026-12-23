@@ -1,6 +1,6 @@
 // ── ThinkHere — Free Tier: WebLLM Chat ──
 
-import * as webllm from "https://esm.run/@mlc-ai/web-llm";
+import * as webllm from "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/+esm";
 import { marked } from "https://esm.run/marked";
 
 // ── The single model for the free tier ──
