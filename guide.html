@@ -8,7 +8,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Mono:wght@300;400;500&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=7b4dbd43feda">
+  <link rel="stylesheet" href="css/style.css?v=60993b1a46a9">
   <style>
     /* Specific page style overrides */
     .page-wrap {
@@ -666,10 +666,11 @@
             layers. Mini uses rank 16 and Compact uses rank 8. We packaged those updates with calibrated 4-bit text weights and
             a 16-bit vision encoder in ONNX. Only the student runs in your browser. No teacher or extra adapter download is needed.</p>
           <h3>What to expect</h3>
-          <p class="body">On 58 separate checks, Mini passed 23 and Compact passed 29. They passed 7 and 8 of the 8 image
-            questions respectively. Both missed all 8 arithmetic questions and struggled to predict code output.
-            Verify calculations and run code before relying on it. These small tests describe the tasks we tried.
-            The model cards give the full results, training details and source versions.</p>
+          <p class="body">The Hugging Face model cards report 23 of 58 checks passed for Mini and 29 for Compact.
+            We repeated those checks in a pre-release build of the ThinkHere app using Transformers.js 4.3.2.
+            Mini passed 24 and Compact passed 29. In this run, both answered all eight image questions correctly
+            and missed all eight arithmetic questions. Both struggled to predict code output.
+            Verify calculations and run code independently. These results cover a small test set on one device.</p>
           <h3>Using the upcoming app release</h3>
           <p class="body">Once the update is live, open <a href="https://app.thinkhere.ai/">the app</a> with a Free or Pro account.
             In <strong>Models</strong>, choose <strong>ThinkHere Mini</strong> or <strong>ThinkHere Compact</strong>,
@@ -696,7 +697,7 @@
           <div class="req-grid">
             <div class="req-item">
               <div class="req-label">Browser</div>
-              <div class="req-value">Chrome 113+, Edge 113+, Safari 18+</div>
+              <div class="req-value">Current desktop Chrome or Edge recommended</div>
             </div>
             <div class="req-item">
               <div class="req-label">API</div>
@@ -815,17 +816,11 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               7. What WebGPU does in ThinkHere</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">WebGPU
-              is a modern browser API that provides low-level access to your device's GPU. Unlike
-              WebGL, which was designed for graphics rendering, WebGPU is built for general-purpose compute — including
-              the
-              matrix multiplications that power AI inference.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              ThinkHere uses WebGPU to run language model inference directly on your hardware. Without WebGPU,
-              the browser cannot access the GPU efficiently enough to run models at a usable speed.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">WebGPU
-              is supported in Chrome 113+, Edge 113+, and Safari 18+. It is not available on older
-              browser versions or on iPhones due to iOS memory constraints.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">WebGPU lets ThinkHere use your device’s graphics processor to run model calculations in the browser.
+              Your messages and images stay on the device. Chat needs WebGPU, and some models also use
+              16-bit calculations on the GPU. The browser calls this feature <code>shader-f16</code>.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;"><a href="#thinkhere-models">ThinkHere Mini and Compact</a> both require this feature.
+              You can read the model cards on any device.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1173,63 +1168,22 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               27. Supported browsers for ThinkHere</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              ThinkHere requires a browser with WebGPU support. The following browsers are officially
-              supported:</p>
-            <div class="models-table-wrap">
-              <table class="models-table">
-                <thead>
-                  <tr>
-                    <th>Browser</th>
-                    <th>Minimum version</th>
-                    <th>Notes</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Google Chrome</td>
-                    <td>113+</td>
-                    <td>Recommended — best WebGPU support</td>
-                  </tr>
-                  <tr>
-                    <td>Microsoft Edge</td>
-                    <td>113+</td>
-                    <td>Chromium-based; performs similarly to Chrome</td>
-                  </tr>
-                  <tr>
-                    <td>Apple Safari</td>
-                    <td>18+</td>
-                    <td>Supported on macOS and iPadOS (M-series)</td>
-                  </tr>
-                  <tr>
-                    <td>Mozilla Firefox</td>
-                    <td>—</td>
-                    <td>Not currently supported; WebGPU is not stable in Firefox</td>
-                  </tr>
-                </tbody>
-              </table>
-              <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If
-                your browser is not listed or is below the minimum version, ThinkHere will display an error
-                on load. Updating your browser to the latest version is the simplest fix.</p>
-              <div class="back-link"><a href="#top">↑ Back to top</a></div>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Use a current desktop browser with WebGPU and hardware acceleration enabled. Start with Chrome or Edge.
+              The browser, operating system, graphics driver and GPU all affect which features are available.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">We tested <a href="#thinkhere-models">Mini and Compact</a> in desktop Chrome on an Apple M5 Max.
+              They require <code>shader-f16</code>. A browser can offer WebGPU without this extra feature.
+              <a href="#how-to-check-whether-webgpu-is-enabled">Check your device</a> before starting a download.</p>
+            <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
           <article class="article" id="what-devices-work-best-with-thinkhere">
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               28. What devices work best with ThinkHere</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              ThinkHere runs best on desktop and laptop computers with at least 6 GB of RAM and a modern GPU.
-              Devices with a discrete GPU (such as an NVIDIA or AMD card) or a capable integrated GPU (such as those in
-              Apple Silicon Macs) generally provide the fastest experience.</p>
-            <ul class="doc-list">
-              <li><strong>Best:</strong> Mac with Apple Silicon (M1 or later), Windows desktop or laptop with a discrete
-                GPU
-              </li>
-              <li><strong>Good:</strong> Most modern laptops with 8 GB+ RAM and a recent integrated GPU</li>
-              <li><strong>Limited:</strong> Older laptops with 6 GB RAM — use the smallest model only</li>
-              <li><strong>Not supported:</strong> iPhone (iOS memory constraints prevent model loading)</li>
-            </ul>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Start with a desktop or laptop that has WebGPU. Check your free storage and close other GPU-intensive tabs.
+              A model needs space for its downloaded files and extra memory to generate a reply.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Mini’s download is 813 MB and Compact’s is 2.08 GB. We have yet to establish minimum RAM or GPU memory
+              requirements for either model. A smaller download is the safer starting point on a device with limited memory.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1237,15 +1191,8 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               29. Does ThinkHere work on iPhone?</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">No.
-              ThinkHere does not currently work on iPhone. iOS imposes memory limits that prevent the
-              browser from loading model weights of the size required to run a language model. This is a hardware and OS
-              constraint, not a browser version issue.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">We are
-              monitoring improvements in browser capabilities and model efficiency. If iPhone support
-              becomes practical in the future, we will announce it. For now, iPhone users should use ThinkHere on a
-              desktop
-              or laptop.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">You can read the guide and the <a href="#thinkhere-models">model cards</a> on an iPhone.
+              ThinkHere currently disables model loading on iPhone. Use a desktop or laptop for chat.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1253,17 +1200,8 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               30. Does ThinkHere work on iPad?</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              ThinkHere may work on iPads with an M-series chip (M1 or later), using Safari 18+. M-series
-              iPads have more RAM and better GPU access than older iPads, which makes model loading more feasible.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              However, performance can vary. Expect longer load times and slower generation than on a Mac or
-              PC. Older iPads without an M-series chip are unlikely to load models successfully due to memory
-              constraints,
-              similar to iPhone.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If
-              ThinkHere fails to load on your iPad, check that you are using Safari 18+ and that the device
-              has an M-series chip. If it still does not work, use a desktop or laptop instead.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Some iPads may work with ThinkHere. Check whether the browser exposes WebGPU and the features your model needs.
+              We have tested Mini and Compact on desktop Chrome. Performance and memory limits on iPad remain unverified.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1271,30 +1209,12 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               31. How to check whether WebGPU is enabled</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              ThinkHere checks for WebGPU support automatically when you open the app and will display an
-              error if it is unavailable. If you want to check manually:</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              <strong>In Chrome or Edge:</strong>
-            </p>
-            <ul class="doc-list" style="list-style:decimal; padding-left:16px;">
-              <li>Type <code
-                  style="font-family:var(--mono);font-size:13px;background:var(--paper-mid);padding:2px 6px;">chrome://gpu</code>
-                in the address bar and press Enter.</li>
-              <li>Look for <strong>WebGPU</strong> in the Graphics Feature Status list. It should show <em>Hardware
-                  accelerated</em>.</li>
-              <li>If it shows <em>Disabled</em> or <em>Software only</em>, your hardware or driver may not support
-                WebGPU —
-                update your graphics drivers and try again.</li>
-              </ol>
-              <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-                <strong>In Safari:</strong>
-              </p>
-              <ul class="doc-list" style="list-style:decimal; padding-left:16px;">
-                <li>Open Safari Preferences → Advanced → enable <strong>Show features for web developers</strong>.</li>
-                <li>Go to Develop → Experimental Features and confirm WebGPU is enabled.</li>
-                </ol>
-                <div class="back-link"><a href="#top">↑ Back to top</a></div>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Open <a href="https://app.thinkhere.ai/">ThinkHere</a> and choose <strong>Models</strong>.
+              The device bar reports whether the browser can use WebGPU. The upcoming Mini and Compact cards
+              also check for 16-bit shader support before downloading either model.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Read the <a href="#my-browser-says-webgpu-is-unavailable">WebGPU troubleshooting steps</a> if your
+              browser cannot use WebGPU.</p>
+            <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
         </section>
 
@@ -1305,23 +1225,12 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               32. ThinkHere is stuck loading a model</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If the
-              loading progress bar has stopped moving or the model has not finished loading after
-              several minutes, try the following steps in order:</p>
-            <ul class="doc-list" style="list-style:decimal; padding-left:16px;">
-              <li>Check your internet connection and the download size shown in the model selector.</li>
-              <li>Retry in the same browser to reuse downloaded files.
-                Check that you have enough free space for the remaining download.</li>
-              <li>Close other browser tabs and applications to free up RAM. If available memory drops too low, the model
-                may
-                fail to load.</li>
-              <li>Check that your browser supports WebGPU. See <a href="#how-to-check-whether-webgpu-is-enabled">How to
-                  check whether WebGPU is enabled</a>.</li>
-              <li>If the issue persists, try a different supported browser (Chrome 113+ is recommended) or select a
-                smaller
-                model from the model picker.</li>
-              </ol>
-              <div class="back-link"><a href="#top">↑ Back to top</a></div>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Check your connection and the file size shown on the model card. Loading also takes time
+              after the download while the browser prepares the model for your GPU.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Retry in the same browser so it can reuse completed files. Check free storage, close other GPU-intensive
+              tabs and <a href="#how-to-check-whether-webgpu-is-enabled">check WebGPU support</a>.
+              If the model still fails, try a smaller download.</p>
+            <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
           <article class="article" id="thinkhere-feels-slow">
@@ -1351,25 +1260,11 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               34. My browser says WebGPU is unavailable</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If
-              ThinkHere reports that WebGPU is unavailable, work through these checks:</p>
-            <ul class="doc-list" style="list-style:decimal; padding-left:16px;">
-              <li>Confirm you are using a supported browser: Chrome 113+, Edge 113+, or Safari 18+. Firefox does not
-                support
-                WebGPU.</li>
-              <li>Update your browser to the latest version. WebGPU support has improved significantly in recent
-                releases.
-              </li>
-              <li>Update your graphics drivers. Outdated drivers can block WebGPU even on supported browsers.</li>
-              <li>Check that hardware acceleration is enabled in your browser settings. In Chrome, go to Settings →
-                System
-                and make sure <em>Use hardware acceleration when available</em> is turned on.</li>
-              <li>If you are on a corporate device, IT policy may have disabled WebGPU. Contact your IT team.</li>
-              </ol>
-              <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If
-                WebGPU remains unavailable after these steps, your hardware may not support it. ThinkHere
-                requires a GPU that is compatible with the WebGPU standard.</p>
-              <div class="back-link"><a href="#top">↑ Back to top</a></div>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Update the browser and graphics drivers, check that hardware acceleration is enabled and restart your browser.
+              On a managed device, ask your administrator whether your organization permits WebGPU.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If WebGPU remains unavailable, try a different desktop browser or another device.
+              Mini and Compact need both WebGPU and 16-bit shader support.</p>
+            <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
           <article class="article" id="i-do-not-have-enough-memory-to-load-a-model">
@@ -1388,18 +1283,11 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               36. The app works on one browser but not another</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">WebGPU
-              support varies between browsers. Chrome and Edge currently have the most stable and
-              performant WebGPU implementations. Safari's support is improving but may behave differently on some
-              hardware
-              combinations. Firefox does not support WebGPU.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If
-              ThinkHere works in Chrome but not in another browser, this is expected. Use Chrome 113+ or
-              Edge 113+ for the most consistent experience. If Safari 18+ is your only option, make sure Experimental
-              WebGPU
-              is enabled (see <a href="#how-to-check-whether-webgpu-is-enabled">How to check whether WebGPU is
-                enabled</a>).
-            </p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Two browsers on the same computer can expose different GPU features. Check the
+              <a href="#how-to-check-whether-webgpu-is-enabled">device bar and model cards</a> in each one.
+              Mini and Compact need WebGPU with <code>shader-f16</code>.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Each browser keeps its own downloads and chats. Switching browsers may require another
+              download. Export any conversations you want to keep before clearing browser data.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
         </section>
@@ -1461,20 +1349,10 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               41. Can I use ThinkHere on mobile?</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">iPhone
-              is not currently supported. iOS memory constraints prevent the browser from loading model
-              weights of the size required to run a language model in ThinkHere.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              M-series iPads (M1 or later) may work using Safari 18+, though performance varies and load times
-              are longer than on a desktop or laptop.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              Android
-              is tentatively supported on newer, high-end premium devices with Chrome 113+. Due to extreme memory
-              demands,
-              most phones will experience browser crashes or fail to load models completely.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">For
-              the best experience, use ThinkHere on a desktop or laptop with Chrome 113+, Edge 113+, or
-              Safari 18+. We tested <a href="#thinkhere-models">Mini and Compact</a> on desktop Chrome.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Use a desktop or laptop for the most predictable experience. Some tablets and Android phones may work.
+              ThinkHere disables chat on iPhone. You can still read the model cards and guide on your phone.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">We tested <a href="#thinkhere-models">Mini and Compact</a> on desktop Chrome. Mobile performance
+              and memory requirements remain unverified.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
         </section>

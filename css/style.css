@@ -576,9 +576,21 @@ a.logo-product:hover {
 }
 
 .intro-section .model-guide-link { font-size: 0.82rem; }
-.model-guide-link a {
+.model-guide-link a,
+.iphone-unsupported-banner a,
+.webgpu-warning a {
   color: var(--pill-text);
   text-underline-offset: 3px;
+}
+
+#introChatCta:focus-visible {
+  outline: 2px solid var(--pill-text);
+  outline-offset: 5px;
+  border-radius: var(--radius);
+}
+
+[data-theme="dark"] .intro-section {
+  --pill-text: #eb966c;
 }
 
 .intro-section h2 {
@@ -812,8 +824,7 @@ a.logo-product:hover {
   font-size: 0.95rem;
 }
 
-.webgpu-warning,
-.browser-version-warning {
+.webgpu-warning {
   background: rgba(184, 92, 56, 0.06);
   border: 1px solid rgba(184, 92, 56, 0.2);
   border-radius: var(--radius);
@@ -823,20 +834,6 @@ a.logo-product:hover {
   font-size: 0.85rem;
   color: var(--text-muted);
   line-height: 1.5;
-}
-
-.browser-version-warning {
-  background: rgba(184, 92, 56, 0.04);
-  border-color: rgba(184, 92, 56, 0.15);
-  color: var(--text-muted);
-}
-
-.browser-version-warning code {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  background: rgba(255, 255, 255, 0.06);
-  padding: 2px 6px;
-  border-radius: 4px;
 }
 
 .network-error {

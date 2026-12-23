@@ -73,12 +73,7 @@ Interrupt a response mid-stream with the stop button. Works with both backends (
 
 ## Browser requirements
 
-WebGPU is required for GPU-accelerated inference. Supported browsers:
-
-- **Chrome** 113+
-- **Edge** 113+
-
-Other Chromium-based browsers with WebGPU support may also work. Safari and Firefox do not yet fully support WebGPU.
+Use a current desktop browser with hardware acceleration enabled. Check the model picker for the features your browser exposes.
 
 Chat requires WebGPU. Mini and Compact also require `shader-f16`. Both use an 8,192-token context and non-thinking chat. We tested desktop Chrome on Apple silicon. Minimum memory, mobile performance and other GPUs remain unverified.
 

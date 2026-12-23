@@ -21,7 +21,7 @@ let isGenerating = false;
 let shouldStop = false;
 let stopResolve = null;
 let chatHistory = [];
-let hasWebGPU = false;
+let canRunDemo = false;
 let deviceProfile = null;
 
 // ── IndexedDB Conversation Persistence ──
@@ -276,9 +276,8 @@ function detectDevice() {
       ramCapped = true;
     }
   } else {
-    if (deviceType === "mobile") deviceRAM_GB = 4;
-    else if (deviceType === "tablet") deviceRAM_GB = 6;
-    else { deviceRAM_GB = 8; ramCapped = true; }
+    deviceRAM_GB = null;
+    ramCapped = true;
   }
 
   const isLowEnd = deviceRAM_GB <= 4 && !ramCapped;
@@ -300,54 +299,26 @@ function detectDevice() {
 
 // ── Check WebGPU Support ──
 async function checkWebGPU() {
+  if (deviceProfile.isIPhone) return false;
   const container = document.getElementById("webgpuCheck");
-  const bp = detectBrowserProfile();
-
-  const isIPhone = /iPhone|iPod/.test(navigator.userAgent);
-  if (isIPhone) {
-    return !!(navigator.gpu && await navigator.gpu.requestAdapter().catch(() => null));
-  }
-
-  if (bp.name === "Firefox") {
-    container.innerHTML = `<div class="browser-version-warning">
-      <strong>Firefox detected</strong> (v${bp.version})<br>
-      WebGPU is not yet enabled by default in Firefox. On-device AI models require WebGPU.<br>
-      For GPU-accelerated AI, use <code>Chrome 113+</code> or <code>Edge 113+</code>.
+  const adapter = await navigator.gpu?.requestAdapter().catch(() => null);
+  if (!adapter) {
+    container.innerHTML = `<div class="webgpu-warning">
+      <strong>WebGPU is unavailable.</strong><br>
+      Try a current desktop version of Chrome or Edge with hardware acceleration enabled.
+      You can still <a href="guide.html#thinkhere-models">read about Mini and Compact</a>.
     </div>`;
-  } else if (bp.name === "Safari" && bp.version < 18) {
-    container.innerHTML = `<div class="browser-version-warning">
-      <strong>Safari ${bp.version} detected</strong><br>
-      WebGPU requires Safari 18+. On-device AI models require WebGPU.<br>
-      For best results, update Safari or use <code>Chrome 113+</code>.
-    </div>`;
-  } else if ((bp.name === "Chrome" || bp.name === "Edge") && bp.version < 113) {
-    container.innerHTML = `<div class="browser-version-warning">
-      <strong>${bp.name} ${bp.version} detected</strong><br>
-      WebGPU requires ${bp.name} 113+. Please update your browser.
-    </div>`;
-  }
-
-  if (!navigator.gpu) {
-    if (!container.innerHTML) {
-      container.innerHTML = `<div class="webgpu-warning">
-        <strong>WebGPU not available.</strong><br>
-        ThinkHere requires WebGPU to run AI models. Please use Chrome 113+, Edge 113+, or Safari 18+.
-      </div>`;
-    }
     return false;
   }
-  try {
-    const adapter = await navigator.gpu.requestAdapter();
-    if (!adapter) throw new Error("No adapter");
-    return true;
-  } catch {
-    if (!container.innerHTML) {
-      container.innerHTML = `<div class="webgpu-warning">
-        WebGPU adapter not found. Please try a different browser.
-      </div>`;
-    }
+  if (!adapter.features.has("shader-f16")) {
+    container.innerHTML = `<div class="webgpu-warning">
+      <strong>SmolLM2 requires 16-bit shaders.</strong><br>
+      WebGPU is available, but this browser and GPU do not expose shader-f16.
+      <a href="guide.html#quick-models">Compare other models</a>.
+    </div>`;
     return false;
   }
+  return true;
 }
 
 // ── Update Device Info Bar ──
@@ -400,9 +371,8 @@ function showIPhoneBanner() {
   banner.className = "iphone-unsupported-banner";
   banner.innerHTML = `
     <strong>iPhone not supported</strong><br>
-    iOS Safari enforces strict per-tab memory limits (~3-4 GB) that prevent AI models
-    from loading. For the best experience, use a <strong>laptop or desktop</strong> with Chrome or Edge.
-    iPads with M-series chips may also work.
+    Use a laptop or desktop with WebGPU to run chat. You can read the
+    <a href="guide.html#thinkhere-models">Mini and Compact guide</a> here.
   `;
   container.appendChild(banner);
 }
@@ -439,8 +409,8 @@ window.loadModel = async function () {
     return;
   }
 
-  if (!hasWebGPU) {
-    alert("WebGPU is required to run ThinkHere. Please use Chrome 113+, Edge 113+, or Safari 18+.");
+  if (!canRunDemo) {
+    alert("SmolLM2 needs WebGPU with 16-bit shaders (shader-f16).");
     return;
   }
 
@@ -619,7 +589,7 @@ window.loadModel = async function () {
         <ul>
           <li>Close other tabs to free up memory</li>
           <li>Click <strong>Free memory &amp; retry</strong> below to clear cached data and try again</li>
-          <li>Make sure your browser supports WebGPU (Chrome 113+, Edge 113+, Safari 18+)</li>
+          <li>Use a desktop browser with WebGPU and 16-bit shader support</li>
         </ul>
         <a href="javascript:void(0)" onclick="freeMemoryAndRetry()" style="color: var(--accent); text-decoration: underline; font-weight: 600;">Free memory &amp; retry</a>
         &nbsp;·&nbsp;
@@ -935,20 +905,19 @@ fetch("https://api.github.com/repos/ipattis/thinkhere")
   await renderConversationList();
 
   deviceProfile = detectDevice();
-  hasWebGPU = await checkWebGPU();
+  canRunDemo = await checkWebGPU();
   updateDeviceInfoBar();
 
-  // Show iPhone banner if needed
-  if (deviceProfile.isIPhone) {
-    showIPhoneBanner();
-    const cta = document.getElementById("introChatCta");
-    if (cta) { cta.style.pointerEvents = "none"; cta.style.opacity = "0.4"; }
-    return;
-  }
-
-  // Disable start CTA if no WebGPU
-  if (!hasWebGPU) {
-    const cta = document.getElementById("introChatCta");
-    if (cta) { cta.style.pointerEvents = "none"; cta.style.opacity = "0.4"; }
+  if (deviceProfile.isIPhone) showIPhoneBanner();
+  const cta = document.getElementById("introChatCta");
+  if (cta) {
+    cta.inert = !canRunDemo;
+    cta.setAttribute("aria-disabled", String(!canRunDemo));
+    if (!canRunDemo) cta.style.opacity = "0.4";
+    cta.addEventListener("keydown", event => {
+      if (event.key !== "Enter" && event.key !== " ") return;
+      event.preventDefault();
+      if (!event.repeat && canRunDemo) cta.click();
+    });
   }
 })();
