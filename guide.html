@@ -692,7 +692,8 @@
 
         <section class="doc-section" id="quick-devices">
           <h2>Device Requirements</h2>
-          <p><a href="#thinkhere-models">Mini and Compact</a> also need WebGPU support for 16-bit shaders (shader-f16).</p>
+          <p>All chat models listed here, including <a href="#thinkhere-models">Mini and Compact</a>, need
+            WebGPU with 16-bit shaders (<code>shader-f16</code>). You can read the model cards on any device.</p>
 
           <div class="req-grid">
             <div class="req-item">
@@ -701,7 +702,7 @@
             </div>
             <div class="req-item">
               <div class="req-label">API</div>
-              <div class="req-value">WebGPU required</div>
+              <div class="req-value">WebGPU with 16-bit shaders</div>
             </div>
             <div class="req-item">
               <div class="req-label">Memory</div>
@@ -817,8 +818,8 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               7. What WebGPU does in ThinkHere</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">WebGPU lets ThinkHere use your device’s graphics processor to run model calculations in the browser.
-              Your messages and images stay on the device. Chat needs WebGPU, and some models also use
-              16-bit calculations on the GPU. The browser calls this feature <code>shader-f16</code>.</p>
+              Your messages and images stay on the device. The models in this guide use 16-bit calculations on the GPU.
+              The browser calls this WebGPU feature <code>shader-f16</code>.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;"><a href="#thinkhere-models">ThinkHere Mini and Compact</a> both require this feature.
               You can read the model cards on any device.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>

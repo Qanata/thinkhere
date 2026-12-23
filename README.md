@@ -75,7 +75,7 @@ Interrupt a response mid-stream with the stop button. Works with both backends (
 
 Use a current desktop browser with hardware acceleration enabled. Check the model picker for the features your browser exposes.
 
-Chat requires WebGPU. Mini and Compact also require `shader-f16`. Both use an 8,192-token context and non-thinking chat. We tested desktop Chrome on Apple silicon. Minimum memory, mobile performance and other GPUs remain unverified.
+The chat models listed here require WebGPU with `shader-f16`. Mini and Compact use an 8,192-token context and non-thinking chat. We tested desktop Chrome on Apple silicon. Minimum memory, mobile performance and other GPUs remain unverified.
 
 ## Running locally
 
