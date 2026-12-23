@@ -199,8 +199,8 @@
       padding: 20px;
     }
 
-    .arch-qwen4 { grid-column: 1 / -1; }
-    .arch-qwen4 a { color: var(--pill-text); text-underline-offset: 3px; }
+    .arch-students { grid-column: 1 / -1; }
+    .arch-students a { color: var(--pill-text); text-underline-offset: 3px; }
 
     .arch-card h4 {
       font-family: var(--font-mono);
@@ -575,9 +575,9 @@
         </div>
       </section>
 
-      <!-- How It Works — Three Architectures -->
+      <!-- How It Works — Two Runtimes -->
       <section class="how-section">
-        <h2 class="section-title">Three ways to run AI <em>in your browser</em></h2>
+        <h2 class="section-title">How we run AI <em>in your browser</em></h2>
         <p class="how-description">Choose a model and ThinkHere loads the software that runs it.
           Each runtime can use WebGPU to process your prompts on your own device.</p>
 
@@ -631,39 +631,35 @@
                   <line x1="6" y1="0" x2="6" y2="12" stroke="currentColor" stroke-width="1.5" />
                   <polyline points="2.5,9.5 6,14 9.5,9.5" fill="none" stroke="currentColor" stroke-width="1.5" />
                 </svg></div>
-              <div class="arch-flow-step step-fork">
-                <div class="fork-option fork-primary">WebGPU</div>
-                <div class="fork-option">WASM fallback</div>
-              </div>
+              <div class="arch-flow-step">WebGPU<span class="step-sub">On-device chat</span></div>
               <div class="arch-flow-arrow"><svg viewBox="0 0 12 18">
                   <line x1="6" y1="0" x2="6" y2="12" stroke="currentColor" stroke-width="1.5" />
                   <polyline points="2.5,9.5 6,14 9.5,9.5" fill="none" stroke="currentColor" stroke-width="1.5" />
                 </svg></div>
-              <div class="arch-flow-step step-end">Your GPU / CPU</div>
+              <div class="arch-flow-step step-end">Your GPU</div>
             </div>
-            <p>Models are stored in the standard <strong>ONNX</strong> (Open Neural Network Exchange) format.
-              <strong>ONNX Runtime Web</strong> interprets the model graph at load time and executes it on your GPU via
-              WebGPU, or falls back to WebAssembly on unsupported hardware.
-            </p>
+            <p><strong>Transformers.js</strong> loads models in the ONNX format.
+              ONNX Runtime Web prepares the model for your device and uses WebGPU to generate answers.</p>
             <div class="arch-label">Trade-offs</div>
             <ul>
-              <li>Supports any model exportable to ONNX</li>
-              <li>Can fall back to WASM if WebGPU is unavailable</li>
-              <li>Slightly more overhead than pre-compiled kernels</li>
+              <li>One runtime supports several model families and image input.</li>
+              <li>Browser setup and memory needs vary with the model.</li>
+              <li>Some models require GPU support for 16-bit shaders.</li>
             </ul>
             <p class="arch-label">Used by</p>
-            <p>Gemma 4 E2B, Gemma 4 E4B, Qwen3.5 0.8B, Qwen3.5 2B, Qwen3.5 4B</p>
+            <p>Gemma 4 E2B and E4B, Qwen3.5 0.8B, 2B and 4B, and the upcoming Mini and Compact app release</p>
           </div>
-
-          <div class="arch-card arch-qwen4">
-            <h4>GGUF + WebGPU</h4>
-            <p><strong>Qwen4 35B A3B</strong> can answer questions about text and images.
-              Turn on Think when you want it to spend more time on a problem.</p>
-            <p>The WebML Community runtime reads the GGUF files in chunks from ThinkHere’s Cloudflare R2 storage.
-              Your browser saves completed chunks, so you can pause and resume the download.</p>
-            <div class="arch-label">Before you download</div>
-            <p>Allow about 30 GB of free storage and use a desktop or laptop with ample GPU memory.
-              <a href="guide.html#qwen4">Check Qwen4 requirements</a></p>
+          <div class="arch-card arch-students">
+            <h4>How we trained ThinkHere Mini and Compact</h4>
+            <p>We used a local Qwen4 35B model to answer synthetic questions. Two smaller Qwen3.5 models learned
+              from 2,308 filtered examples, including 281 with images. They learned from final answers and from the
+              probabilities the teacher gave other possible next tokens. We used no user conversations.</p>
+            <p>We kept the vision encoders fixed and packaged small decoder updates with 4-bit text weights.
+              Both students are public on Hugging Face. The upcoming app update will load the one you choose from ThinkHere’s Cloudflare R2 storage.
+              <a href="guide.html#thinkhere-models">Compare the two models and their test results</a>.</p>
+            <div class="arch-label">Model cards on Hugging Face</div>
+            <p><a href="https://huggingface.co/ipattis/ThinkHere-Mini-Qwen3.5-0.8B-Qwen4-Distill-ONNX-v1" target="_blank" rel="noopener noreferrer">Mini · 813 MB</a>
+              &nbsp;·&nbsp; <a href="https://huggingface.co/ipattis/ThinkHere-Compact-Qwen3.5-2B-Qwen4-Distill-ONNX-v1" target="_blank" rel="noopener noreferrer">Compact · 2.08 GB</a></p>
           </div>
         </div>
         <div class="arch-shared">Your browser can reuse saved model files. Prompts and images are processed on your device.</div>

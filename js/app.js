@@ -484,10 +484,10 @@ window.loadModel = async function () {
 
   // Tips
   const tips = [
-    "Downloading model weights — this only happens once, then it's cached locally.",
+    "ThinkHere saves the model in this browser when storage is available.",
     "SmolLM2 is a fast, lightweight chat model optimized for on-device use.",
-    "All data stays on your device. Nothing is sent to any server.",
-    "After caching, this model will load in just a few seconds next time.",
+    "Your messages stay on this device.",
+    "The Guide compares ThinkHere Mini and Compact for image chat.",
     "WebLLM uses WebGPU for fast on-device inference.",
   ];
   let tipIdx = 0;
@@ -512,7 +512,14 @@ window.loadModel = async function () {
   setPhase("download");
 
   try {
-    webllmEngine = new webllm.MLCEngine();
+    // Keep WebLLM's matching runtime library and serve the weights from ThinkHere.
+    const config = webllm.prebuiltAppConfig.model_list.find(m => m.model_id === MODEL.id);
+    if (!config) throw new Error("SmolLM2 is unavailable in this WebLLM release.");
+    webllmEngine = new webllm.MLCEngine({
+      appConfig: {
+        model_list: [{ ...config, model: `https://cdn.thinkhere.ai/webllm/${MODEL.id}/` }],
+      },
+    });
 
     webllmEngine.setInitProgressCallback((report) => {
       const pct = Math.round(report.progress * 100);
@@ -571,7 +578,7 @@ window.loadModel = async function () {
         <strong>Blocked by network policy</strong>
         Model weights could not be reached. If you're on a managed network, ask your IT team to allow access to:
         <ul>
-          <li><code>huggingface.co</code> \u2014 model weights</li>
+          <li><code>cdn.thinkhere.ai</code> \u2014 model weights</li>
           <li><code>cdn.jsdelivr.net</code> \u2014 runtime libraries</li>
           <li><code>esm.run</code> \u2014 ES module CDN</li>
         </ul>

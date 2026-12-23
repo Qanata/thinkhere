@@ -2,46 +2,56 @@
 
 **Privacy-first AI chat that runs entirely in your browser.** [thinkhere.ai](https://thinkhere.ai)
 
-Your device processes your prompts and images locally. Try SmolLM2 on the public site or sign in at [app.thinkhere.ai](https://app.thinkhere.ai/) for all nine chat models.
+Your device processes your prompts and images locally. Try SmolLM2 on the public site or sign in at [app.thinkhere.ai](https://app.thinkhere.ai/) for the full chat model library.
 
 ## How it works
 
 ThinkHere downloads and runs open-source language models directly in your browser using WebGPU for GPU-accelerated inference. Your browser can reuse downloaded files on later visits.
 
-ThinkHere uses three runtimes.
+The upcoming app update uses two chat runtimes.
 
-- **WebLLM + MLC** — Models are ahead-of-time compiled via Apache TVM into optimized WebGPU compute shaders. Fast inference, smaller download sizes.
-- **Transformers.js + ONNX Runtime Web** — Standard ONNX-format models interpreted at load time. Supports a wider range of architectures and falls back to WASM on devices without WebGPU.
+- **WebLLM + MLC** runs precompiled models on WebGPU.
+- **Transformers.js 4.3.2 + ONNX Runtime Web** loads the text and vision graphs, then generates answers on WebGPU.
 
-- **GGUF + WebGPU** — The WebML Community runtime loads Qwen4 in chunks from ThinkHere’s R2 storage. The app saves completed chunks in IndexedDB and the origin-private file system.
+The public demo and the signed-in app serve model files from `cdn.thinkhere.ai` on Cloudflare R2.
+Hugging Face links below open the public model cards.
 
-### Available models
+### Models in the next app release
+
+Mini and Compact are public on Hugging Face. The app update replacing the full Qwen4 download is pending.
 
 | Model | Size | Runtime | Description |
 |-------|------|---------|-------------|
-| Gemma 4 E2B | ~1.2 GB | Transformers.js | Google's next-gen multimodal model — text, image & audio, built-in thinking mode |
-| Gemma 4 E4B | ~2.1 GB | Transformers.js | Google's larger multimodal model — enhanced reasoning with thinking mode |
-| [Qwen4 35B A3B](https://thinkhere.ai/guide.html#qwen4) | Up to 28.58 GB | GGUF + WebGPU | Text, images, optional thinking and 8,192 tokens of context on high-memory desktops |
-| Qwen3.5 0.8B | ~600 MB | Transformers.js | Alibaba's tiny multimodal model — text + vision |
-| Qwen3.5 2B | ~1.5 GB | Transformers.js | Alibaba's small multimodal model — great balance of size and quality |
-| Qwen3.5 4B | ~2.9 GB | Transformers.js | Alibaba's mid-range multimodal model — strong multilingual & vision |
+| [ThinkHere Mini](https://huggingface.co/ipattis/ThinkHere-Mini-Qwen3.5-0.8B-Qwen4-Distill-ONNX-v1) | 813 MB | Transformers.js | Qwen3.5 0.8B for short questions and single images |
+| [ThinkHere Compact](https://huggingface.co/ipattis/ThinkHere-Compact-Qwen3.5-2B-Qwen4-Distill-ONNX-v1) | 2.08 GB | Transformers.js | Qwen3.5 2B for fuller explanations and single images |
+| Gemma 4 E2B | ~3.4 GB | Transformers.js | Google's next-gen multimodal model — text, image & audio, built-in thinking mode |
+| Gemma 4 E4B | ~5.2 GB | Transformers.js | Google's larger multimodal model — enhanced reasoning with thinking mode |
+| Qwen3.5 0.8B | ~873 MB | Transformers.js | Alibaba's tiny multimodal model — text + vision |
+| Qwen3.5 2B | ~2.22 GB | Transformers.js | Alibaba's small multimodal model — great balance of size and quality |
+| Qwen3.5 4B | ~3.8 GB | Transformers.js | Alibaba's mid-range multimodal model — strong multilingual & vision |
 | SmolLM2 1.7B | ~1 GB | WebLLM | Great balance of size and capability |
-| Mistral 7B | ~3.8 GB | WebLLM | Mistral AI's flagship small model — strong reasoning & coding |
+| Mistral 7B | ~4.08 GB | WebLLM | Mistral AI's flagship small model — strong reasoning & coding |
 | Llama 3.2 1B | ~700 MB | WebLLM | Meta's compact model |
+
+### How Mini and Compact were distilled
+
+A local Qwen4 35B teacher answered synthetic prompts. Each Qwen3.5 student trained on 2,308 examples, including 281 with images. Another 159 were held out for validation. We combined the teacher’s final answers with probabilities for up to 16 aligned alternative tokens when available. No user chats were used.
+
+The original vision encoder stayed fixed. The ONNX export includes calibrated 4-bit text weights, the FP16 vision encoder and low-rank decoder updates. The [guide](https://thinkhere.ai/guide.html#thinkhere-models) covers evaluation, limitations and how to remove files left by the full-size model.
 
 ## Features
 
 ### Multimodal input
-Gemma 4 models support image and audio input alongside text. Attach images via the image button, paste from clipboard, or drag and drop onto the chat. Attached images are displayed in the chat and sent directly to the model for on-device processing. Qwen3.5 and Qwen4 also support image input.
+Gemma 4 models support image and audio input alongside text. Attach images via the image button, paste from clipboard, or drag and drop onto the chat. Attached images are displayed in the chat and sent directly to the model for on-device processing. Qwen3.5, Mini and Compact also support image input. Mini and Compact accept one image per message.
 
 ### Knowledge base (RAG)
 Upload documents (.txt, .md, .json, .csv, and more) to build a local knowledge base. Documents are chunked, embedded using a dedicated embedding model ([Qwen3-Embedding-0.6B](https://huggingface.co/onnx-community/Qwen3-Embedding-0.6B-ONNX)), and stored in IndexedDB — everything stays in your browser. When RAG is enabled, each query triggers a hybrid search (70% semantic similarity + 30% keyword overlap) and the most relevant chunks are injected into the prompt. Toggle RAG on/off from the Knowledge Base section in settings. Documents persist across page reloads; the embedding model is cached after the first download. Chunks are cached in memory after the first retrieval for fast subsequent queries.
 
 ### System prompts
-Choose from built-in presets (Coding Assistant, Writing Editor, Translator, Concise Mode) or write a custom system prompt. Collapsed by default in the settings panel above the chat. Typing a custom prompt switches the dropdown to "Custom" automatically. System prompts are available on models with strong instruction adherence (including Qwen4, Qwen3.5 4B and Gemma 4 E2B/E4B) — the section is disabled for smaller models that don't reliably follow them.
+Choose from built-in presets (Coding Assistant, Writing Editor, Translator, Concise Mode) or write a custom system prompt. Collapsed by default in the settings panel above the chat. Typing a custom prompt switches the dropdown to "Custom" automatically. Mini and Compact both support system instructions.
 
 ### Generation controls
-Adjust temperature, top-p, and max tokens via sliders in the settings panel. Qwen4 uses greedy decoding, so temperature and top-p are hidden.
+Adjust temperature, top-p, and max tokens via sliders in the settings panel.
 
 ### Markdown rendering
 Assistant responses are rendered as formatted markdown — headings, lists, code blocks with syntax highlighting, tables, and inline formatting all display properly.
@@ -70,9 +80,7 @@ WebGPU is required for GPU-accelerated inference. Supported browsers:
 
 Other Chromium-based browsers with WebGPU support may also work. Safari and Firefox do not yet fully support WebGPU.
 
-Qwen4 needs desktop WebGPU with 16-bit shaders and about 30 GB of free storage. We recommend 48 GB of unified memory or a dedicated GPU with 32 GB of VRAM.
-
-Transformers.js models can fall back to WASM on browsers without WebGPU, but performance will be significantly slower. WebLLM models require WebGPU and have no fallback.
+Chat requires WebGPU. Mini and Compact also require `shader-f16`. Both use an 8,192-token context and non-thinking chat. We tested desktop Chrome on Apple silicon. Minimum memory, mobile performance and other GPUs remain unverified.
 
 ## Running locally
 

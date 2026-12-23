@@ -33,18 +33,35 @@
     }
 
     .doc-section a { color: var(--pill-text); text-underline-offset: 3px; }
-    [data-theme="dark"] #qwen4 {
+    [data-theme="dark"] #thinkhere-models {
       --text-muted: #aaaabe;
       --pill-text: #eb966c;
     }
 
-    #qwen4 .steps { max-width: 800px; }
-    #qwen4 .step { min-width: 185px; }
-    #qwen4 .step-num { color: var(--pill-text); }
-    #qwen4 .step-text strong { display: block; margin-bottom: 4px; }
-    #qwen4 p.body a { color: var(--pill-text); text-decoration: underline; }
-    #qwen4 h3 { margin: 24px 0 8px; font-size: 1.05rem; }
-    #qwen4 p.body strong { color: var(--text); font-weight: 600; }
+    #thinkhere-models h3 { margin: 24px 0 8px; font-size: 1.1rem; line-height: 1.4; }
+    #thinkhere-models p.body strong { color: var(--text); font-weight: 600; }
+    #thinkhere-models a { text-decoration: underline; }
+    #qwen4 { display: block; scroll-margin-top: 80px; }
+    .student-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 16px;
+      margin: 20px 0 28px;
+    }
+    .student-option {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    #thinkhere-models .student-option h3 { margin: 0 0 6px; }
+    .student-size { font: 500 0.8rem/1.5 var(--font-mono); color: var(--pill-text); }
+    #thinkhere-models .student-option p { flex: 1; margin: 14px 0; }
+    .student-option a { font-size: 0.85rem; font-weight: 600; line-height: 1.6; }
+    .student-option a:focus-visible { outline: 2px solid var(--pill-text); outline-offset: 4px; }
 
     /* Getting started steps */
     .steps {
@@ -306,7 +323,7 @@
           <li><a href="#quick-start">Quick Start</a></li>
           <li><a href="#quick-tiers">Feature Tiers</a></li>
           <li><a href="#quick-models">Chat Models</a></li>
-          <li><a href="#qwen4">Qwen4 Setup</a></li>
+          <li><a href="#thinkhere-models">Mini and Compact</a></li>
           <li><a href="#quick-devices">Device Requirements</a></li>
         </ul>
         <div class="nav-divider"></div>
@@ -366,7 +383,7 @@
             </div>
             <div class="step">
               <div class="step-num">Step 2</div>
-              <div class="step-text">Choose from 9 models. Review the size before downloading.</div>
+              <div class="step-text">Choose a model and review the download size before you load it.</div>
             </div>
             <div class="step">
               <div class="step-num">Step 3</div>
@@ -374,8 +391,8 @@
             </div>
           </div>
 
-          <p>Most models need about 600 MB to 3.8 GB for the first download.
-            <a href="#qwen4">Qwen4 35B A3B</a> is the largest at up to 28.58 GB.
+          <p>Check each model’s size before loading it. Our upcoming image chat option
+            <a href="#thinkhere-models">ThinkHere Mini</a> needs 813 MB.
             Your browser can reuse saved files on later visits.</p>
         </section>
 
@@ -420,7 +437,7 @@
                   <td><span class="check">&#10003;</span></td>
                 </tr>
                 <tr>
-                  <td class="feature-name">All 9 models</td>
+                  <td class="feature-name">Full model library</td>
                   <td><span class="dash">&mdash;</span></td>
                   <td><span class="check">&#10003;</span></td>
                   <td><span class="check">&#10003;</span></td>
@@ -473,8 +490,10 @@
 
         <section class="doc-section" id="quick-models">
           <h2>Chat Models</h2>
-          <p>The free tier on thinkhere.ai includes SmolLM2 1.7B. All 9 models are available with a free account at <a
+          <p>Try SmolLM2 1.7B here or explore the full model library with a free account at <a
               href="https://app.thinkhere.ai" style="color: var(--accent); text-decoration: none;">app.thinkhere.ai</a>.
+            The table previews the next 10-model catalog. <a href="#thinkhere-models">Mini and Compact</a>
+            are on Hugging Face now and will replace the full Qwen4 download in the app.
           </p>
 
           <div class="models-table-wrap">
@@ -491,10 +510,26 @@
               </thead>
               <tbody>
                 <tr>
+                  <td class="model-name"><a href="#thinkhere-models">ThinkHere Mini</a></td>
+                  <td>Qwen3.5 0.8B</td>
+                  <td>Transformers.js</td>
+                  <td>813 MB</td>
+                  <td><span class="check">&#10003;</span></td>
+                  <td>Coming soon</td>
+                </tr>
+                <tr>
+                  <td class="model-name"><a href="#thinkhere-models">ThinkHere Compact</a></td>
+                  <td>Qwen3.5 2B</td>
+                  <td>Transformers.js</td>
+                  <td>2.08 GB</td>
+                  <td><span class="check">&#10003;</span></td>
+                  <td>Coming soon</td>
+                </tr>
+                <tr>
                   <td class="model-name">Gemma 4 E2B</td>
                   <td>Gemma</td>
                   <td>Transformers.js</td>
-                  <td>~1.2 GB</td>
+                  <td>~3.4 GB</td>
                   <td><span class="check">&#10003;</span></td>
                   <td>Logged In</td>
                 </tr>
@@ -502,15 +537,7 @@
                   <td class="model-name">Gemma 4 E4B</td>
                   <td>Gemma</td>
                   <td>Transformers.js</td>
-                  <td>~2.1 GB</td>
-                  <td><span class="check">&#10003;</span></td>
-                  <td>Logged In</td>
-                </tr>
-                <tr>
-                  <td class="model-name"><a href="#qwen4">Qwen4 35B A3B</a></td>
-                  <td>Qwen</td>
-                  <td>GGUF + WebGPU</td>
-                  <td>28.58 GB</td>
+                  <td>~5.2 GB</td>
                   <td><span class="check">&#10003;</span></td>
                   <td>Logged In</td>
                 </tr>
@@ -518,7 +545,7 @@
                   <td class="model-name">Qwen3.5 0.8B</td>
                   <td>Qwen</td>
                   <td>Transformers.js</td>
-                  <td>~600 MB</td>
+                  <td>~873 MB</td>
                   <td><span class="check">&#10003;</span></td>
                   <td>Logged In</td>
                 </tr>
@@ -526,7 +553,7 @@
                   <td class="model-name">Qwen3.5 2B</td>
                   <td>Qwen</td>
                   <td>Transformers.js</td>
-                  <td>~1.5 GB</td>
+                  <td>~2.22 GB</td>
                   <td><span class="check">&#10003;</span></td>
                   <td>Logged In</td>
                 </tr>
@@ -534,7 +561,7 @@
                   <td class="model-name">Qwen3.5 4B</td>
                   <td>Qwen</td>
                   <td>Transformers.js</td>
-                  <td>~2.9 GB</td>
+                  <td>~3.8 GB</td>
                   <td><span class="check">&#10003;</span></td>
                   <td>Logged In</td>
                 </tr>
@@ -550,7 +577,7 @@
                   <td class="model-name">Mistral 7B</td>
                   <td>Mistral AI</td>
                   <td>WebLLM</td>
-                  <td>~3.8 GB</td>
+                  <td>~4.08 GB</td>
                   <td><span class="dash">&mdash;</span></td>
                   <td>Logged In</td>
                 </tr>
@@ -566,9 +593,9 @@
             </table>
           </div>
 
-          <p>Sizes are approximate. Multimodal models can answer questions about images as well as text.
-            For a smaller download with vision, try Qwen3.5 0.8B or 2B.
-            See the <a href="#qwen4">Qwen4 setup guide</a> before choosing the largest model.</p>
+          <p>Sizes are approximate first downloads. Allow additional room for browser storage and GPU memory.
+            Multimodal models can answer questions about images as well as text.
+            <a href="#thinkhere-models">Compare ThinkHere Mini and Compact</a>.</p>
 
           <h3 style="margin: 36px 0 16px;">Supporting models</h3>
           <p>ThinkHere also uses the following models behind the scenes for Pro features. All run entirely on-device via
@@ -605,54 +632,66 @@
           </div>
         </section>
 
-        <section class="doc-section" id="qwen4" aria-labelledby="qwen4-heading">
-          <span class="section-number">Desktop setup</span>
-          <h2 class="section-heading" id="qwen4-heading">Qwen4 35B A3B</h2>
-          <p class="body">Ask Qwen4 to explain a chart, compare two passages or work through a problem.
-            It runs locally on your GPU. A free account includes Qwen4, and you choose when to download it.</p>
-          <div class="steps">
-            <div class="step">
-              <div class="step-num">Browser</div>
-              <div class="step-text"><strong>Desktop WebGPU</strong>Use recent Chrome or Edge with hardware
-                acceleration and 16-bit shader support.</div>
-            </div>
-            <div class="step">
-              <div class="step-num">Memory</div>
-              <div class="step-text"><strong>48 GB unified</strong>Or a dedicated GPU with 32 GB of VRAM.
-                We recommend this much because Qwen4 used about 29 GB of GPU buffers in our image chat test.
-                Leave room for your browser and other apps.</div>
-            </div>
-            <div class="step">
-              <div class="step-num">Storage</div>
-              <div class="step-text"><strong>30 GB free</strong>The first download includes vision and can
-                use up to 28.58 GB of data.</div>
-            </div>
+        <section class="doc-section" id="thinkhere-models" aria-labelledby="thinkhere-models-title">
+          <span id="qwen4" aria-hidden="true"></span>
+          <span class="section-number">ThinkHere models · v1</span>
+          <h2 class="section-heading" id="thinkhere-models-title">Mini and Compact</h2>
+          <p class="body"><strong>Available now on Hugging Face.</strong> Both model cards include a browser example.
+            The ThinkHere app update is pending. If you see the full Qwen4 download, skip it. Neither model needs it.</p>
+          <p class="body">Both models can answer a question about a photo, explain a passage or summarize a short document.
+            Choose Mini for the smaller download. Compact answered more of our test questions correctly.</p>
+          <div class="student-options">
+            <article class="student-option">
+              <h3>ThinkHere Mini</h3>
+              <span class="student-size">813 MB · Qwen3.5 0.8B</span>
+              <p class="body">Try a quick question like “What shape is the sign?” or “Summarize this paragraph in one sentence.”</p>
+              <a href="https://huggingface.co/ipattis/ThinkHere-Mini-Qwen3.5-0.8B-Qwen4-Distill-ONNX-v1" target="_blank" rel="noopener noreferrer">Mini model card on Hugging Face <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="student-option">
+              <h3>ThinkHere Compact</h3>
+              <span class="student-size">2.08 GB · Qwen3.5 2B</span>
+              <p class="body">Try “Explain the trend in this chart” or “What’s the main difference between these two proposals?”</p>
+              <a href="https://huggingface.co/ipattis/ThinkHere-Compact-Qwen3.5-2B-Qwen4-Distill-ONNX-v1" target="_blank" rel="noopener noreferrer">Compact model card on Hugging Face <span aria-hidden="true">↗</span></a>
+            </article>
           </div>
-          <h3>Download or resume</h3>
-          <p class="body">Sign in to <a href="https://app.thinkhere.ai/">ThinkHere</a>, choose
-            <strong>Qwen4 35B A3B</strong> and select <strong>Review Qwen4 download</strong>.
-            At a steady 100 Mbps, allow about 38 minutes for the transfer, plus time to prepare the model.</p>
-          <p class="body">Keep the tab open while downloading. Use <strong>Pause download</strong> to stop.
-            To continue later, open the app in the same browser profile and choose <strong>Resume Qwen4</strong>.
-            If a connection drops, <strong>Retry</strong> reuses completed parts.</p>
-          <h3>Chat with text or images</h3>
-          <p class="body">Attach an image and ask about it in the same message. You can ask follow-up questions
-            in the active chat. Saved chats keep the text. Reattach images after reopening a chat or switching models.</p>
-          <p class="body">Turn on <strong>Think</strong> for harder questions. Thinking takes extra time and uses part of the response
-            budget. The 8,192-token context includes the prompt, images, chat history and answer. If you run out
-            of space, shorten the prompt or start a new conversation.</p>
-          <p class="body">Qwen4 always picks the most likely next token. Temperature and Top-P are unavailable for
-            this model.</p>
-          <h3>If Qwen4 won’t load</h3>
-          <p class="body">Check free disk space and close other GPU-intensive apps. If WebGPU or memory is
-            limited, try <strong>Qwen3.5 2B</strong> for text and images with a 1.5 GB download.
-            To free space, select the <strong>×</strong> next to the saved amount or <strong>Cached</strong>
-            on the Qwen4 card. This removes the model files and keeps your conversations.</p>
+          <h3>How we distilled the models</h3>
+          <p class="body">We ran Qwen4 35B locally as a teacher. It answered synthetic prompts about writing, programming,
+            charts, document images and follow-up questions. We filtered out incomplete replies and checked tasks with known answers.
+            Each smaller Qwen3.5 model learned from 2,308 examples, including 281 with images. We held back 159 more for validation.
+            We used no user conversations.</p>
+          <p class="body">The students learned from the teacher’s final answers. Where the vocabularies aligned, we also passed
+            along the probabilities Qwen4 assigned to up to 16 possible next tokens. This gave the students information about
+            plausible alternatives at each step.</p>
+          <p class="body">We kept each student’s image encoder fixed and trained small, low-rank updates in its last 24 decoder
+            layers. Mini uses rank 16 and Compact uses rank 8. We packaged those updates with calibrated 4-bit text weights and
+            a 16-bit vision encoder in ONNX. Only the student runs in your browser. No teacher or extra adapter download is needed.</p>
+          <h3>What to expect</h3>
+          <p class="body">On 58 separate checks, Mini passed 23 and Compact passed 29. They passed 7 and 8 of the 8 image
+            questions respectively. Both missed all 8 arithmetic questions and struggled to predict code output.
+            Verify calculations and run code before relying on it. These small tests describe the tasks we tried.
+            The model cards give the full results, training details and source versions.</p>
+          <h3>Using the upcoming app release</h3>
+          <p class="body">Once the update is live, open <a href="https://app.thinkhere.ai/">the app</a> with a Free or Pro account.
+            In <strong>Models</strong>, choose <strong>ThinkHere Mini</strong> or <strong>ThinkHere Compact</strong>,
+            then select <strong>Load</strong>. Model files come from ThinkHere’s Cloudflare R2 storage. Hugging Face hosts the
+            documentation and a separate public copy. Your prompts and images stay on your device.</p>
+          <p class="body">Use a current desktop browser with WebGPU and support for 16-bit shaders (<code>shader-f16</code>).
+            We tested Chrome on an Apple M5 Max. Minimum memory and mobile performance remain unverified.
+            Close other GPU-intensive tabs if loading fails. Choose <strong>Cancel download</strong> to stop a transfer.
+            Load the model again in the same browser to reuse completed files.</p>
+          <p class="body">The 8,192-token limit includes your instructions, conversation, image and reply.
+            Use one image per message and reattach it for follow-ups. For multi-page PDFs the app reads the text.
+            To ask about a chart or a scan, attach a screenshot of the page. Neither model has a Think switch.</p>
+          <h3>Already downloaded the full Qwen4 model?</h3>
+          <p class="body">To free space now, open <strong>Models</strong> and select the × beside the saved amount on
+            the Qwen4 card. After the update, open <strong>Models</strong>
+            in the same browser and choose <strong>Manage cached data</strong>, then <strong>Remove Qwen4 files</strong>.
+            This removes only the retired download, including partial files. Your other models and saved chats stay in place.</p>
         </section>
 
         <section class="doc-section" id="quick-devices">
           <h2>Device Requirements</h2>
-          <p>These guidelines cover the smaller models. See <a href="#qwen4">Qwen4 setup</a> for its additional requirements.</p>
+          <p><a href="#thinkhere-models">Mini and Compact</a> also need WebGPU support for 16-bit shaders (shader-f16).</p>
 
           <div class="req-grid">
             <div class="req-item">
@@ -719,7 +758,7 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               3. Use ThinkHere without an account</h3>
             <p class="body">You can chat with SmolLM2 1.7B on the home page. A free account lets you choose
-              any of the nine models, attach images to compatible models and export chats.
+              among the available models, attach images to compatible models and export chats.
               <a href="#quick-tiers">Compare plans</a>.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
@@ -729,7 +768,7 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               4. Create a free account in ThinkHere</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              A free account gives you all nine chat models. To sign up, click
+              A free account gives you the full chat model library. To sign up, click
               <strong>Create Account</strong> on the ThinkHere homepage and provide your name and email address.
             </p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
@@ -751,7 +790,7 @@
               Your browser downloads the files and prepares the model for your device. It can reuse the files
               until you or your browser clear the saved data.</p>
             <p class="body">If a download stalls, check your connection and free disk space.
-              <a href="#qwen4">Qwen4</a> is an optional large download with its own pause and resume controls.</p>
+              Retry in the same browser to reuse completed files.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
         </section>
@@ -763,8 +802,7 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               6. How ThinkHere runs AI in the browser</h3>
-            <p class="body">ThinkHere selects a runtime for each model. WebLLM runs MLC models, Transformers.js
-              runs ONNX models, and the WebML Community runtime runs Qwen4 from GGUF files.</p>
+            <p class="body">ThinkHere selects a runtime for each model. WebLLM runs MLC models and Transformers.js runs ONNX models. The <a href="#thinkhere-models">Mini and Compact</a> release uses Transformers.js 4.3.2.</p>
             <ul class="doc-list">
               <li>Your browser downloads and stores the selected model on this device.</li>
               <li>The runtime prepares the model and uses WebGPU for hardware acceleration.</li>
@@ -813,8 +851,7 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               9. Why models are downloaded and cached locally</h3>
             <p class="body">Your device needs a local copy of the model files to generate answers.
-              The browser can use these files again the next time you open ThinkHere.
-              <a href="#qwen4">Qwen4</a> saves completed chunks in IndexedDB and the browser’s private file system.</p>
+              The browser can use these files again the next time you open ThinkHere.</p>
             <p class="body">To remove a download, use the × on its model card or open
               <strong>Manage cached data</strong>. Clearing browser site data can also erase conversations.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
@@ -826,8 +863,7 @@
               10. What happens when you close the tab</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">When
               you close the ThinkHere tab, the active AI session ends and the model is unloaded from
-              memory. Your browser normally keeps downloaded files and can reuse them next time.
-              If you paused Qwen4, return to the same browser profile to resume.</p>
+              memory. Your browser normally keeps downloaded files and can reuse them next time.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If you
               are signed in, your conversation history is saved in your browser's local storage and
               will be available when you return. If you are using ThinkHere without an account, or in a
@@ -979,9 +1015,9 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               18. Which models are available in ThinkHere?</h3>
-            <p class="body">Use SmolLM2 1.7B without an account or sign in for all nine
-              <a href="#quick-models">chat models</a>. The model selector shows download sizes and device guidance.
-              For text and images, options range from Qwen3.5 0.8B to <a href="#qwen4">Qwen4 35B A3B</a>.</p>
+            <p class="body">Use SmolLM2 1.7B without an account or sign in for the full
+              <a href="#quick-models">model library</a>. The model selector shows download sizes and device guidance.
+              For text and images, try Gemma 4 or Qwen3.5. <a href="#thinkhere-models">Mini and Compact</a> are coming to the app.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -991,7 +1027,7 @@
               19. Why the first model load takes time</h3>
             <p class="body">The browser downloads the selected model, saves the files and prepares the model
               for your GPU. Download time depends on the connection and size of the model. Loading from local
-              storage still takes time, especially for <a href="#qwen4">Qwen4</a>.</p>
+              storage still takes time, especially for larger models.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1010,7 +1046,7 @@
             <ul class="doc-list">
               <li>4 GB RAM — minimum for SmolLM2 1.7B</li>
               <li>8–12 GB RAM — comfortable for mid-size models</li>
-              <li>For <a href="#qwen4">Qwen4</a> we recommend 48 GB of unified memory or 32 GB of dedicated GPU memory.</li>
+              <li>The download size alone cannot predict whether a model will fit in GPU memory.</li>
             </ul>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
@@ -1046,12 +1082,11 @@
               <li>If the model fails to load, you may not have enough free RAM — close other applications and try again,
                 or
                 select a smaller model</li>
-              <li>For a high-memory desktop, check <a href="#qwen4">Qwen4 requirements</a> before downloading.
+              <li>For image chat with a smaller download, try Qwen3.5 0.8B.
               </li>
             </ul>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              model selector in the app shows the recommended minimum RAM for each model to help you
-              decide.</p>
+              model selector shows the download size and warns about device limitations it can detect.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
         </section>
@@ -1275,7 +1310,7 @@
               several minutes, try the following steps in order:</p>
             <ul class="doc-list" style="list-style:decimal; padding-left:16px;">
               <li>Check your internet connection and the download size shown in the model selector.</li>
-              <li>For <a href="#qwen4">Qwen4</a>, pause and resume in the same browser to keep completed parts.
+              <li>Retry in the same browser to reuse downloaded files.
                 Check that you have enough free space for the remaining download.</li>
               <li>Close other browser tabs and applications to free up RAM. If available memory drops too low, the model
                 may
@@ -1342,7 +1377,7 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               35. I do not have enough memory to load a model</h3>
             <p class="body">Close other tabs and GPU-intensive apps, then reload the model.
-              For <a href="#qwen4">Qwen4</a>, check both GPU memory and free disk space. A browser can support
+              Check both GPU memory and free disk space. A browser can support
               WebGPU while having too little memory to load the model.</p>
             <p class="body">If that doesn’t help, try Qwen3.5 0.8B for images or SmolLM2 1.7B for text.
               <a href="#quick-models">Compare download sizes</a>.</p>
@@ -1393,8 +1428,7 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               38. Do I need an account to use ThinkHere?</h3>
-            <p class="body">No. You can try SmolLM2 1.7B on the home page. Sign in for a choice of nine models
-              including <a href="#qwen4">Qwen4</a>. See <a href="pricing.html#compare">Compare plans</a>
+            <p class="body">No. You can try SmolLM2 1.7B on the home page. Sign in for the full model library. See <a href="pricing.html#compare">Compare plans</a>
               for the full list of features.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
@@ -1419,8 +1453,7 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               40. Why do models need to be downloaded?</h3>
             <p class="body">Model weights are the files your browser uses to generate answers on your device.
-              You only download the models you choose. Most need 600 MB to 3.8 GB.
-              <a href="#qwen4">Qwen4</a> needs up to 28.58 GB, including its vision files.</p>
+              You only download the models you choose. <a href="#thinkhere-models">Mini and Compact</a> need 813 MB and 2.08 GB respectively.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1441,7 +1474,7 @@
               most phones will experience browser crashes or fail to load models completely.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">For
               the best experience, use ThinkHere on a desktop or laptop with Chrome 113+, Edge 113+, or
-              Safari 18+. <a href="#qwen4">Qwen4</a> is available on compatible desktops and laptops only.</p>
+              Safari 18+. We tested <a href="#thinkhere-models">Mini and Compact</a> on desktop Chrome.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
         </section>
