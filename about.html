@@ -199,6 +199,9 @@
       padding: 20px;
     }
 
+    .arch-qwen4 { grid-column: 1 / -1; }
+    .arch-qwen4 a { color: var(--pill-text); text-underline-offset: 3px; }
+
     .arch-card h4 {
       font-family: var(--font-mono);
       font-size: 0.78rem;
@@ -500,13 +503,13 @@
         <a class="page-nav" href="guide.html">Guide</a>
         <a class="page-nav" href="pricing.html">Pricing</a>
         <div class="page-theme-toggle">
-          <button class="page-theme-btn active" id="btn-dark" onclick="setTheme('dark')">
+          <button class="page-theme-btn active" id="btn-dark" onclick="setTheme('dark')" aria-label="Dark theme">
             <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
               <path d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" />
             </svg>
           </button>
-          <button class="page-theme-btn" id="btn-light" onclick="setTheme('light')">
+          <button class="page-theme-btn" id="btn-light" onclick="setTheme('light')" aria-label="Light theme">
             <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
               <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
               <path
@@ -574,16 +577,15 @@
 
       <!-- How It Works — Three Architectures -->
       <section class="how-section">
-        <h2 class="section-title">Two paths to <em>in-browser</em> AI</h2>
-        <p class="how-description">ThinkHere supports two inference backends, each with its own trade-offs.
-          Both use WebGPU for GPU acceleration, and all model weights are cached in your browser after the first
-          download.</p>
+        <h2 class="section-title">Three ways to run AI <em>in your browser</em></h2>
+        <p class="how-description">Choose a model and ThinkHere loads the software that runs it.
+          Each runtime can use WebGPU to process your prompts on your own device.</p>
 
         <div class="arch-columns">
           <div class="arch-card">
             <h4>WebLLM + MLC</h4>
             <div class="arch-flow">
-              <div class="arch-flow-step">HuggingFace<span class="step-sub">MLC-format weights</span></div>
+              <div class="arch-flow-step">Model download<span class="step-sub">MLC-format weights</span></div>
               <div class="arch-flow-arrow"><svg viewBox="0 0 12 18">
                   <line x1="6" y1="0" x2="6" y2="12" stroke="currentColor" stroke-width="1.5" />
                   <polyline points="2.5,9.5 6,14 9.5,9.5" fill="none" stroke="currentColor" stroke-width="1.5" />
@@ -617,7 +619,7 @@
           <div class="arch-card">
             <h4>Transformers.js + ONNX Runtime Web</h4>
             <div class="arch-flow">
-              <div class="arch-flow-step">HuggingFace<span class="step-sub">ONNX-format model graph + weights</span>
+              <div class="arch-flow-step">Cloudflare R2<span class="step-sub">ONNX-format model graph + weights</span>
               </div>
               <div class="arch-flow-arrow"><svg viewBox="0 0 12 18">
                   <line x1="6" y1="0" x2="6" y2="12" stroke="currentColor" stroke-width="1.5" />
@@ -653,9 +655,18 @@
             <p>Gemma 4 E2B, Gemma 4 E4B, Qwen3.5 0.8B, Qwen3.5 2B, Qwen3.5 4B</p>
           </div>
 
+          <div class="arch-card arch-qwen4">
+            <h4>GGUF + WebGPU</h4>
+            <p><strong>Qwen4 35B A3B</strong> can answer questions about text and images.
+              Turn on Think when you want it to spend more time on a problem.</p>
+            <p>The WebML Community runtime reads the GGUF files in chunks from ThinkHere’s Cloudflare R2 storage.
+              Your browser saves completed chunks, so you can pause and resume the download.</p>
+            <div class="arch-label">Before you download</div>
+            <p>Allow about 30 GB of free storage and use a desktop or laptop with ample GPU memory.
+              <a href="guide.html#qwen4">Check Qwen4 requirements</a></p>
+          </div>
         </div>
-        <div class="arch-shared">Both methods use WebGPU for GPU acceleration. All model weights are cached in your
-          browser after the first download — no server involved.</div>
+        <div class="arch-shared">Your browser can reuse saved model files. Prompts and images are processed on your device.</div>
       </section>
 
       <!-- CTA -->

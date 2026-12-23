@@ -524,8 +524,6 @@
 
     @media (max-width: 680px) {
       .pricing-inner { padding: 40px 16px 32px; }
-      .page-header-right .page-theme-toggle,
-      .page-header-right .btn-top-ghost { display: none; }
     }
   </style>
 </head>
@@ -608,7 +606,7 @@
             <a class="btn-top-ghost" href="https://app.thinkhere.ai/?mode=signup">Create free account</a>
             <div class="tier-includes">Everything in No account, plus</div>
             <ul class="tier-list">
-              <li><span class="check">&#10003;</span>All 8 AI models, including ones that read images</li>
+              <li><span class="check">&#10003;</span>All 9 AI models, including Qwen4 for text and images</li>
               <li><span class="check">&#10003;</span>Upload images and audio</li>
               <li><span class="check">&#10003;</span>Export your conversations</li>
               <li><span class="check">&#10003;</span>Longer conversations without losing track</li>
@@ -627,7 +625,7 @@
               <li><span class="check">&#10003;</span>Answers from your own documents, stored on your device</li>
               <li><span class="check">&#10003;</span>Custom instructions so every answer fits your role</li>
               <li><span class="check">&#10003;</span>Voice transcription, processed locally</li>
-              <li><span class="check">&#10003;</span>Control over how creative or precise answers are</li>
+              <li><span class="check">&#10003;</span>Creativity controls on supported models</li>
             </ul>
           </div>
 
@@ -661,7 +659,7 @@
                   <td><span class="check">&#10003;</span></td>
                 </tr>
                 <tr>
-                  <td class="feature-name">All 8 models<span class="feature-sub">Including models that read images and PDFs</span></td>
+                  <td class="feature-name">All 9 models<span class="feature-sub">Including models that read images and PDFs</span></td>
                   <td><span class="dash">&ndash;</span></td>
                   <td><span class="check">&#10003;</span></td>
                   <td><span class="check">&#10003;</span></td>
@@ -715,7 +713,7 @@
                   <td><span class="check">&#10003;</span></td>
                 </tr>
                 <tr>
-                  <td class="feature-name">Creativity settings<span class="feature-sub">More creative or more precise answers</span></td>
+                  <td class="feature-name">Creativity settings<span class="feature-sub">Available on models that support sampling</span></td>
                   <td><span class="dash">&ndash;</span></td>
                   <td><span class="dash">&ndash;</span></td>
                   <td><span class="check">&#10003;</span></td>
@@ -793,7 +791,7 @@
             </div>
             <div class="req-item">
               <div class="req-label">Memory</div>
-              <div class="req-value">4 GB RAM or more<span>The largest models need 6 GB</span></div>
+              <div class="req-value">4 GB RAM for SmolLM2<span>Qwen4 needs a high-memory GPU</span></div>
             </div>
             <div class="req-item">
               <div class="req-label">Device</div>
@@ -813,7 +811,13 @@
             <details>
               <summary>Do I need an account to use ThinkHere?</summary>
               <p>No. Open thinkhere.ai in a supported browser and start chatting straight away. A free account
-                unlocks all 8 models, image and audio upload, and conversation export.</p>
+                unlocks all 9 models, image and audio upload, and conversation export.</p>
+            </details>
+            <details>
+              <summary>Do I need Pro to use Qwen4?</summary>
+              <p>No. Qwen4 35B A3B is included with a free account. You’ll need desktop WebGPU and about
+                30 GB of free storage. We recommend 32 GB of unified memory or a GPU with 24 GB of VRAM.
+                <a href="guide.html#qwen4">Check your device and review the download</a>.</p>
             </details>
             <details>
               <summary>Does upgrading change where my data goes?</summary>
@@ -833,8 +837,8 @@
             </details>
             <details>
               <summary>Why is there a download the first time?</summary>
-              <p>The AI model has to live on your device to run there. The first load downloads it once. After
-                that it opens from your browser's cache in seconds.</p>
+              <p>The model runs on your device, so your browser downloads the files you choose and keeps them for
+                later visits. Qwen4 is the largest download at up to 28.58 GB. You can pause and resume it.</p>
             </details>
             <details>
               <summary>Can I cancel Pro?</summary>

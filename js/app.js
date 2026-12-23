@@ -380,6 +380,8 @@ async function checkStorageAvailability() {
   try {
     if (navigator.storage && navigator.storage.estimate) {
       const est = await navigator.storage.estimate();
+      // Chromium can return a fixed 10 GiB allowance for privacy.
+      if (est.quota - est.usage === 10 * 1024 ** 3) return null;
       const quotaMB = Math.round((est.quota || 0) / 1e6);
       const usageMB = Math.round((est.usage || 0) / 1e6);
       return { quotaMB, usageMB, availableMB: quotaMB - usageMB };

@@ -567,11 +567,18 @@ a.logo-product:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: safe center;
+  overflow-y: auto;
   padding: 40px 24px;
   gap: 20px;
   animation: fadeUp 0.55s ease both;
   text-align: center;
+}
+
+.intro-section .model-guide-link { font-size: 0.82rem; }
+.model-guide-link a {
+  color: var(--pill-text);
+  text-underline-offset: 3px;
 }
 
 .intro-section h2 {
@@ -2285,12 +2292,59 @@ ul.doc-list li::before {
   box-shadow: 0 1px 4px var(--shadow);
 }
 
-@media (max-width: 680px) {
-  .page-header {
-    padding: 16px;
+/* Keep the model guide and account links visible on small screens. */
+.page-header .page-nav { color: var(--text-muted); }
+.page-header .page-nav:hover { color: var(--accent); }
+
+@media (max-width: 740px) {
+  .page-wrap .page-header {
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    padding: 10px 12px;
   }
 
-  .page-header-right {
-    gap: 8px;
+  .page-wrap .page-header-right { display: contents; }
+  .page-header-logo { margin-right: auto; }
+  .page-header .btn-top-ghost,
+  .page-header .btn-top-solid {
+    font-size: 12px;
+    white-space: nowrap;
+    padding: 6px 10px;
+  }
+
+  .page-header::after {
+    content: "";
+    flex-basis: 100%;
+    order: 1;
+  }
+
+  .page-header .page-nav {
+    order: 2;
+    padding: 6px 0;
+  }
+
+  .page-header .page-theme-toggle { order: 3; }
+  .page-wrap .doc-section { scroll-margin-top: 96px; }
+
+  .topbar {
+    height: auto;
+    padding: 7px 12px;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+  .topbar-meta { flex: 1; }
+  .topbar-nav {
+    order: 1;
+    flex-basis: 100%;
+    justify-content: space-between;
+  }
+  .topbar-link { padding: 5px 6px; }
+  .intro-section { gap: 12px; padding: 24px 16px; }
+  #webgpuCheck:empty, #deviceBanners:empty { display: none; }
+  .upgrade-banner {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+    line-height: 1.5;
   }
 }

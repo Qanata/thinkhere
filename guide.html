@@ -32,6 +32,20 @@
       scroll-margin-top: 80px;
     }
 
+    .doc-section a { color: var(--pill-text); text-underline-offset: 3px; }
+    [data-theme="dark"] #qwen4 {
+      --text-muted: #aaaabe;
+      --pill-text: #eb966c;
+    }
+
+    #qwen4 .steps { max-width: 800px; }
+    #qwen4 .step { min-width: 185px; }
+    #qwen4 .step-num { color: var(--pill-text); }
+    #qwen4 .step-text strong { display: block; margin-bottom: 4px; }
+    #qwen4 p.body a { color: var(--pill-text); text-decoration: underline; }
+    #qwen4 h3 { margin: 24px 0 8px; font-size: 1.05rem; }
+    #qwen4 p.body strong { color: var(--text); font-weight: 600; }
+
     /* Getting started steps */
     .steps {
       display: flex;
@@ -149,6 +163,10 @@
       margin: 20px 0;
     }
 
+    @media (max-width: 620px) {
+      .req-grid { grid-template-columns: 1fr; }
+    }
+
     .req-item {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -261,13 +279,13 @@
         <a class="page-nav" href="guide.html">Guide</a>
         <a class="page-nav" href="pricing.html">Pricing</a>
         <div class="page-theme-toggle">
-          <button class="page-theme-btn active" id="btn-dark" onclick="setTheme('dark')">
+          <button class="page-theme-btn active" id="btn-dark" onclick="setTheme('dark')" aria-label="Dark theme">
             <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
               <path d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" />
             </svg>
           </button>
-          <button class="page-theme-btn" id="btn-light" onclick="setTheme('light')">
+          <button class="page-theme-btn" id="btn-light" onclick="setTheme('light')" aria-label="Light theme">
             <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
               <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
               <path
@@ -287,8 +305,9 @@
         <ul>
           <li><a href="#quick-start">Quick Start</a></li>
           <li><a href="#quick-tiers">Feature Tiers</a></li>
-          <li><a href="#quick-devices">Device Requirements</a></li>
           <li><a href="#quick-models">Chat Models</a></li>
+          <li><a href="#qwen4">Qwen4 Setup</a></li>
+          <li><a href="#quick-devices">Device Requirements</a></li>
         </ul>
         <div class="nav-divider"></div>
         <div class="nav-other-label">Help Articles</div>
@@ -347,7 +366,7 @@
             </div>
             <div class="step">
               <div class="step-num">Step 2</div>
-              <div class="step-text">Choose from 8 models and click <strong>Load</strong></div>
+              <div class="step-text">Choose from 9 models. Review the size before downloading.</div>
             </div>
             <div class="step">
               <div class="step-num">Step 3</div>
@@ -355,8 +374,9 @@
             </div>
           </div>
 
-          <p>The first load downloads model weights (600 MB&ndash;4.5 GB depending on the model). After that, the model
-            loads from your browser's cache in seconds.</p>
+          <p>Most models need about 600 MB to 3.8 GB for the first download.
+            <a href="#qwen4">Qwen4 35B A3B</a> is the largest at up to 28.58 GB.
+            Your browser can reuse saved files on later visits.</p>
         </section>
 
         <section class="doc-section" id="quick-tiers">
@@ -400,7 +420,7 @@
                   <td><span class="check">&#10003;</span></td>
                 </tr>
                 <tr>
-                  <td class="feature-name">All 8 models</td>
+                  <td class="feature-name">All 9 models</td>
                   <td><span class="dash">&mdash;</span></td>
                   <td><span class="check">&#10003;</span></td>
                   <td><span class="check">&#10003;</span></td>
@@ -427,8 +447,7 @@
                 </tr>
                 <tr>
                   <td class="feature-name">Creativity settings <br><span
-                      style="font-weight:400; font-size:0.75rem; color:var(--text-dim);">Temperature &amp; generation
-                      controls</span></td>
+                      style="font-weight:400; font-size:0.75rem; color:var(--text-dim);">Generation controls on supported models</span></td>
                   <td><span class="dash">&mdash;</span></td>
                   <td><span class="dash">&mdash;</span></td>
                   <td><span class="check">&#10003;</span></td>
@@ -452,9 +471,9 @@
           </div>
         </section>
 
-        <section class="doc-section" id="quick-devices">
+        <section class="doc-section" id="quick-models">
           <h2>Chat Models</h2>
-          <p>The free tier on thinkhere.ai includes SmolLM2 1.7B. All 8 models are available with a free account at <a
+          <p>The free tier on thinkhere.ai includes SmolLM2 1.7B. All 9 models are available with a free account at <a
               href="https://app.thinkhere.ai" style="color: var(--accent); text-decoration: none;">app.thinkhere.ai</a>.
           </p>
 
@@ -484,6 +503,14 @@
                   <td>Gemma</td>
                   <td>Transformers.js</td>
                   <td>~2.1 GB</td>
+                  <td><span class="check">&#10003;</span></td>
+                  <td>Logged In</td>
+                </tr>
+                <tr>
+                  <td class="model-name"><a href="#qwen4">Qwen4 35B A3B</a></td>
+                  <td>Qwen</td>
+                  <td>GGUF + WebGPU</td>
+                  <td>28.58 GB</td>
                   <td><span class="check">&#10003;</span></td>
                   <td>Logged In</td>
                 </tr>
@@ -539,10 +566,9 @@
             </table>
           </div>
 
-          <p>Model sizes are approximate download sizes. Larger models generally produce higher quality output but
-            require
-            more RAM and generate tokens more slowly. Models marked as multi-modal support image and PDF input alongside
-            text.</p>
+          <p>Sizes are approximate. Multimodal models can answer questions about images as well as text.
+            For a smaller download with vision, try Qwen3.5 0.8B or 2B.
+            See the <a href="#qwen4">Qwen4 setup guide</a> before choosing the largest model.</p>
 
           <h3 style="margin: 36px 0 16px;">Supporting models</h3>
           <p>ThinkHere also uses the following models behind the scenes for Pro features. All run entirely on-device via
@@ -579,9 +605,52 @@
           </div>
         </section>
 
-        <section class="doc-section" id="quick-models">
+        <section class="doc-section" id="qwen4" aria-labelledby="qwen4-heading">
+          <span class="section-number">Desktop setup</span>
+          <h2 class="section-heading" id="qwen4-heading">Qwen4 35B A3B</h2>
+          <p class="body">Ask Qwen4 to explain a chart, compare two passages or work through a problem.
+            It runs locally on your GPU. A free account includes Qwen4, and you choose when to download it.</p>
+          <div class="steps">
+            <div class="step">
+              <div class="step-num">Browser</div>
+              <div class="step-text"><strong>Desktop WebGPU</strong>Use recent Chrome or Edge with hardware
+                acceleration and 16-bit shader support.</div>
+            </div>
+            <div class="step">
+              <div class="step-num">Memory</div>
+              <div class="step-text"><strong>32 GB unified</strong>Or a dedicated GPU with 24 GB of VRAM.
+                These are recommendations. Available memory varies.</div>
+            </div>
+            <div class="step">
+              <div class="step-num">Storage</div>
+              <div class="step-text"><strong>30 GB free</strong>The first download includes vision and can
+                use up to 28.58 GB of data.</div>
+            </div>
+          </div>
+          <h3>Download or resume</h3>
+          <p class="body">Sign in to <a href="https://app.thinkhere.ai/">ThinkHere</a>, choose
+            <strong>Qwen4 35B A3B</strong> and select <strong>Review Qwen4 download</strong>.
+            At a steady 100 Mbps, allow about 38 minutes for the transfer, plus time to prepare the model.</p>
+          <p class="body">Keep the tab open while downloading. Use <strong>Pause download</strong> to stop.
+            To continue later, open the app in the same browser profile and choose <strong>Resume Qwen4</strong>.
+            If a connection drops, <strong>Retry</strong> reuses completed parts.</p>
+          <h3>Chat with text or images</h3>
+          <p class="body">Attach an image and ask a question about it in the same message. Turn on
+            <strong>Think</strong> for harder questions. Thinking takes extra time and uses part of the response
+            budget. The 8,192-token context includes the prompt, images, chat history and answer. If you run out
+            of space, shorten the prompt or start a new conversation.</p>
+          <p class="body">Qwen4 always picks the most likely next token. Temperature and Top-P are unavailable for
+            this model.</p>
+          <h3>If Qwen4 won’t load</h3>
+          <p class="body">Check free disk space and close other GPU-intensive apps. If WebGPU or memory is
+            limited, try <strong>Qwen3.5 2B</strong> for text and images with a 1.5 GB download.
+            To free space, select the <strong>×</strong> next to the saved amount or <strong>Cached</strong>
+            on the Qwen4 card. This removes the model files and keeps your conversations.</p>
+        </section>
+
+        <section class="doc-section" id="quick-devices">
           <h2>Device Requirements</h2>
-          <p>ThinkHere runs AI inference on your local hardware, so device capability matters.</p>
+          <p>These guidelines cover the smaller models. See <a href="#qwen4">Qwen4 setup</a> for its additional requirements.</p>
 
           <div class="req-grid">
             <div class="req-item">
@@ -636,41 +705,20 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               2. How to start using ThinkHere</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">To
-              begin, open ThinkHere in a supported browser on a compatible device. No installation is
-              required — ThinkHere runs entirely in the browser tab.</p>
-            <ul class="doc-list" style="list-style:decimal; padding-left:16px;">
-              <li>Open <a href="https://thinkhere.ai">thinkhere.ai</a> in Chrome 113+, Edge 113+, or Safari 18+.</li>
-              <li>ThinkHere will check that your browser supports WebGPU. If it does, you will be taken straight to the
-                chat
-                interface.</li>
-              <li>Without an account, SmolLM2 1.7B loads automatically. The first load includes a model download of ~1
-                GB,
-                so allow a few minutes depending on your connection.</li>
-              <li>Once the model is ready, type your first message and start chatting. All processing happens on your
-                device.</li>
-              </ol>
-              <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If
-                you want access to more models and features, <a href="#create-a-free-account-in-thinkhere">create a free
-                  account</a>.</p>
-              <div class="back-link"><a href="#top">↑ Back to top</a></div>
+            <p class="body">Open <a href="https://thinkhere.ai/">thinkhere.ai</a> in a supported browser.
+              Choose <strong>Load Model</strong> to download SmolLM2 1.7B (about 1 GB).
+              When it’s ready, type a message to start chatting. To choose from the full model library,
+              <a href="#create-a-free-account-in-thinkhere">create a free account</a>.</p>
+            <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
           <article class="article" id="use-thinkhere-without-an-account">
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               3. Use ThinkHere without an account</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">No
-              account is required to use ThinkHere. Visit the site in a supported browser and you can start
-              chatting immediately with SmolLM2 1.7B — a fast, lightweight chat model optimized for on-device use.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              no-account experience gives you a clean, fast path into local AI with no sign-up friction.
-              It is ideal for trying ThinkHere for the first time or for one-off conversations you do not need to save.
-            </p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              Without an account you do not get conversation history, export, the full model library, system
-              prompts, or knowledge base features. <a href="#what-you-get-with-a-free-account">See what a free account
-                unlocks.</a></p>
+            <p class="body">You can chat with SmolLM2 1.7B on the home page. A free account lets you choose
+              any of the nine models, attach images to compatible models and export chats.
+              <a href="#quick-tiers">Compare plans</a>.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -679,7 +727,7 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               4. Create a free account in ThinkHere</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              Creating a free account unlocks the full ThinkHere experience at no cost. To sign up, click
+              A free account gives you all nine chat models. To sign up, click
               <strong>Create Account</strong> on the ThinkHere homepage and provide your name and email address.
             </p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
@@ -689,7 +737,7 @@
               whether you are signed in.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Your
               account stores your preferences, settings, and feature access only. <a
-                href="#what-you-get-with-a-free-account">See everything a free account includes.</a></p>
+                href="#quick-tiers">See everything a free account includes.</a></p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -697,19 +745,11 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               5. Your first model in ThinkHere</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              first time you load a model in ThinkHere, the browser downloads the model weights (typically
-              600 MB–4.5 GB depending on the model), stores them in your browser's Cache Storage, and compiles them for
-              your
-              specific GPU using WebGPU shader compilation. This only happens once per model.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">On
-              subsequent visits, the model loads from the local cache in seconds. You do not need to
-              download it again unless you clear your browser's cached data.</p>
-            <div class="notice-banner" style="margin:20px 0; max-width: 800px;">
-
-              <p>If the first load seems to stall, check your network connection and make sure you have at least 6 GB of
-                free RAM. Closing other browser tabs frees up memory and can help.</p>
-            </div>
+            <p class="body">Start with SmolLM2 1.7B on the home page, or sign in and choose a model in the app.
+              Your browser downloads the files and prepares the model for your device. It can reuse the files
+              until you or your browser clear the saved data.</p>
+            <p class="body">If a download stalls, check your connection and free disk space.
+              <a href="#qwen4">Qwen4</a> is an optional large download with its own pause and resume controls.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
         </section>
@@ -721,20 +761,12 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               6. How ThinkHere runs AI in the browser</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              ThinkHere uses two key pieces of browser technology to run AI locally: WebGPU for
-              GPU-accelerated compute, and the WebLLM framework to manage the model pipeline.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">When
-              you send a message, ThinkHere processes it entirely within the browser tab. The model
-              receives your prompt, generates a response token by token, and streams it back to the interface — all
-              without
-              any network request leaving your device. The full pipeline looks like this:</p>
+            <p class="body">ThinkHere selects a runtime for each model. WebLLM runs MLC models, Transformers.js
+              runs ONNX models, and the WebML Community runtime runs Qwen4 from GGUF files.</p>
             <ul class="doc-list">
-              <li>Model weights are downloaded once and cached in the browser's Cache Storage</li>
-              <li>On load, WebLLM compiles the model for your GPU using WebGPU shader compilation</li>
-              <li>Your prompt is tokenised and passed to the model running on your GPU</li>
-              <li>The model generates a response locally and streams it to the chat interface</li>
-              <li>Nothing in this process involves a server — it is entirely on-device</li>
+              <li>Your browser downloads and stores the selected model on this device.</li>
+              <li>The runtime prepares the model and uses WebGPU for hardware acceleration.</li>
+              <li>Your browser processes your prompt locally and displays the response as the model generates it.</li>
             </ul>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
@@ -763,7 +795,7 @@
               8. What WebLLM does in ThinkHere</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">WebLLM
               is an open-source framework for running large language models in web browsers. ThinkHere
-              uses WebLLM to handle model loading, tokenisation, context management, and inference scheduling — all
+              uses WebLLM for SmolLM2, Llama and Mistral. It handles loading, tokenisation and generation
               inside
               the browser.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">For
@@ -778,18 +810,11 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               9. Why models are downloaded and cached locally</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              Because ThinkHere runs the AI model on your device, your browser needs access to the model
-              weights — the large files that define how the model thinks and responds. These are downloaded from Qanata
-              Lab's servers on first use and stored in your browser's Cache Storage.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              download is the only part of ThinkHere that requires an internet connection for inference.
-              Once cached, the model loads locally in seconds on future visits, and every conversation happens entirely
-              on-device with no network activity.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Model
-              files are typically 600 MB–4.5 GB. You can clear cached models at any time in the app or through your
-              browser's
-              storage settings.</p>
+            <p class="body">Your device needs a local copy of the model files to generate answers.
+              The browser can use these files again the next time you open ThinkHere.
+              <a href="#qwen4">Qwen4</a> saves completed chunks in IndexedDB and the browser’s private file system.</p>
+            <p class="body">To remove a download, use the × on its model card or open
+              <strong>Manage cached data</strong>. Clearing browser site data can also erase conversations.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -799,9 +824,8 @@
               10. What happens when you close the tab</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">When
               you close the ThinkHere tab, the active AI session ends and the model is unloaded from
-              memory. The model weights remain cached in your browser's Cache Storage, so the next time you open
-              ThinkHere
-              the model loads quickly without a re-download.</p>
+              memory. Your browser normally keeps downloaded files and can reuse them next time.
+              If you paused Qwen4, return to the same browser profile to resume.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If you
               are signed in, your conversation history is saved in your browser's local storage and
               will be available when you return. If you are using ThinkHere without an account, or in a
@@ -921,14 +945,8 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               16. What you get with no account</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              Without an account you get immediate access to ThinkHere with no sign-up required. You can start
-              chatting with SmolLM2 1.7B — a fast, lightweight chat model — as soon as the model has downloaded and
-              cached
-              on your device.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              no-account experience is the fastest way to try local AI. It is intentionally simple: one
-              model, no history, no advanced controls. Everything still runs locally on your device.</p>
+            <p class="body">You can load SmolLM2 1.7B on the home page and work with text files locally.
+              <a href="#quick-models">See all models</a> for more options when signed in.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -959,22 +977,9 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               18. Which models are available in ThinkHere?</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              Without an account, ThinkHere gives you access to <strong>SmolLM2 1.7B</strong> — a fast,
-              lightweight chat model optimized for on-device inference. It is a good starting point for most tasks and
-              works
-              well on a wide range of hardware.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">With a
-              free signed-in account, the full model library is available — currently eight models and
-              growing. Models vary in size, capability, and hardware requirements. Larger models produce higher quality
-              output but require more RAM and take longer to load. Smaller models are faster and work on lighter
-              hardware.
-            </p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              in-app model selector shows available models alongside their approximate size and
-              recommended RAM. Check the <a href="https://thinkhere.ai/docs.html">ThinkHere Docs</a> for the current
-              full
-              model list.</p>
+            <p class="body">Use SmolLM2 1.7B without an account or sign in for all nine
+              <a href="#quick-models">chat models</a>. The model selector shows download sizes and device guidance.
+              For text and images, options range from Qwen3.5 0.8B to <a href="#qwen4">Qwen4 35B A3B</a>.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -982,22 +987,10 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               19. Why the first model load takes time</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              first load involves three steps that do not repeat on subsequent visits:</p>
-            <ul class="doc-list" style="list-style:decimal; padding-left:16px;">
-              <li><strong>Download</strong> — model weights (600 MB–4.5 GB depending on the model) are downloaded from
-                Qanata
-                Lab's
-                servers over HTTPS.</li>
-              <li><strong>Cache</strong> — the weights are stored in your browser's Cache Storage so they are available
-                locally in future.</li>
-              <li><strong>Compile</strong> — WebLLM compiles the model for your specific GPU using WebGPU shader
-                compilation. This step can take 30–60 seconds on first run.</li>
-              </ol>
-              <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-                After this one-time setup, the model loads from the local cache in seconds on every subsequent
-                visit.</p>
-              <div class="back-link"><a href="#top">↑ Back to top</a></div>
+            <p class="body">The browser downloads the selected model, saves the files and prepares the model
+              for your GPU. Download time depends on the connection and size of the model. Loading from local
+              storage still takes time, especially for <a href="#qwen4">Qwen4</a>.</p>
+            <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
           <article class="article" id="how-much-ram-do-i-need">
@@ -1005,7 +998,7 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               20. How much RAM do I need?</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">You
-              need at least <strong>4 GB of RAM</strong> to run the smallest model (SmolLM2 1.7B). Larger
+              need at least <strong>4 GB of RAM</strong> to run SmolLM2 1.7B. Larger
               models require more — the in-app model selector shows recommended RAM for each option.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">RAM
               available to ThinkHere is shared with your operating system, browser, and other open
@@ -1015,7 +1008,7 @@
             <ul class="doc-list">
               <li>4 GB RAM — minimum for SmolLM2 1.7B</li>
               <li>8–12 GB RAM — comfortable for mid-size models</li>
-              <li>16 GB+ RAM — recommended for larger, higher-quality models</li>
+              <li>For <a href="#qwen4">Qwen4</a> we recommend 32 GB of unified memory or 24 GB of dedicated GPU memory.</li>
             </ul>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
@@ -1051,7 +1044,7 @@
               <li>If the model fails to load, you may not have enough free RAM — close other applications and try again,
                 or
                 select a smaller model</li>
-              <li>If quality is the priority and your device has 16 GB+ RAM, try one of the larger models in the library
+              <li>For a high-memory desktop, check <a href="#qwen4">Qwen4 requirements</a> before downloading.
               </li>
             </ul>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
@@ -1074,7 +1067,7 @@
               questions about it, summarise it, or use it as reference material.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
               Uploaded files are processed locally in your browser. They are not sent to Qanata Lab's servers.
-              File upload is available to signed-in users on the free account tier and above.</p>
+              You can attach text files on the home page. Sign in to use images with a compatible model.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Check
               the ThinkHere app for the current list of supported file types and any size limits, as
               these may be updated as the product develops.</p>
@@ -1096,7 +1089,7 @@
               the
               model can answer questions grounded in your own material rather than just its training data.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              knowledge base is available to signed-in users on the free account tier and above.</p>
+              knowledge base is available on Pro.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1279,12 +1272,9 @@
               loading progress bar has stopped moving or the model has not finished loading after
               several minutes, try the following steps in order:</p>
             <ul class="doc-list" style="list-style:decimal; padding-left:16px;">
-              <li>Check your internet connection. The first load requires a 600 MB–4.5 GB download. A slow or
-                interrupted
-                connection can cause the download to stall. Refresh the page to try again.</li>
-              <li>Refresh the page. ThinkHere will resume from the cached portion of the download if part of it
-                completed.
-              </li>
+              <li>Check your internet connection and the download size shown in the model selector.</li>
+              <li>For <a href="#qwen4">Qwen4</a>, pause and resume in the same browser to keep completed parts.
+                Check that you have enough free space for the remaining download.</li>
               <li>Close other browser tabs and applications to free up RAM. If available memory drops too low, the model
                 may
                 fail to load.</li>
@@ -1349,19 +1339,12 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               35. I do not have enough memory to load a model</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If
-              ThinkHere fails with a memory error, or the tab crashes during model loading, your device
-              does not have enough free RAM for the selected model.</p>
-            <ul class="doc-list" style="list-style:decimal; padding-left:16px;">
-              <li>Close other browser tabs — each tab uses memory that ThinkHere needs.</li>
-              <li>Close other applications running in the background.</li>
-              <li>Select a smaller model. The minimum is 4 GB of RAM for SmolLM2 1.7B. Larger models require more.</li>
-              <li>Restart your browser with only ThinkHere open before attempting to load the model again.</li>
-              </ol>
-              <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If
-                you consistently cannot load even the smallest model after following these steps, your device
-                may not meet the minimum requirements. ThinkHere requires at least 6 GB of available RAM.</p>
-              <div class="back-link"><a href="#top">↑ Back to top</a></div>
+            <p class="body">Close other tabs and GPU-intensive apps, then reload the model.
+              For <a href="#qwen4">Qwen4</a>, check both GPU memory and free disk space. A browser can support
+              WebGPU while having too little memory to load the model.</p>
+            <p class="body">If that doesn’t help, try Qwen3.5 0.8B for images or SmolLM2 1.7B for text.
+              <a href="#quick-models">Compare download sizes</a>.</p>
+            <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
           <article class="article" id="the-app-works-on-one-browser-but-not-another">
@@ -1408,14 +1391,9 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               38. Do I need an account to use ThinkHere?</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">No.
-              You can start using ThinkHere immediately without creating an account. Visit the site in a
-              supported browser and SmolLM2 1.7B loads automatically after a one-time model download.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">A free
-              account unlocks more models, conversation history, system prompts, file upload, and the
-              knowledge base. See <a href="#thinkhere-pricing-and-tiers-explained">ThinkHere pricing and tiers
-                explained</a>
-              for the full comparison.</p>
+            <p class="body">No. You can try SmolLM2 1.7B on the home page. Sign in for a choice of nine models
+              including <a href="#qwen4">Qwen4</a>. See <a href="pricing.html#compare">Compare plans</a>
+              for the full list of features.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1438,15 +1416,9 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               40. Why do models need to be downloaded?</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              Because ThinkHere runs the AI model on your device rather than on a server, your browser needs
-              the model files available locally. Model weights — the data that defines how the model responds — are
-              Typically 600 MB–4.5 GB and cannot be generated or approximated on the fly.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              download happens once per model. After that, ThinkHere loads the model from your browser's
-              local cache in seconds. You only need an internet connection for the initial download, not for ongoing
-              use.
-            </p>
+            <p class="body">Model weights are the files your browser uses to generate answers on your device.
+              You only download the models you choose. Most need 600 MB to 3.8 GB.
+              <a href="#qwen4">Qwen4</a> needs up to 28.58 GB, including its vision files.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1467,7 +1439,7 @@
               most phones will experience browser crashes or fail to load models completely.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">For
               the best experience, use ThinkHere on a desktop or laptop with Chrome 113+, Edge 113+, or
-              Safari 18+ and at least 6 GB of free RAM.</p>
+              Safari 18+. <a href="#qwen4">Qwen4</a> is available on compatible desktops and laptops only.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
         </section>

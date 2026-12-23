@@ -378,13 +378,13 @@
         <a class="page-nav" href="guide.html">Guide</a>
         <a class="page-nav" href="pricing.html">Pricing</a>
         <div class="page-theme-toggle">
-          <button class="page-theme-btn active" id="btn-dark" onclick="setTheme('dark')">
+          <button class="page-theme-btn active" id="btn-dark" onclick="setTheme('dark')" aria-label="Dark theme">
             <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
               <path d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" />
             </svg>
           </button>
-          <button class="page-theme-btn" id="btn-light" onclick="setTheme('light')">
+          <button class="page-theme-btn" id="btn-light" onclick="setTheme('light')" aria-label="Light theme">
             <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
               <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
               <path
@@ -420,6 +420,10 @@
       <article class="post-full" id="post-launch">
         <div class="post-meta">March 2026 &middot; 5 min read</div>
         <h1>Introducing ThinkHere &mdash; Private AI That Runs in Your Browser</h1>
+
+        <p class="highlight"><strong>Update</strong> &middot; The signed-in app now offers nine models.
+          <a href="guide.html#qwen4">Qwen4 35B A3B</a> adds text and image chat for high-memory desktops.
+          Its optional download is up to 28.58 GB. The original launch post follows.</p>
 
         <p>Today we are launching <strong>ThinkHere</strong>, an AI chat application that runs entirely in your web
           browser. There is no server processing your prompts, no cloud storing your conversations, and no company
