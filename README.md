@@ -70,7 +70,7 @@ WebGPU is required for GPU-accelerated inference. Supported browsers:
 
 Other Chromium-based browsers with WebGPU support may also work. Safari and Firefox do not yet fully support WebGPU.
 
-Qwen4 needs desktop WebGPU with 16-bit shaders and about 30 GB of free storage. We recommend 32 GB of unified memory or a dedicated GPU with 24 GB of VRAM.
+Qwen4 needs desktop WebGPU with 16-bit shaders and about 30 GB of free storage. We recommend 48 GB of unified memory or a dedicated GPU with 32 GB of VRAM.
 
 Transformers.js models can fall back to WASM on browsers without WebGPU, but performance will be significantly slower. WebLLM models require WebGPU and have no fallback.
 
