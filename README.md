@@ -18,7 +18,7 @@ Hugging Face links below open the public model cards.
 
 ### Models in the next app release
 
-Mini and Compact are public on Hugging Face. The app update replacing the full Qwen4 download is pending.
+Mini and Compact are available on Hugging Face and coming to the ThinkHere app.
 
 | Model | Size | Runtime | Description |
 |-------|------|---------|-------------|
@@ -37,7 +37,7 @@ Mini and Compact are public on Hugging Face. The app update replacing the full Q
 
 A local Qwen4 35B teacher answered synthetic prompts. Each Qwen3.5 student trained on 2,308 examples, including 281 with images. Another 159 were held out for validation. We combined the teacher’s final answers with probabilities for up to 16 aligned alternative tokens when available. No user chats were used.
 
-The original vision encoder stayed fixed. The ONNX export includes calibrated 4-bit text weights, the FP16 vision encoder and low-rank decoder updates. The [guide](https://thinkhere.ai/guide.html#thinkhere-models) covers evaluation, limitations and how to remove files left by the full-size model.
+The original vision encoder stayed fixed. The ONNX export includes calibrated 4-bit text weights, the FP16 vision encoder and low-rank decoder updates. The [guide](https://thinkhere.ai/guide.html#thinkhere-models) covers test results, limitations and device requirements.
 
 ## Features
 
