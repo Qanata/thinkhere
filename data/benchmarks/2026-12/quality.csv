@@ -1,0 +1,1373 @@
+model,suite,category,item,source_id,answered,timed_out,passed,checks_met,criteria,first_text_ms,elapsed_ms,hit_limit,input_tokens,output_tokens,visible_characters
+ThinkHere Mini,core,math,math-01,,True,False,False,,,307.5,308.9,False,45,4,3
+ThinkHere Mini,core,math,math-02,,True,False,False,,,160.4,161.5,False,48,3,2
+ThinkHere Mini,core,math,math-03,,True,False,False,,,173,174.1,False,42,3,2
+ThinkHere Mini,core,math,math-04,,True,False,False,,,177,178.1,False,48,3,2
+ThinkHere Mini,core,math,math-05,,True,False,False,,,163.1,165.6,False,36,3,2
+ThinkHere Mini,core,math,math-06,,True,False,False,,,179.1,180.1,False,49,4,3
+ThinkHere Mini,core,math,math-07,,True,False,False,,,184.8,186,False,45,4,3
+ThinkHere Mini,core,math,math-08,,True,False,False,,,163.3,165.7,False,44,3,2
+ThinkHere Mini,core,logic,logic-01,,True,False,False,,,169.4,170.6,False,34,3,4
+ThinkHere Mini,core,logic,logic-02,,True,False,True,,,144.7,145.7,False,38,2,2
+ThinkHere Mini,core,logic,logic-03,,True,False,False,,,156,157.1,False,31,2,6
+ThinkHere Mini,core,logic,logic-04,,True,False,False,,,185.7,223.6,False,50,5,5
+ThinkHere Mini,core,logic,logic-05,,True,False,False,,,135,136,False,58,2,3
+ThinkHere Mini,core,logic,logic-06,,True,False,False,,,205.6,206.6,False,50,6,5
+ThinkHere Mini,core,json,json-01,,True,False,True,,,325.3,327.8,False,49,14,25
+ThinkHere Mini,core,json,json-02,,True,False,False,,,262.8,263.9,False,40,11,24
+ThinkHere Mini,core,json,json-03,,True,False,True,,,256.2,257.1,False,46,10,33
+ThinkHere Mini,core,json,json-04,,True,False,True,,,175.5,337.3,False,40,15,34
+ThinkHere Mini,core,json,json-05,,True,False,False,,,183.4,400.4,False,43,21,20
+ThinkHere Mini,core,json,json-06,,True,False,False,,,168.2,231.2,False,47,8,13
+ThinkHere Mini,core,format,format-01,,True,False,False,,,189.5,190.6,False,34,5,10
+ThinkHere Mini,core,format,format-02,,True,False,False,,,153.3,154.3,False,29,3,4
+ThinkHere Mini,core,format,format-03,,True,False,False,,,233.2,234.2,False,31,7,8
+ThinkHere Mini,core,format,format-04,,True,False,True,,,155.6,156.6,False,36,3,10
+ThinkHere Mini,core,format,format-05,,True,False,True,,,139.9,141.3,False,28,2,3
+ThinkHere Mini,core,format,format-06,,True,False,False,,,214.1,316.1,False,37,8,19
+ThinkHere Mini,core,code,code-01,,True,False,False,,,154,154.9,False,42,3,2
+ThinkHere Mini,core,code,code-02,,True,False,False,,,165.4,166.4,False,34,4,6
+ThinkHere Mini,core,code,code-03,,True,False,False,,,153.4,154.3,False,51,3,2
+ThinkHere Mini,core,code,code-04,,True,False,False,,,151.9,152.9,False,38,2,1
+ThinkHere Mini,core,code,code-05,,True,False,False,,,200.4,201.5,False,34,2,4
+ThinkHere Mini,core,code,code-06,,True,False,False,,,143.2,144.2,False,38,2,1
+ThinkHere Mini,core,language,language-01,,True,False,True,,,194.7,195.7,False,44,3,4
+ThinkHere Mini,core,language,language-02,,True,False,False,,,202.8,203.8,False,28,3,6
+ThinkHere Mini,core,language,language-03,,True,False,False,,,178.3,179.3,False,37,3,2
+ThinkHere Mini,core,language,language-04,,True,False,False,,,175.8,176.8,False,23,4,6
+ThinkHere Mini,core,language,language-05,,True,False,False,,,177.5,178.5,False,26,5,8
+ThinkHere Mini,core,language,language-06,,True,False,True,,,123,143.1,False,24,2,2
+ThinkHere Mini,core,context,context-01,,True,False,True,,,220.8,222.9,False,58,5,4
+ThinkHere Mini,core,context,context-02,,True,False,True,,,162.8,163.5,False,69,3,6
+ThinkHere Mini,core,context,context-03,,True,False,False,,,137.5,138.3,False,61,2,1
+ThinkHere Mini,core,context,context-04,,True,False,True,,,139.7,140.3,False,46,2,7
+ThinkHere Mini,core,context,context-05,,True,False,False,,,192.9,193.6,False,41,2,10
+ThinkHere Mini,core,context,context-06,,True,False,False,,,138.7,139.3,False,37,2,1
+ThinkHere Mini,core,explain,explain-01,,True,False,False,,,241.1,889,False,26,49,278
+ThinkHere Mini,core,explain,explain-02,,True,False,True,,,138.9,340.9,False,30,15,61
+ThinkHere Mini,core,explain,explain-03,,True,False,True,,,136.9,823.1,False,28,36,182
+ThinkHere Mini,core,explain,explain-04,,True,False,True,,,142,491.7,False,48,26,101
+ThinkHere Mini,core,explain,explain-05,,True,False,True,,,131.4,345.5,False,28,17,93
+ThinkHere Mini,core,explain,explain-06,,True,False,True,,,169.9,728.3,False,35,43,167
+ThinkHere Mini,science,arc-easy,arc-easy-00,Mercury_417466,True,False,True,,,142.6,143.5,False,114,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,True,,,136.5,137.5,False,86,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,137.9,138.9,False,93,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,156.1,157.1,False,74,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,True,,,211.2,212.2,False,102,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-05,CSZ20679,True,False,True,,,187.3,188.4,False,90,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-06,Mercury_182158,True,False,True,,,178.6,179.5,False,100,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,204.9,206.2,False,92,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,True,,,206.3,207.4,False,73,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,True,,,201.3,202.4,False,121,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,False,,,193.6,194.7,False,108,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,True,,,233,234.1,False,131,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,True,,,222.8,223.9,False,97,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,True,,,146.7,147.8,False,75,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,166,167.1,False,72,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,211.9,212.9,False,76,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,True,,,272.9,274,False,140,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,True,,,275.5,276.7,False,130,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,True,,,179.8,180.9,False,84,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,True,,,173.3,174.2,False,89,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,True,,,143.6,144.5,False,102,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,159,160.1,False,78,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,True,,,208.9,209.9,False,114,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,True,,,183.6,184.6,False,95,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,True,,,213.7,214.8,False,92,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,True,,,239.6,240.7,False,115,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,True,,,194.3,195.2,False,86,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,178.7,179.6,False,85,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,True,,,146.7,147.7,False,101,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,199.4,200.4,False,68,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,True,,,202.7,203.7,False,76,2,1
+ThinkHere Mini,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,True,,,196.9,198,False,88,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,True,,,197.3,198.4,False,113,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,189.5,190.6,False,124,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,True,,,194.8,206.3,False,120,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,205.1,206.1,False,134,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,False,,,197.2,198.2,False,157,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,False,,,187.5,188.4,False,157,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,False,,,236.5,237.5,False,153,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,False,,,201.1,202.1,False,122,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,True,,,191.1,192.2,False,147,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,True,,,193.2,196,False,94,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,False,,,248.8,249.9,False,105,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,219.7,220.9,False,103,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,False,,,201.5,202.6,False,114,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,False,,,207.6,208.7,False,109,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,False,,,201.9,203,False,82,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,True,,,218.7,219.7,False,87,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,True,,,203.7,204.7,False,136,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,True,,,183.1,184.2,False,127,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,False,,,228.1,229.2,False,141,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,False,,,144.8,145.8,False,116,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,207.8,208.9,False,116,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,227.8,228.8,False,169,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,True,,,181.5,182.5,False,95,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,False,,,198.2,199.2,False,145,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,141.8,142.7,False,79,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,False,,,170.5,171.5,False,106,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,True,,,234.1,236.8,False,136,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,True,,,201.5,202.5,False,158,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,True,,,144.9,145.9,False,123,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,False,,,215.4,216.5,False,88,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,True,,,147.1,148.1,False,121,2,1
+ThinkHere Mini,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,True,,,166.5,167.5,False,104,2,1
+ThinkHere Mini,reading,context,ctx-128,,True,False,True,,,283.3,284.3,False,135,3,5
+ThinkHere Mini,reading,context,ctx-512,,True,False,True,,,415.7,416.7,False,522,2,4
+ThinkHere Mini,reading,context,ctx-1024,,True,False,True,,,676.7,677.9,False,1036,3,4
+ThinkHere Mini,reading,context,ctx-2048,,True,False,True,,,1076.1,1077.4,False,2054,3,4
+ThinkHere Mini,practical,practical,work-01,,True,False,False,3,c1110,183.1,900.6,False,100,53,249
+ThinkHere Mini,practical,practical,work-02,,True,False,False,2,c1100,158.2,908.4,False,101,54,191
+ThinkHere Mini,practical,practical,work-03,,True,False,False,2,c0110,157.2,691.9,False,103,38,157
+ThinkHere Mini,practical,practical,work-04,,True,False,True,4,c1111,194.6,1780.4,False,126,104,302
+ThinkHere Mini,practical,practical,work-05,,True,False,False,3,c1110,143.3,561.8,False,90,30,158
+ThinkHere Mini,practical,practical,work-06,,True,False,False,2,c0101,154.1,360.6,False,94,17,78
+ThinkHere Mini,practical,practical,work-07,,True,False,False,3,c0111,160,2153.5,False,100,133,431
+ThinkHere Mini,practical,practical,work-08,,True,False,False,0,c0000,187.9,477.1,False,150,22,66
+ThinkHere Mini,simple_vision,vision,vision-01,,True,False,True,,,277.1,278.3,False,224,2,4
+ThinkHere Mini,simple_vision,vision,vision-02,,True,False,True,,,280.5,281.6,False,218,2,6
+ThinkHere Mini,simple_vision,vision,vision-03,,True,False,True,,,254.7,255.5,False,224,2,3
+ThinkHere Mini,simple_vision,vision,vision-04,,True,False,True,,,257.9,258.5,False,218,2,6
+ThinkHere Mini,simple_vision,vision,vision-05,,True,False,True,,,254.7,255.3,False,224,2,5
+ThinkHere Mini,simple_vision,vision,vision-06,,True,False,True,,,249.6,250.4,False,218,2,8
+ThinkHere Mini,simple_vision,vision,vision-07,,True,False,True,,,261.4,262.6,False,222,2,1
+ThinkHere Mini,simple_vision,vision,vision-08,,True,False,True,,,329.1,330.2,False,222,2,1
+ThinkHere Mini,table_vision,table,table-dispatch-1,,True,False,True,,,285.2,286.3,False,248,3,2
+ThinkHere Mini,table_vision,table,table-dispatch-2,,True,False,True,,,270.3,271.5,False,245,3,5
+ThinkHere Mini,table_vision,table,table-kiosk-1,,True,False,True,,,273.5,274.7,False,246,3,2
+ThinkHere Mini,table_vision,table,table-kiosk-2,,True,False,True,,,264.4,265.4,False,245,2,6
+ThinkHere Mini,table_vision,table,table-roster-1,,True,False,True,,,273.7,274.8,False,246,3,4
+ThinkHere Mini,table_vision,table,table-roster-2,,True,False,True,,,258.6,259.7,False,248,2,8
+ThinkHere Mini,table_vision,table,table-returns-1,,True,False,True,,,288.6,289.7,False,250,2,5
+ThinkHere Mini,table_vision,table,table-returns-2,,True,False,True,,,278.3,279.3,False,251,2,4
+ThinkHere Compact,core,math,math-01,,True,False,False,,,304.6,305.9,False,45,4,3
+ThinkHere Compact,core,math,math-02,,True,False,False,,,232.2,233.3,False,48,5,4
+ThinkHere Compact,core,math,math-03,,True,False,False,,,188.5,189.6,False,42,3,2
+ThinkHere Compact,core,math,math-04,,True,False,False,,,191,192,False,48,3,2
+ThinkHere Compact,core,math,math-05,,True,False,False,,,190.8,192,False,36,3,2
+ThinkHere Compact,core,math,math-06,,True,False,False,,,210.1,212.9,False,49,4,3
+ThinkHere Compact,core,math,math-07,,True,False,False,,,185.8,187.3,False,45,3,2
+ThinkHere Compact,core,math,math-08,,True,False,False,,,187.5,188.7,False,44,3,2
+ThinkHere Compact,core,logic,logic-01,,True,False,False,,,188.6,189.7,False,34,3,4
+ThinkHere Compact,core,logic,logic-02,,True,False,False,,,171.1,174,False,38,2,3
+ThinkHere Compact,core,logic,logic-03,,True,False,False,,,168,169.1,False,31,2,6
+ThinkHere Compact,core,logic,logic-04,,True,False,False,,,167.5,168.4,False,50,2,1
+ThinkHere Compact,core,logic,logic-05,,True,False,False,,,173.3,174.5,False,58,2,3
+ThinkHere Compact,core,logic,logic-06,,True,False,False,,,253.7,254.7,False,50,6,5
+ThinkHere Compact,core,json,json-01,,True,False,True,,,209.5,468.6,False,49,17,28
+ThinkHere Compact,core,json,json-02,,True,False,False,,,341.8,342.8,False,40,11,24
+ThinkHere Compact,core,json,json-03,,True,False,True,,,206.3,365.3,False,46,12,36
+ThinkHere Compact,core,json,json-04,,True,False,True,,,204.5,490,False,40,15,34
+ThinkHere Compact,core,json,json-05,,True,False,False,,,226.3,601.3,False,43,24,23
+ThinkHere Compact,core,json,json-06,,True,False,False,,,204.7,283.5,False,47,8,13
+ThinkHere Compact,core,format,format-01,,True,False,False,,,184.6,264.8,False,34,7,14
+ThinkHere Compact,core,format,format-02,,True,False,False,,,189.5,190.6,False,29,3,4
+ThinkHere Compact,core,format,format-03,,True,False,False,,,240.9,242,False,31,6,8
+ThinkHere Compact,core,format,format-04,,True,False,True,,,187.6,188.8,False,36,3,10
+ThinkHere Compact,core,format,format-05,,True,False,False,,,184.2,185.2,False,28,3,3
+ThinkHere Compact,core,format,format-06,,True,False,False,,,185.8,285.3,False,37,8,19
+ThinkHere Compact,core,code,code-01,,True,False,False,,,184.6,185.5,False,42,3,2
+ThinkHere Compact,core,code,code-02,,True,False,False,,,164.5,167,False,34,2,1
+ThinkHere Compact,core,code,code-03,,True,False,False,,,187.7,188.8,False,51,3,2
+ThinkHere Compact,core,code,code-04,,True,False,True,,,166.1,167.1,False,38,2,1
+ThinkHere Compact,core,code,code-05,,True,False,False,,,190.7,191.7,False,34,3,4
+ThinkHere Compact,core,code,code-06,,True,False,False,,,178.3,179.5,False,38,2,1
+ThinkHere Compact,core,language,language-01,,True,False,True,,,221.4,222.4,False,44,3,4
+ThinkHere Compact,core,language,language-02,,True,False,True,,,183.1,184.2,False,28,3,4
+ThinkHere Compact,core,language,language-03,,True,False,True,,,189.2,190.5,False,37,3,2
+ThinkHere Compact,core,language,language-04,,True,False,False,,,207,208,False,23,4,6
+ThinkHere Compact,core,language,language-05,,True,False,True,,,186.5,208.8,False,26,4,10
+ThinkHere Compact,core,language,language-06,,True,False,True,,,149.6,170.9,False,24,2,2
+ThinkHere Compact,core,context,context-01,,True,False,True,,,228.5,229.2,False,58,5,4
+ThinkHere Compact,core,context,context-02,,True,False,True,,,197.4,198.1,False,69,3,6
+ThinkHere Compact,core,context,context-03,,True,False,True,,,172.8,173.4,False,61,2,1
+ThinkHere Compact,core,context,context-04,,True,False,True,,,169.8,170.6,False,46,2,7
+ThinkHere Compact,core,context,context-05,,True,False,True,,,168,168.7,False,41,2,9
+ThinkHere Compact,core,context,context-06,,True,False,False,,,177,177.8,False,37,2,1
+ThinkHere Compact,core,explain,explain-01,,True,False,True,,,253.9,1082.3,False,26,47,241
+ThinkHere Compact,core,explain,explain-02,,True,False,True,,,187.8,448.8,False,30,16,63
+ThinkHere Compact,core,explain,explain-03,,True,False,True,,,279.6,880.3,False,28,32,162
+ThinkHere Compact,core,explain,explain-04,,True,False,True,,,172.5,715.8,False,48,29,120
+ThinkHere Compact,core,explain,explain-05,,True,False,True,,,168.1,527,False,28,20,116
+ThinkHere Compact,core,explain,explain-06,,True,False,True,,,184.7,1202.5,False,35,51,203
+ThinkHere Compact,science,arc-easy,arc-easy-00,Mercury_417466,True,False,True,,,178.8,179.9,False,114,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,True,,,175.4,176.5,False,86,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,175.4,176.5,False,93,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,176.6,177.7,False,74,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,True,,,196.3,197.2,False,102,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-05,CSZ20679,True,False,True,,,241.4,242.5,False,90,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-06,Mercury_182158,True,False,True,,,223.8,224.8,False,100,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,192,194,False,92,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,True,,,184.2,185.2,False,73,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,True,,,188.4,189.4,False,121,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,False,,,193.6,194.7,False,108,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,True,,,264.2,265.2,False,131,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,True,,,219.2,220.2,False,97,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,True,,,213,214.2,False,75,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,223.8,224.7,False,72,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,192.4,193.6,False,76,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,True,,,244.5,247.5,False,140,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,True,,,248.4,249.6,False,130,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,True,,,216,217,False,84,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,True,,,200.8,201.8,False,89,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,True,,,193.9,194.9,False,102,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,184.7,185.8,False,78,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,True,,,201.6,202.8,False,114,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,False,,,208.4,209.5,False,95,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,True,,,203.2,204.3,False,92,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,True,,,200.5,201.5,False,115,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,True,,,196.1,197.3,False,86,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,198.4,199.5,False,85,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,True,,,193.5,194.6,False,101,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,189.7,191.1,False,68,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,True,,,202.6,203.6,False,76,2,1
+ThinkHere Compact,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,True,,,222.4,223.4,False,88,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,True,,,230.9,231.9,False,113,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,193.3,194.6,False,124,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,False,,,300.6,301.9,False,120,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,263.1,264.1,False,134,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,False,,,256.9,258,False,157,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,False,,,279.8,280.7,False,157,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,True,,,290.1,293.2,False,153,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,True,,,204.7,205.7,False,122,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,True,,,250.5,251.6,False,147,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,True,,,194.4,195.5,False,94,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,True,,,216.5,217.6,False,105,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,225.7,226.7,False,103,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,True,,,205,206.1,False,114,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,False,,,191.5,192.6,False,109,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,True,,,187,188.3,False,82,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,True,,,181.5,182.5,False,87,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,True,,,304.1,307,False,136,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,True,,,183,184.1,False,127,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,True,,,228,229.2,False,141,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,False,,,185.2,199,False,116,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,235,236.1,False,116,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,297.6,298.6,False,169,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,True,,,181.1,182.2,False,95,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,False,,,231.7,232.8,False,145,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,202.3,203.6,False,79,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,False,,,209.9,210.8,False,106,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,True,,,236.3,238.9,False,136,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,True,,,232.6,233.6,False,158,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,True,,,198.2,203.1,False,123,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,True,,,226.6,227.8,False,88,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,True,,,199.1,200.3,False,121,2,1
+ThinkHere Compact,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,True,,,192.8,194,False,104,2,1
+ThinkHere Compact,reading,context,ctx-128,,True,False,True,,,289.9,290.9,False,135,3,5
+ThinkHere Compact,reading,context,ctx-512,,True,False,True,,,447.4,448.5,False,522,2,4
+ThinkHere Compact,reading,context,ctx-1024,,True,False,True,,,804.7,805.9,False,1036,3,4
+ThinkHere Compact,reading,context,ctx-2048,,True,False,True,,,1401.6,1402.7,False,2054,3,4
+ThinkHere Compact,practical,practical,work-01,,True,False,False,3,c1110,179,970.9,False,100,41,195
+ThinkHere Compact,practical,practical,work-02,,True,False,False,2,c1100,263.1,1223.1,False,101,53,140
+ThinkHere Compact,practical,practical,work-03,,True,False,False,2,c0110,175.9,1592.5,False,103,71,292
+ThinkHere Compact,practical,practical,work-04,,True,False,True,4,c1111,244.5,2489.2,False,126,110,302
+ThinkHere Compact,practical,practical,work-05,,True,False,True,4,c1111,176.6,729.9,False,90,29,144
+ThinkHere Compact,practical,practical,work-06,,True,False,False,2,c0101,194.3,508,False,94,18,76
+ThinkHere Compact,practical,practical,work-07,,True,False,True,4,c1111,251.8,3890.9,False,100,177,650
+ThinkHere Compact,practical,practical,work-08,,True,False,False,0,c0000,234.8,560.1,False,150,18,72
+ThinkHere Compact,simple_vision,vision,vision-01,,True,False,True,,,367.5,368.6,False,224,2,4
+ThinkHere Compact,simple_vision,vision,vision-02,,True,False,True,,,361.3,362.3,False,218,2,6
+ThinkHere Compact,simple_vision,vision,vision-03,,True,False,True,,,346,347.2,False,224,2,3
+ThinkHere Compact,simple_vision,vision,vision-04,,True,False,True,,,388.4,389.5,False,218,2,6
+ThinkHere Compact,simple_vision,vision,vision-05,,True,False,True,,,342.8,344,False,224,2,5
+ThinkHere Compact,simple_vision,vision,vision-06,,True,False,True,,,344.1,345.3,False,218,2,8
+ThinkHere Compact,simple_vision,vision,vision-07,,True,False,True,,,340.3,341.4,False,222,2,1
+ThinkHere Compact,simple_vision,vision,vision-08,,True,False,True,,,346.7,347.9,False,222,2,1
+ThinkHere Compact,table_vision,table,table-dispatch-1,,True,False,True,,,375,376,False,248,3,2
+ThinkHere Compact,table_vision,table,table-dispatch-2,,True,False,True,,,372.5,373.6,False,245,3,5
+ThinkHere Compact,table_vision,table,table-kiosk-1,,True,False,True,,,375.4,376.5,False,246,3,2
+ThinkHere Compact,table_vision,table,table-kiosk-2,,True,False,True,,,353.4,354.5,False,245,2,6
+ThinkHere Compact,table_vision,table,table-roster-1,,True,False,True,,,404.9,406,False,246,3,4
+ThinkHere Compact,table_vision,table,table-roster-2,,True,False,True,,,349.4,350.5,False,248,2,8
+ThinkHere Compact,table_vision,table,table-returns-1,,True,False,True,,,352.5,353.6,False,250,2,5
+ThinkHere Compact,table_vision,table,table-returns-2,,True,False,True,,,357.9,359,False,251,2,4
+Gemma 4 E2B,core,math,math-01,,True,False,False,,,164.6,166.7,False,42,4,3
+Gemma 4 E2B,core,math,math-02,,True,False,False,,,71.5,968.3,True,45,80,236
+Gemma 4 E2B,core,math,math-03,,True,False,False,,,82.1,83.3,False,39,3,2
+Gemma 4 E2B,core,math,math-04,,True,False,False,,,94.8,940.1,True,45,80,229
+Gemma 4 E2B,core,math,math-05,,True,False,False,,,99.9,100.9,False,32,5,4
+Gemma 4 E2B,core,math,math-06,,True,False,False,,,71.3,936.4,True,46,80,273
+Gemma 4 E2B,core,math,math-07,,True,False,False,,,95.1,96.1,False,41,4,3
+Gemma 4 E2B,core,math,math-08,,True,False,False,,,70.6,939.7,True,41,80,227
+Gemma 4 E2B,core,logic,logic-01,,True,False,False,,,69.8,70.9,False,31,2,4
+Gemma 4 E2B,core,logic,logic-02,,True,False,True,,,70.9,72,False,34,2,2
+Gemma 4 E2B,core,logic,logic-03,,True,False,True,,,68,69.1,False,28,2,7
+Gemma 4 E2B,core,logic,logic-04,,True,False,False,,,72.2,73.3,False,47,2,1
+Gemma 4 E2B,core,logic,logic-05,,True,False,False,,,73.2,74.3,False,52,2,3
+Gemma 4 E2B,core,logic,logic-06,,True,False,False,,,117.1,118.1,False,48,6,5
+Gemma 4 E2B,core,json,json-01,,True,False,False,,,109.8,426.2,False,46,33,46
+Gemma 4 E2B,core,json,json-02,,True,False,True,,,70.1,253.5,False,35,19,23
+Gemma 4 E2B,core,json,json-03,,True,False,False,,,105.5,305.7,False,43,23,42
+Gemma 4 E2B,core,json,json-04,,True,False,False,,,104.5,330.1,False,37,25,40
+Gemma 4 E2B,core,json,json-05,,True,False,True,,,165.6,166.7,False,40,11,10
+Gemma 4 E2B,core,json,json-06,,True,False,False,,,104.4,238.6,False,44,17,17
+Gemma 4 E2B,core,format,format-01,,True,False,True,,,113.2,114.2,False,29,6,10
+Gemma 4 E2B,core,format,format-02,,True,False,False,,,88.9,89.9,False,26,4,6
+Gemma 4 E2B,core,format,format-03,,True,False,False,,,113.4,114.5,False,27,6,8
+Gemma 4 E2B,core,format,format-04,,True,False,True,,,94.6,95.6,False,34,4,10
+Gemma 4 E2B,core,format,format-05,,True,False,False,,,66.3,67.4,False,24,2,2
+Gemma 4 E2B,core,format,format-06,,True,False,True,,,137.3,138.3,False,34,8,16
+Gemma 4 E2B,core,code,code-01,,True,False,False,,,71.2,72.3,False,41,2,1
+Gemma 4 E2B,core,code,code-02,,True,False,False,,,81.7,82.8,False,31,3,5
+Gemma 4 E2B,core,code,code-03,,True,False,False,,,86,87,False,51,3,2
+Gemma 4 E2B,core,code,code-04,,True,False,True,,,72.6,73.5,False,37,2,1
+Gemma 4 E2B,core,code,code-05,,True,False,False,,,70.7,71.8,False,32,2,3
+Gemma 4 E2B,core,code,code-06,,True,False,False,,,85.4,86.5,False,35,3,2
+Gemma 4 E2B,core,language,language-01,,True,False,True,,,85.5,86.6,False,42,3,4
+Gemma 4 E2B,core,language,language-02,,True,False,True,,,92.2,93.3,False,25,4,5
+Gemma 4 E2B,core,language,language-03,,True,False,False,,,65.2,80.2,False,36,2,2
+Gemma 4 E2B,core,language,language-04,,True,False,True,,,96,97.1,False,19,4,8
+Gemma 4 E2B,core,language,language-05,,True,False,True,,,80.7,93.8,False,26,4,10
+Gemma 4 E2B,core,language,language-06,,True,False,True,,,56.4,69.5,False,20,2,2
+Gemma 4 E2B,core,context,context-01,,True,False,True,,,111.7,112.4,False,55,5,4
+Gemma 4 E2B,core,context,context-02,,True,False,True,,,91.9,92.7,False,66,3,6
+Gemma 4 E2B,core,context,context-03,,True,False,True,,,74.9,75.7,False,54,2,1
+Gemma 4 E2B,core,context,context-04,,True,False,True,,,74,74.7,False,39,2,7
+Gemma 4 E2B,core,context,context-05,,True,False,False,,,73.5,74.2,False,37,2,10
+Gemma 4 E2B,core,context,context-06,,True,False,False,,,72.6,402.3,False,34,30,167
+Gemma 4 E2B,core,explain,explain-01,,True,False,False,,,102.7,313.3,False,23,23,141
+Gemma 4 E2B,core,explain,explain-02,,True,False,True,,,68.5,218.8,False,27,15,56
+Gemma 4 E2B,core,explain,explain-03,,True,False,True,,,68.5,279.3,False,24,20,111
+Gemma 4 E2B,core,explain,explain-04,,True,False,True,,,72.1,407.7,False,44,30,118
+Gemma 4 E2B,core,explain,explain-05,,True,False,True,,,68,346.5,False,24,25,134
+Gemma 4 E2B,core,explain,explain-06,,True,False,True,,,67.3,2158.9,True,32,180,652
+Gemma 4 E2B,science,arc-easy,arc-easy-00,Mercury_417466,True,False,False,,,85.5,86.9,False,103,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,True,,,80.5,81.7,False,75,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,82.7,83.8,False,82,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,80.4,81.4,False,66,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,False,,,85.5,86.7,False,93,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-05,CSZ20679,True,False,True,,,81.8,82.9,False,82,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-06,Mercury_182158,True,False,False,,,82.3,83.3,False,90,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,80.5,81.4,False,80,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,True,,,76.8,78,False,63,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,True,,,86.4,87.5,False,108,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,False,,,86.2,87.3,False,97,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,False,,,87.9,89.1,False,120,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,True,,,82.3,83.5,False,87,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,True,,,84.1,85.3,False,66,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,76.1,77.2,False,63,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,79.7,80.8,False,66,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,True,,,95.7,96.9,False,129,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,True,,,88.9,90.1,False,120,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,True,,,80.9,82,False,74,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,True,,,81,82.1,False,75,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,True,,,83.1,84.3,False,90,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,84,85.1,False,69,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,True,,,88.3,89.3,False,110,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,False,,,82.1,83.2,False,85,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,True,,,79.8,81,False,80,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,True,,,85.6,86.8,False,106,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,True,,,78.9,80.1,False,77,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,80.1,81.1,False,75,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,True,,,83,84.2,False,92,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,75.4,76.5,False,60,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,True,,,83,84,False,66,2,1
+Gemma 4 E2B,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,True,,,81,82.2,False,79,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,True,,,87.4,88.9,False,98,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,89,90.1,False,115,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,True,,,87.7,88.8,False,105,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,89.2,90.3,False,123,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,False,,,96.8,97.9,False,149,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,False,,,98.6,99.7,False,144,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,True,,,95.5,96.6,False,140,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,True,,,87.9,89.3,False,110,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,False,,,94.7,95.9,False,134,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,True,,,80,81.1,False,84,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,False,,,82.8,84,False,86,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,83.2,84.4,False,95,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,True,,,87.5,88.6,False,107,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,False,,,88.3,89.3,False,100,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,False,,,79.5,80.6,False,73,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,True,,,80,81.1,False,78,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,True,,,90.3,91.5,False,127,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,False,,,88.8,89.9,False,117,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,True,,,95.8,97,False,130,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,True,,,88.1,89.3,False,106,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,89.9,91.1,False,106,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,102.5,103.7,False,165,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,True,,,83,84.2,False,85,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,False,,,95.5,96.6,False,143,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,81.6,82.9,False,70,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,False,,,83.1,84.3,False,96,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,True,,,89.8,91,False,127,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,False,,,97.3,98.7,False,149,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,True,,,90.2,91.5,False,110,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,True,,,81,82.1,False,78,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,True,,,87,88,False,112,2,1
+Gemma 4 E2B,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,True,,,82.3,83.4,False,96,2,1
+Gemma 4 E2B,reading,context,ctx-128,,True,False,True,,,88.4,89.4,False,124,2,5
+Gemma 4 E2B,reading,context,ctx-512,,True,False,True,,,209.9,211.3,False,495,2,4
+Gemma 4 E2B,reading,context,ctx-1024,,True,False,True,,,436.6,437.7,False,987,2,4
+Gemma 4 E2B,reading,context,ctx-2048,,True,False,True,,,973.8,974.9,False,1948,2,4
+Gemma 4 E2B,practical,practical,work-01,,True,False,True,4,c1111,79.9,562.3,False,90,43,212
+Gemma 4 E2B,practical,practical,work-02,,True,False,False,2,c1100,107,501.8,False,91,37,125
+Gemma 4 E2B,practical,practical,work-03,,True,False,False,3,c0111,92.5,408.4,False,95,30,132
+Gemma 4 E2B,practical,practical,work-04,,True,False,True,4,c1111,85.9,1543.7,False,117,93,264
+Gemma 4 E2B,practical,practical,work-05,,True,False,True,4,c1111,77.9,284.5,False,80,20,96
+Gemma 4 E2B,practical,practical,work-06,,True,False,False,3,c0111,81,248.8,False,87,16,74
+Gemma 4 E2B,practical,practical,work-07,,True,False,False,2,c1001,81.2,3255.5,True,93,256,1103
+Gemma 4 E2B,practical,practical,work-08,,True,False,True,4,c1111,94.9,302.5,False,141,20,87
+Gemma 4 E2B,simple_vision,vision,vision-01,,True,False,True,,,319.3,320.4,False,282,2,4
+Gemma 4 E2B,simple_vision,vision,vision-02,,True,False,True,,,285.4,286.5,False,276,2,6
+Gemma 4 E2B,simple_vision,vision,vision-03,,True,False,True,,,286.5,287.6,False,282,2,3
+Gemma 4 E2B,simple_vision,vision,vision-04,,True,False,True,,,282.3,283.2,False,276,2,6
+Gemma 4 E2B,simple_vision,vision,vision-05,,True,False,True,,,284,285,False,282,2,5
+Gemma 4 E2B,simple_vision,vision,vision-06,,True,False,True,,,281.1,282.1,False,276,2,8
+Gemma 4 E2B,simple_vision,vision,vision-07,,True,False,True,,,306.3,307.3,False,290,2,1
+Gemma 4 E2B,simple_vision,vision,vision-08,,True,False,True,,,294.9,296,False,290,2,1
+Gemma 4 E2B,table_vision,table,table-dispatch-1,,True,False,True,,,341.8,342.9,False,310,3,2
+Gemma 4 E2B,table_vision,table,table-dispatch-2,,True,False,True,,,323.1,324.2,False,307,3,5
+Gemma 4 E2B,table_vision,table,table-kiosk-1,,True,False,True,,,316.3,317.4,False,308,3,2
+Gemma 4 E2B,table_vision,table,table-kiosk-2,,True,False,True,,,301.4,302.5,False,307,2,6
+Gemma 4 E2B,table_vision,table,table-roster-1,,True,False,True,,,310.8,311.9,False,308,3,4
+Gemma 4 E2B,table_vision,table,table-roster-2,,True,False,True,,,305.1,306.2,False,310,2,8
+Gemma 4 E2B,table_vision,table,table-returns-1,,True,False,True,,,298.1,299.2,False,312,2,5
+Gemma 4 E2B,table_vision,table,table-returns-2,,True,False,False,,,309.1,310.3,False,313,2,4
+Gemma 4 E4B,core,math,math-01,,True,False,False,,,197.1,198.6,False,42,4,3
+Gemma 4 E4B,core,math,math-02,,True,False,False,,,155.5,156.7,False,45,5,4
+Gemma 4 E4B,core,math,math-03,,True,False,False,,,123.2,124.4,False,39,3,2
+Gemma 4 E4B,core,math,math-04,,True,False,False,,,155,156,False,45,5,4
+Gemma 4 E4B,core,math,math-05,,True,False,True,,,145.8,146.9,False,32,5,4
+Gemma 4 E4B,core,math,math-06,,True,False,False,,,124.3,125.5,False,46,3,2
+Gemma 4 E4B,core,math,math-07,,True,False,False,,,123.5,124.5,False,41,3,2
+Gemma 4 E4B,core,math,math-08,,True,False,False,,,123.2,124.3,False,41,3,2
+Gemma 4 E4B,core,logic,logic-01,,True,False,False,,,119.8,120.9,False,31,3,4
+Gemma 4 E4B,core,logic,logic-02,,True,False,True,,,122.6,123.7,False,34,3,3
+Gemma 4 E4B,core,logic,logic-03,,True,False,False,,,101.2,102.3,False,28,2,6
+Gemma 4 E4B,core,logic,logic-04,,True,False,False,,,123.1,156.6,False,47,5,5
+Gemma 4 E4B,core,logic,logic-05,,True,False,True,,,110.2,111.4,False,52,2,4
+Gemma 4 E4B,core,logic,logic-06,,True,False,False,,,168.2,169.2,False,48,6,5
+Gemma 4 E4B,core,json,json-01,,True,False,False,,,155,492.3,False,46,27,34
+Gemma 4 E4B,core,json,json-02,,True,False,False,,,152.5,445.8,False,35,24,29
+Gemma 4 E4B,core,json,json-03,,True,False,False,,,153,432.2,False,43,23,42
+Gemma 4 E4B,core,json,json-04,,True,False,False,,,152.3,459.8,False,37,25,40
+Gemma 4 E4B,core,json,json-05,,True,False,True,,,150.6,286.2,False,40,14,13
+Gemma 4 E4B,core,json,json-06,,True,False,False,,,152.3,318.4,False,44,16,15
+Gemma 4 E4B,core,format,format-01,,True,False,True,,,161.4,162.5,False,29,6,10
+Gemma 4 E4B,core,format,format-02,,True,False,True,,,129.2,130.2,False,26,4,4
+Gemma 4 E4B,core,format,format-03,,True,False,False,,,160.9,161.9,False,27,6,8
+Gemma 4 E4B,core,format,format-04,,True,False,True,,,137.8,138.8,False,34,4,10
+Gemma 4 E4B,core,format,format-05,,True,False,True,,,99,100,False,24,2,3
+Gemma 4 E4B,core,format,format-06,,True,False,True,,,200.4,201.3,False,34,8,16
+Gemma 4 E4B,core,code,code-01,,True,False,False,,,107.7,108.9,False,41,2,1
+Gemma 4 E4B,core,code,code-02,,True,False,False,,,115.5,116.6,False,31,3,3
+Gemma 4 E4B,core,code,code-03,,True,False,False,,,126.3,127.4,False,51,3,2
+Gemma 4 E4B,core,code,code-04,,True,False,True,,,107.4,108.4,False,37,2,1
+Gemma 4 E4B,core,code,code-05,,True,False,False,,,100.5,101.5,False,32,2,2
+Gemma 4 E4B,core,code,code-06,,True,False,False,,,122.1,123,False,35,3,2
+Gemma 4 E4B,core,language,language-01,,True,False,True,,,123.1,124.1,False,42,3,4
+Gemma 4 E4B,core,language,language-02,,True,False,True,,,131,132.1,False,25,4,5
+Gemma 4 E4B,core,language,language-03,,True,False,True,,,125.1,126.2,False,36,3,2
+Gemma 4 E4B,core,language,language-04,,True,False,True,,,129.6,130.7,False,19,4,8
+Gemma 4 E4B,core,language,language-05,,True,False,True,,,115,133,False,26,4,10
+Gemma 4 E4B,core,language,language-06,,True,False,True,,,86.2,103.7,False,20,2,2
+Gemma 4 E4B,core,context,context-01,,True,False,True,,,157.4,158.1,False,55,5,4
+Gemma 4 E4B,core,context,context-02,,True,False,True,,,134.5,135.4,False,66,3,6
+Gemma 4 E4B,core,context,context-03,,True,False,True,,,111.5,115.7,False,54,2,1
+Gemma 4 E4B,core,context,context-04,,True,False,True,,,107.7,108.4,False,39,2,7
+Gemma 4 E4B,core,context,context-05,,True,False,True,,,108.2,109,False,37,2,9
+Gemma 4 E4B,core,context,context-06,,True,False,False,,,140.9,141.7,False,34,4,1
+Gemma 4 E4B,core,explain,explain-01,,True,False,True,,,144.3,663,False,23,39,209
+Gemma 4 E4B,core,explain,explain-02,,True,False,True,,,101.9,328.4,False,27,17,65
+Gemma 4 E4B,core,explain,explain-03,,True,False,True,,,97.1,546.9,False,24,31,150
+Gemma 4 E4B,core,explain,explain-04,,True,False,True,,,106.2,556.4,False,44,31,125
+Gemma 4 E4B,core,explain,explain-05,,True,False,True,,,97.5,433.4,False,24,24,137
+Gemma 4 E4B,core,explain,explain-06,,True,False,True,,,102.2,2967.6,True,32,180,702
+Gemma 4 E4B,science,arc-easy,arc-easy-00,Mercury_417466,True,False,True,,,142.1,143.1,False,103,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,True,,,120.3,121.4,False,75,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,123,124,False,82,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,120.6,121.6,False,66,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,True,,,125.5,126.5,False,93,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-05,CSZ20679,True,False,True,,,123.8,124.8,False,82,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-06,Mercury_182158,True,False,True,,,125.5,126.5,False,90,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,122,123,False,80,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,True,,,113.8,114.9,False,63,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,True,,,147.3,148.5,False,108,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,False,,,143.6,144.8,False,97,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,True,,,146.8,148.1,False,120,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,True,,,125.1,126.2,False,87,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,True,,,121.5,122.8,False,66,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,114.5,115.7,False,63,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,121.9,123.1,False,66,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,True,,,161.7,162.7,False,129,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,True,,,145.5,146.6,False,120,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,True,,,123.9,125.3,False,74,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,False,,,122.6,123.8,False,75,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,False,,,126.1,127.3,False,90,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,122.1,123.3,False,69,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,True,,,144.4,145.6,False,110,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,True,,,129.5,130.7,False,85,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,True,,,122.4,123.6,False,80,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,True,,,143.1,144.2,False,106,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,True,,,121.9,123.1,False,77,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,122.4,123.6,False,75,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,True,,,126.2,127.3,False,92,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,113.3,114.7,False,60,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,True,,,124.9,126.2,False,66,2,1
+Gemma 4 E4B,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,True,,,122.3,123.5,False,79,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,True,,,144.1,145.4,False,98,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,147.2,148.5,False,115,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,True,,,143.6,144.8,False,105,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,145.6,146.7,False,123,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,False,,,161.5,162.6,False,149,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,True,,,160.8,161.9,False,144,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,True,,,157.5,158.5,False,140,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,True,,,142.2,143.3,False,110,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,True,,,159.1,160.2,False,134,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,True,,,123.1,124.3,False,84,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,True,,,126.2,127.5,False,86,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,128.9,130,False,95,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,True,,,143.5,144.7,False,107,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,True,,,142.5,143.7,False,100,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,True,,,120.3,121.5,False,73,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,True,,,120.4,121.5,False,78,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,True,,,144.2,145.3,False,127,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,True,,,145.2,146.5,False,117,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,True,,,161.8,162.9,False,130,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,False,,,142.9,144,False,106,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,144.5,145.7,False,106,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,185.8,186.9,False,165,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,True,,,124,125,False,85,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,True,,,158.9,160,False,143,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,121.9,123,False,70,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,True,,,123.1,124.2,False,96,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,False,,,143.9,144.9,False,127,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,True,,,159.7,160.7,False,149,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,True,,,140.9,141.9,False,110,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,True,,,120.1,121.2,False,78,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,True,,,339.7,341,False,112,2,1
+Gemma 4 E4B,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,True,,,123.7,124.7,False,96,2,1
+Gemma 4 E4B,reading,context,ctx-128,,True,False,True,,,143.5,144.5,False,124,2,5
+Gemma 4 E4B,reading,context,ctx-512,,True,False,True,,,375.6,376.7,False,495,2,4
+Gemma 4 E4B,reading,context,ctx-1024,,True,False,True,,,933.3,934.3,False,987,2,4
+Gemma 4 E4B,reading,context,ctx-2048,,True,False,True,,,1752.8,1754,False,1948,2,4
+Gemma 4 E4B,practical,practical,work-01,,True,False,True,4,c1111,125.8,811.8,False,90,43,217
+Gemma 4 E4B,practical,practical,work-02,,True,False,True,4,c1111,140.2,450.3,False,91,22,71
+Gemma 4 E4B,practical,practical,work-03,,True,False,True,4,c1111,140.3,785.2,False,95,43,162
+Gemma 4 E4B,practical,practical,work-04,,True,False,False,2,c0101,143.5,4433.4,True,117,256,687
+Gemma 4 E4B,practical,practical,work-05,,True,False,True,4,c1111,121,490.9,False,80,25,115
+Gemma 4 E4B,practical,practical,work-06,,True,False,True,4,c1111,122.7,514,False,87,26,116
+Gemma 4 E4B,practical,practical,work-07,,True,False,False,1,c1000,124.3,4477.3,True,93,256,1063
+Gemma 4 E4B,practical,practical,work-08,,True,False,True,4,c1111,158.8,418.4,False,141,18,75
+Gemma 4 E4B,simple_vision,vision,vision-01,,True,False,True,,,431.4,432.5,False,282,2,4
+Gemma 4 E4B,simple_vision,vision,vision-02,,True,False,True,,,394.5,395.6,False,276,2,6
+Gemma 4 E4B,simple_vision,vision,vision-03,,True,False,True,,,396.5,397.7,False,282,2,3
+Gemma 4 E4B,simple_vision,vision,vision-04,,True,False,True,,,394.2,395.2,False,276,2,6
+Gemma 4 E4B,simple_vision,vision,vision-05,,True,False,True,,,392.3,393.4,False,282,2,5
+Gemma 4 E4B,simple_vision,vision,vision-06,,True,False,True,,,391.6,392.7,False,276,2,8
+Gemma 4 E4B,simple_vision,vision,vision-07,,True,False,True,,,425.9,427.2,False,290,2,1
+Gemma 4 E4B,simple_vision,vision,vision-08,,True,False,True,,,413.4,414.5,False,290,2,1
+Gemma 4 E4B,table_vision,table,table-dispatch-1,,True,False,True,,,439.1,440.2,False,310,3,2
+Gemma 4 E4B,table_vision,table,table-dispatch-2,,True,False,True,,,438.1,439.1,False,307,3,5
+Gemma 4 E4B,table_vision,table,table-kiosk-1,,True,False,True,,,439.8,440.9,False,308,3,2
+Gemma 4 E4B,table_vision,table,table-kiosk-2,,True,False,True,,,421.4,422.5,False,307,2,6
+Gemma 4 E4B,table_vision,table,table-roster-1,,True,False,True,,,437.5,438.5,False,308,3,4
+Gemma 4 E4B,table_vision,table,table-roster-2,,True,False,True,,,417.6,418.7,False,310,2,8
+Gemma 4 E4B,table_vision,table,table-returns-1,,True,False,True,,,418.8,419.8,False,312,2,5
+Gemma 4 E4B,table_vision,table,table-returns-2,,True,False,True,,,420,422,False,313,2,4
+Qwen3.5 0.8B,core,math,math-01,,True,False,False,,,1023.9,1919.8,True,45,80,243
+Qwen3.5 0.8B,core,math,math-02,,True,False,False,,,910.7,1824.1,True,48,80,258
+Qwen3.5 0.8B,core,math,math-03,,True,False,False,,,829.4,1744.3,True,42,80,306
+Qwen3.5 0.8B,core,math,math-04,,True,False,False,,,895.3,1797.9,True,48,80,233
+Qwen3.5 0.8B,core,math,math-05,,True,False,False,,,692.6,1752.4,True,36,80,240
+Qwen3.5 0.8B,core,math,math-06,,True,False,False,,,975,1861.4,True,49,80,267
+Qwen3.5 0.8B,core,math,math-07,,True,False,False,,,975.3,2316.1,True,45,80,220
+Qwen3.5 0.8B,core,math,math-08,,True,False,False,,,1159.3,2496.5,True,44,80,166
+Qwen3.5 0.8B,core,logic,logic-01,,True,False,False,,,1051.9,1052.7,False,34,3,4
+Qwen3.5 0.8B,core,logic,logic-02,,True,False,False,,,984.6,2257.9,True,38,80,247
+Qwen3.5 0.8B,core,logic,logic-03,,True,False,False,,,829.4,939,False,31,8,26
+Qwen3.5 0.8B,core,logic,logic-04,,True,False,False,,,1223.3,1256,False,50,5,5
+Qwen3.5 0.8B,core,logic,logic-05,,True,False,False,,,1387.8,2691.7,True,58,80,265
+Qwen3.5 0.8B,core,logic,logic-06,,True,False,False,,,1343.1,1347,False,50,6,5
+Qwen3.5 0.8B,core,json,json-01,,True,False,False,,,1305.6,1725,False,49,28,34
+Qwen3.5 0.8B,core,json,json-02,,True,False,False,,,1195.8,1356.9,False,40,16,21
+Qwen3.5 0.8B,core,json,json-03,,True,False,True,,,1051.1,1241.1,False,46,18,38
+Qwen3.5 0.8B,core,json,json-04,,True,False,True,,,802.8,1095.5,False,40,22,36
+Qwen3.5 0.8B,core,json,json-05,,True,False,False,,,1290.3,1291.9,False,43,2,2
+Qwen3.5 0.8B,core,json,json-06,,True,False,False,,,1211.7,1396.9,False,47,12,15
+Qwen3.5 0.8B,core,format,format-01,,True,False,False,,,999.4,1037.4,False,34,5,10
+Qwen3.5 0.8B,core,format,format-02,,True,False,False,,,806.4,808,False,29,3,3
+Qwen3.5 0.8B,core,format,format-03,,True,False,False,,,1070.2,1353,False,31,15,69
+Qwen3.5 0.8B,core,format,format-04,,True,False,False,,,1277.1,1278.3,False,36,2,7
+Qwen3.5 0.8B,core,format,format-05,,True,False,False,,,895.5,1009.3,False,28,6,5
+Qwen3.5 0.8B,core,format,format-06,,True,False,False,,,1304.7,1424.7,False,37,8,19
+Qwen3.5 0.8B,core,code,code-01,,True,False,False,,,1106.9,1108.1,False,42,2,1
+Qwen3.5 0.8B,core,code,code-02,,True,False,False,,,962.3,1230.6,False,34,18,48
+Qwen3.5 0.8B,core,code,code-03,,True,False,False,,,1338.9,1340.3,False,51,2,1
+Qwen3.5 0.8B,core,code,code-04,,True,False,False,,,988.8,997.4,False,38,2,1
+Qwen3.5 0.8B,core,code,code-05,,True,False,False,,,974.9,976.3,False,34,3,5
+Qwen3.5 0.8B,core,code,code-06,,True,False,False,,,1013.9,1018.9,False,38,3,2
+Qwen3.5 0.8B,core,language,language-01,,True,False,True,,,1164.4,1165.8,False,44,3,4
+Qwen3.5 0.8B,core,language,language-02,,True,False,False,,,737,1002.9,False,28,21,64
+Qwen3.5 0.8B,core,language,language-03,,True,False,False,,,877.7,879.1,False,37,3,2
+Qwen3.5 0.8B,core,language,language-04,,True,False,False,,,670.8,1486.8,False,23,36,124
+Qwen3.5 0.8B,core,language,language-05,,True,False,False,,,877.9,917,False,26,7,14
+Qwen3.5 0.8B,core,language,language-06,,True,False,True,,,659.7,679.2,False,24,2,2
+Qwen3.5 0.8B,core,context,context-01,,True,False,True,,,1523.2,1524.2,False,58,5,4
+Qwen3.5 0.8B,core,context,context-02,,True,False,False,,,1887,2059.6,False,69,11,29
+Qwen3.5 0.8B,core,context,context-03,,True,False,True,,,1619.8,1621.4,False,61,2,1
+Qwen3.5 0.8B,core,context,context-04,,True,False,False,,,1183.6,1717.3,False,46,36,148
+Qwen3.5 0.8B,core,context,context-05,,True,False,False,,,1108.8,1113.6,False,41,2,10
+Qwen3.5 0.8B,core,context,context-06,,True,False,False,,,1003.7,2628.3,True,37,80,358
+Qwen3.5 0.8B,core,explain,explain-01,,True,False,True,,,799.2,1421.3,False,26,43,227
+Qwen3.5 0.8B,core,explain,explain-02,,True,False,True,,,878,1165.2,False,30,18,74
+Qwen3.5 0.8B,core,explain,explain-03,,True,False,True,,,759.6,1118.6,False,28,21,103
+Qwen3.5 0.8B,core,explain,explain-04,,True,False,True,,,1237.8,1674.6,False,48,26,96
+Qwen3.5 0.8B,core,explain,explain-05,,True,False,True,,,779.1,1148.1,False,28,17,93
+Qwen3.5 0.8B,core,explain,explain-06,,True,False,True,,,972.9,1854.7,False,35,54,187
+Qwen3.5 0.8B,science,arc-easy,arc-easy-00,Mercury_417466,True,False,True,,,2905.1,2925.1,False,114,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,True,,,2129.8,2131.1,False,86,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,2352.6,2354.2,False,93,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,1759.7,1761.1,False,74,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,False,,,2511.1,2512.6,False,102,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-05,CSZ20679,True,False,True,,,2348.8,2350.3,False,90,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-06,Mercury_182158,True,False,True,,,2486.1,2487.5,False,100,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,2480.7,2482.3,False,92,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,True,,,1982.4,2022.4,False,73,5,8
+Qwen3.5 0.8B,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,True,,,3160.3,3162.1,False,121,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,False,,,2716.9,2718.4,False,108,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,True,,,3289.2,3290.8,False,131,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,True,,,2433.9,2435.7,False,97,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,True,,,1940.8,1942.1,False,75,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,1821.9,1823.3,False,72,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,2027,2027.8,False,76,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,True,,,3763.2,3764.8,False,140,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,True,,,3249.1,3251,False,130,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,True,,,2115.6,2116.9,False,84,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,False,,,2326.7,2328.2,False,89,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,True,,,2562.2,2563.2,False,102,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,2015.2,2017.1,False,78,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,False,,,2822.6,2824,False,114,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,True,,,2349.1,2350.7,False,95,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,True,,,2340.4,2341.9,False,92,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,True,,,2855.2,2856.5,False,115,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,True,,,2123.5,2132.2,False,86,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,2400.6,2402.1,False,85,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,True,,,2384.7,2386.4,False,101,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,1730.6,1732.1,False,68,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,True,,,2015,2016.6,False,76,2,1
+Qwen3.5 0.8B,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,True,,,2244.4,2246,False,88,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,True,,,3081.4,3083,False,113,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,3218.1,3219.7,False,124,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,True,,,2964.4,2966,False,120,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,3347.2,3348.5,False,134,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,False,,,3632,3642.4,False,157,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,True,,,3683.1,3684.4,False,157,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,False,,,3502.4,3503.7,False,153,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,False,,,3030,3031,False,122,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,True,,,3469,3470.4,False,147,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,True,,,2325.1,2327.4,False,94,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,True,,,2903,2904.7,False,105,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,2825.1,2826.4,False,103,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,False,,,2977.7,2981.5,False,114,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,False,,,2884.9,2886.6,False,109,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,False,,,2367.6,2369.3,False,82,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,True,,,2344.1,2345.4,False,87,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,True,,,3340.1,3348.1,False,136,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,True,,,3235.6,3237.1,False,127,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,False,,,3494.4,3495.8,False,141,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,False,,,2919.8,2921.2,False,116,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,2910.1,2911.6,False,116,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,4336.9,4338.5,False,169,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,True,,,2410.4,2414.6,False,95,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,False,,,3488.6,3490.2,False,145,3,2
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,2081.8,2083.3,False,79,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,False,,,2805.5,2807.1,False,106,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,True,,,3552.2,3553.2,False,136,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,False,,,3744.4,3746.2,False,158,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,True,,,3133.2,3134.9,False,123,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,False,,,2225.8,2227.3,False,88,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,False,,,2989.3,2990.7,False,121,2,1
+Qwen3.5 0.8B,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,True,,,2630.9,2632.3,False,104,2,1
+Qwen3.5 0.8B,reading,context,ctx-128,,True,False,True,,,3306.2,3308,False,135,3,5
+Qwen3.5 0.8B,reading,context,ctx-512,,True,False,True,,,12496.6,12497.8,False,522,2,4
+Qwen3.5 0.8B,reading,context,ctx-1024,,True,False,True,,,25654.6,25656.5,False,1036,3,4
+Qwen3.5 0.8B,reading,context,ctx-2048,,True,False,True,,,50850,50851.9,False,2054,3,4
+Qwen3.5 0.8B,practical,practical,work-01,,True,False,False,3,c1011,2858.7,3631.3,False,100,32,139
+Qwen3.5 0.8B,practical,practical,work-02,,True,False,False,2,c1100,3416.9,10349.7,True,101,256,762
+Qwen3.5 0.8B,practical,practical,work-03,,True,False,False,1,c0010,3561.8,4330.4,False,103,30,128
+Qwen3.5 0.8B,practical,practical,work-04,,True,False,False,3,c1110,4597.9,9263.9,False,126,171,495
+Qwen3.5 0.8B,practical,practical,work-05,,True,False,False,3,c1101,3352,3844.4,False,90,20,94
+Qwen3.5 0.8B,practical,practical,work-06,,True,False,False,3,c0111,3304.1,3868.3,False,94,23,114
+Qwen3.5 0.8B,practical,practical,work-07,,True,False,False,1,c0001,3743.1,10924.9,True,100,256,909
+Qwen3.5 0.8B,practical,practical,work-08,,True,False,False,1,c0010,5862.4,6532.8,False,150,22,68
+Qwen3.5 0.8B,simple_vision,vision,vision-01,,True,False,True,,,6083.9,6084.8,False,224,2,4
+Qwen3.5 0.8B,simple_vision,vision,vision-02,,True,False,True,,,5513.1,5514.5,False,218,2,6
+Qwen3.5 0.8B,simple_vision,vision,vision-03,,True,False,True,,,6591.2,6592.2,False,224,2,3
+Qwen3.5 0.8B,simple_vision,vision,vision-04,,True,False,False,,,6406.7,6598.4,False,218,12,45
+Qwen3.5 0.8B,simple_vision,vision,vision-05,,True,False,True,,,5801.1,5802.7,False,224,2,5
+Qwen3.5 0.8B,simple_vision,vision,vision-06,,True,False,False,,,5385.2,5576.3,False,218,12,47
+Qwen3.5 0.8B,simple_vision,vision,vision-07,,True,False,True,,,5538.3,5540.2,False,222,2,1
+Qwen3.5 0.8B,simple_vision,vision,vision-08,,True,False,True,,,5014.6,5015.7,False,222,2,1
+Qwen3.5 0.8B,table_vision,table,table-dispatch-1,,True,False,True,,,6257.7,6259.4,False,248,3,2
+Qwen3.5 0.8B,table_vision,table,table-dispatch-2,,True,False,True,,,6944.7,6946.2,False,245,3,5
+Qwen3.5 0.8B,table_vision,table,table-kiosk-1,,True,False,True,,,7905.8,7906.9,False,246,3,2
+Qwen3.5 0.8B,table_vision,table,table-kiosk-2,,True,False,True,,,6060.6,6062.4,False,245,2,6
+Qwen3.5 0.8B,table_vision,table,table-roster-1,,True,False,True,,,6217.6,6219.2,False,246,3,4
+Qwen3.5 0.8B,table_vision,table,table-roster-2,,True,False,True,,,6233.4,6239,False,248,2,8
+Qwen3.5 0.8B,table_vision,table,table-returns-1,,True,False,True,,,6319.3,6320.8,False,250,2,5
+Qwen3.5 0.8B,table_vision,table,table-returns-2,,True,False,False,,,6097.6,6098.6,False,251,2,4
+Qwen3.5 2B,core,math,math-01,,True,False,False,,,1040.8,1041.9,False,45,4,3
+Qwen3.5 2B,core,math,math-02,,True,False,False,,,1033.8,1905.6,True,48,80,176
+Qwen3.5 2B,core,math,math-03,,True,False,False,,,856.7,857.8,False,42,4,3
+Qwen3.5 2B,core,math,math-04,,True,False,False,,,1021.5,1022.2,False,48,3,2
+Qwen3.5 2B,core,math,math-05,,True,False,False,,,791,792.3,False,36,4,3
+Qwen3.5 2B,core,math,math-06,,True,False,False,,,1032.9,1034,False,49,4,3
+Qwen3.5 2B,core,math,math-07,,True,False,False,,,1019.8,1895.6,True,45,80,195
+Qwen3.5 2B,core,math,math-08,,True,False,False,,,895.4,1776.9,True,44,80,162
+Qwen3.5 2B,core,logic,logic-01,,True,False,False,,,685.2,686.2,False,34,3,4
+Qwen3.5 2B,core,logic,logic-02,,True,False,False,,,830.7,1744.9,True,38,80,238
+Qwen3.5 2B,core,logic,logic-03,,True,False,False,,,621.1,624,False,31,2,9
+Qwen3.5 2B,core,logic,logic-04,,True,False,False,,,1040,1074.5,False,50,5,5
+Qwen3.5 2B,core,logic,logic-05,,True,False,False,,,1186.3,1187.4,False,58,2,3
+Qwen3.5 2B,core,logic,logic-06,,True,False,False,,,1079.5,1082.7,False,50,6,5
+Qwen3.5 2B,core,json,json-01,,True,False,False,,,1054.5,1333.6,False,49,28,34
+Qwen3.5 2B,core,json,json-02,,True,False,False,,,795,1126.4,False,40,25,29
+Qwen3.5 2B,core,json,json-03,,True,False,True,,,933.3,1156.5,False,46,18,38
+Qwen3.5 2B,core,json,json-04,,True,False,True,,,825.7,1089.8,False,40,22,36
+Qwen3.5 2B,core,json,json-05,,True,False,False,,,918.8,1151.6,False,43,24,23
+Qwen3.5 2B,core,json,json-06,,True,False,False,,,919.3,1069.6,False,47,12,15
+Qwen3.5 2B,core,format,format-01,,True,False,False,,,725.3,856.7,False,34,12,23
+Qwen3.5 2B,core,format,format-02,,True,False,False,,,630.8,633.8,False,29,2,2
+Qwen3.5 2B,core,format,format-03,,True,False,False,,,734.8,735.9,False,31,6,8
+Qwen3.5 2B,core,format,format-04,,True,False,True,,,766.3,767.3,False,36,3,10
+Qwen3.5 2B,core,format,format-05,,True,False,True,,,607.2,608.2,False,28,2,3
+Qwen3.5 2B,core,format,format-06,,True,False,False,,,800.2,885.7,False,37,8,19
+Qwen3.5 2B,core,code,code-01,,True,False,False,,,853.6,854.7,False,42,2,1
+Qwen3.5 2B,core,code,code-02,,True,False,False,,,1062.9,1063.6,False,34,2,1
+Qwen3.5 2B,core,code,code-03,,True,False,False,,,1075.3,1076.5,False,51,3,2
+Qwen3.5 2B,core,code,code-04,,True,False,True,,,793.8,799.7,False,38,2,1
+Qwen3.5 2B,core,code,code-05,,True,False,False,,,751,752,False,34,2,4
+Qwen3.5 2B,core,code,code-06,,True,False,False,,,797.1,798,False,38,2,1
+Qwen3.5 2B,core,language,language-01,,True,False,True,,,944,945,False,44,3,4
+Qwen3.5 2B,core,language,language-02,,True,False,True,,,629.8,630.9,False,28,3,4
+Qwen3.5 2B,core,language,language-03,,True,False,False,,,843.4,844.4,False,37,3,2
+Qwen3.5 2B,core,language,language-04,,True,False,False,,,539.1,540.2,False,23,4,6
+Qwen3.5 2B,core,language,language-05,,True,False,True,,,587.6,607.5,False,26,4,10
+Qwen3.5 2B,core,language,language-06,,True,False,True,,,537.9,559.1,False,24,2,2
+Qwen3.5 2B,core,context,context-01,,True,False,True,,,1261.1,1262.2,False,58,5,4
+Qwen3.5 2B,core,context,context-02,,True,False,True,,,1471.6,1472.6,False,69,3,6
+Qwen3.5 2B,core,context,context-03,,True,False,False,,,1225,1226.2,False,61,2,1
+Qwen3.5 2B,core,context,context-04,,True,False,True,,,949.5,950.6,False,46,2,7
+Qwen3.5 2B,core,context,context-05,,True,False,True,,,864.4,865.5,False,41,2,9
+Qwen3.5 2B,core,context,context-06,,True,False,False,,,800.9,1809.2,True,37,80,397
+Qwen3.5 2B,core,explain,explain-01,,True,False,True,,,590.2,950.2,False,26,34,200
+Qwen3.5 2B,core,explain,explain-02,,True,False,True,,,595.9,786.3,False,30,14,50
+Qwen3.5 2B,core,explain,explain-03,,True,False,True,,,594.8,1111,False,28,34,175
+Qwen3.5 2B,core,explain,explain-04,,True,False,True,,,981.4,1339,False,48,29,120
+Qwen3.5 2B,core,explain,explain-05,,True,False,True,,,569.4,811.4,False,28,20,137
+Qwen3.5 2B,core,explain,explain-06,,True,False,True,,,730.6,2042,False,35,111,454
+Qwen3.5 2B,science,arc-easy,arc-easy-00,Mercury_417466,True,False,True,,,2198.3,2199.3,False,114,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,True,,,1720.5,1721.5,False,86,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,1809.3,1810.3,False,93,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,1458.8,1461.3,False,74,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,True,,,1990,1991.2,False,102,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-05,CSZ20679,True,False,True,,,1764.8,1765.8,False,90,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-06,Mercury_182158,True,False,True,,,2030.5,2031.2,False,100,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,1786,1787.1,False,92,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,True,,,1481.4,1486.3,False,73,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,True,,,2281.9,2282.9,False,121,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,False,,,2090.7,2091.7,False,108,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,True,,,2547.5,2548.6,False,131,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,True,,,1865.9,1866.9,False,97,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,True,,,1527.5,1529,False,75,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,1498.3,1499.3,False,72,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,1498.5,1499.6,False,76,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,True,,,2612.8,2613.9,False,140,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,True,,,2581.4,2582.6,False,130,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,True,,,1645.4,1646.4,False,84,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,True,,,1792.2,1793.3,False,89,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,True,,,1971.6,1973.2,False,102,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,1561.2,1562,False,78,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,True,,,2258.2,2259.3,False,114,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,False,,,1846.6,1847.6,False,95,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,True,,,1817,1822.3,False,92,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,True,,,2228.1,2229.1,False,115,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,True,,,1689,1690.1,False,86,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,1710.1,1711.1,False,85,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,True,,,1968.9,1970,False,101,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,1380.7,1381.7,False,68,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,True,,,1518.5,1520,False,76,2,1
+Qwen3.5 2B,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,True,,,1741.6,1750.5,False,88,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,True,,,2214.1,2217.2,False,113,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,2372.5,2373.5,False,124,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,False,,,2357.1,2358.2,False,120,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,2560.3,2561.1,False,134,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,False,,,3000.2,3001.4,False,157,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,True,,,3009.6,3010.8,False,157,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,True,,,2911.3,2912.4,False,153,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,True,,,2362.1,2363.3,False,122,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,True,,,2851,2854.4,False,147,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,True,,,1871.6,1872.8,False,94,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,True,,,2053,2053.7,False,105,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,2014.4,2015.5,False,103,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,False,,,2260.4,2261.5,False,114,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,False,,,2131,2132.1,False,109,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,True,,,1658.3,1662.2,False,82,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,True,,,1722.1,1723.3,False,87,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,True,,,2616.9,2618,False,136,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,True,,,2481.2,2482.4,False,127,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,True,,,2705.9,2706.9,False,141,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,False,,,2238.8,2239.8,False,116,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,2260.7,2261.8,False,116,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,3231.1,3232.2,False,169,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,True,,,1846.5,1847.5,False,95,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,False,,,2831.2,2832.2,False,145,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,1575.6,1576.6,False,79,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,False,,,2074.2,2075.2,False,106,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,True,,,2597.9,2599,False,136,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,True,,,3032,3044.2,False,158,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,True,,,2403,2404.3,False,123,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,True,,,1739,1740.1,False,88,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,True,,,2324.7,2326.7,False,121,2,1
+Qwen3.5 2B,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,True,,,2031.4,2032.6,False,104,2,1
+Qwen3.5 2B,reading,context,ctx-128,,True,False,True,,,2637.4,2638.4,False,135,3,5
+Qwen3.5 2B,reading,context,ctx-512,,True,False,True,,,9736.4,9737.5,False,522,2,4
+Qwen3.5 2B,reading,context,ctx-1024,,True,False,True,,,19013.7,19014.8,False,1036,3,4
+Qwen3.5 2B,reading,context,ctx-2048,,True,False,True,,,38479.1,38480.5,False,2054,3,4
+Qwen3.5 2B,practical,practical,work-01,,True,False,False,3,c1110,2002.2,2400.2,False,100,34,161
+Qwen3.5 2B,practical,practical,work-02,,True,False,False,1,c1000,1941.1,2902.7,False,101,75,202
+Qwen3.5 2B,practical,practical,work-03,,True,False,False,3,c0111,1997.1,2607.4,False,103,49,232
+Qwen3.5 2B,practical,practical,work-04,,True,False,False,2,c1010,2333.7,4672.9,False,126,188,602
+Qwen3.5 2B,practical,practical,work-05,,True,False,False,3,c1101,1737.2,1959.5,False,90,19,91
+Qwen3.5 2B,practical,practical,work-06,,True,False,False,2,c0101,1862.7,2097.9,False,94,20,93
+Qwen3.5 2B,practical,practical,work-07,,True,False,False,1,c1000,2085.3,5171.8,True,100,256,911
+Qwen3.5 2B,practical,practical,work-08,,True,False,False,0,c0000,3017.8,3226.4,False,150,18,70
+Qwen3.5 2B,simple_vision,vision,vision-01,,True,False,True,,,4387,4388.1,False,224,2,4
+Qwen3.5 2B,simple_vision,vision,vision-02,,True,False,True,,,4042.9,4044.2,False,218,2,6
+Qwen3.5 2B,simple_vision,vision,vision-03,,True,False,True,,,4383.9,4385,False,224,2,3
+Qwen3.5 2B,simple_vision,vision,vision-04,,True,False,True,,,4185.5,4186.5,False,218,2,6
+Qwen3.5 2B,simple_vision,vision,vision-05,,True,False,True,,,4317.2,4318.2,False,224,2,5
+Qwen3.5 2B,simple_vision,vision,vision-06,,True,False,True,,,4196,4197.3,False,218,2,8
+Qwen3.5 2B,simple_vision,vision,vision-07,,True,False,True,,,4320.3,4321.4,False,222,2,1
+Qwen3.5 2B,simple_vision,vision,vision-08,,True,False,True,,,4310.3,4311.5,False,222,2,1
+Qwen3.5 2B,table_vision,table,table-dispatch-1,,True,False,True,,,4902.1,4903.5,False,248,3,2
+Qwen3.5 2B,table_vision,table,table-dispatch-2,,True,False,True,,,4734.7,4738,False,245,3,5
+Qwen3.5 2B,table_vision,table,table-kiosk-1,,True,False,True,,,4803.5,4804.7,False,246,3,2
+Qwen3.5 2B,table_vision,table,table-kiosk-2,,True,False,True,,,4730.5,4731.7,False,245,2,6
+Qwen3.5 2B,table_vision,table,table-roster-1,,True,False,True,,,4752.8,4753.9,False,246,3,4
+Qwen3.5 2B,table_vision,table,table-roster-2,,True,False,True,,,4835.6,4836.8,False,248,2,8
+Qwen3.5 2B,table_vision,table,table-returns-1,,True,False,True,,,4820.5,4821.6,False,250,2,5
+Qwen3.5 2B,table_vision,table,table-returns-2,,True,False,True,,,4828.5,4829.7,False,251,2,4
+Qwen3.5 4B,core,math,math-01,,True,False,False,,,2468.2,2470.3,False,45,4,3
+Qwen3.5 4B,core,math,math-02,,True,False,False,,,2552.5,2555.9,False,48,5,4
+Qwen3.5 4B,core,math,math-03,,True,False,False,,,2237.1,2238.8,False,42,3,2
+Qwen3.5 4B,core,math,math-04,,True,False,False,,,2546.7,2548.2,False,48,5,4
+Qwen3.5 4B,core,math,math-05,,True,False,False,,,2000,2002.8,False,36,6,5
+Qwen3.5 4B,core,math,math-06,,True,False,False,,,2432.6,2434.1,False,49,3,2
+Qwen3.5 4B,core,math,math-07,,True,False,False,,,2848.5,2849.9,False,45,4,3
+Qwen3.5 4B,core,math,math-08,,True,False,False,,,2278.7,2280.2,False,44,3,2
+Qwen3.5 4B,core,logic,logic-01,,True,False,False,,,1834.8,1836.5,False,34,3,4
+Qwen3.5 4B,core,logic,logic-02,,True,False,True,,,1878.2,1879.8,False,38,2,2
+Qwen3.5 4B,core,logic,logic-03,,True,False,False,,,1627.2,1628.4,False,31,2,9
+Qwen3.5 4B,core,logic,logic-04,,True,False,True,,,2440,2441.4,False,50,3,2
+Qwen3.5 4B,core,logic,logic-05,,True,False,False,,,2850.3,2851.7,False,58,3,4
+Qwen3.5 4B,core,logic,logic-06,,True,False,False,,,2512.1,2513.9,False,50,6,5
+Qwen3.5 4B,core,json,json-01,,True,False,True,,,2336.3,2742.5,False,49,17,28
+Qwen3.5 4B,core,json,json-02,,True,False,True,,,1976.6,2168.2,False,40,10,21
+Qwen3.5 4B,core,json,json-03,,True,False,True,,,1668,2029.1,False,46,18,38
+Qwen3.5 4B,core,json,json-04,,True,False,True,,,1515.8,1946.5,False,40,22,36
+Qwen3.5 4B,core,json,json-05,,True,False,True,,,1619.8,1834.9,False,43,14,13
+Qwen3.5 4B,core,json,json-06,,True,False,True,,,1745,1981.6,False,47,12,15
+Qwen3.5 4B,core,format,format-01,,True,False,True,,,1341.2,1342.3,False,34,5,10
+Qwen3.5 4B,core,format,format-02,,True,False,False,,,1116.2,1117.2,False,29,3,4
+Qwen3.5 4B,core,format,format-03,,True,False,False,,,1353.2,1354.3,False,31,6,8
+Qwen3.5 4B,core,format,format-04,,True,False,True,,,1371.1,1372.2,False,36,3,10
+Qwen3.5 4B,core,format,format-05,,True,False,True,,,1065.9,1066.9,False,28,2,3
+Qwen3.5 4B,core,format,format-06,,True,False,False,,,1558.5,1559.1,False,37,9,16
+Qwen3.5 4B,core,code,code-01,,True,False,False,,,1572.8,1575.7,False,42,2,1
+Qwen3.5 4B,core,code,code-02,,True,False,False,,,1327.8,1328.8,False,34,3,3
+Qwen3.5 4B,core,code,code-03,,True,False,False,,,1854.1,1855,False,51,3,2
+Qwen3.5 4B,core,code,code-04,,True,False,True,,,1425,1426.1,False,38,2,1
+Qwen3.5 4B,core,code,code-05,,True,False,False,,,1279.2,1280.1,False,34,2,4
+Qwen3.5 4B,core,code,code-06,,True,False,False,,,1457.5,1458.6,False,38,2,1
+Qwen3.5 4B,core,language,language-01,,True,False,True,,,1673.2,1674.3,False,44,3,4
+Qwen3.5 4B,core,language,language-02,,True,False,True,,,1065.5,1066.5,False,28,3,4
+Qwen3.5 4B,core,language,language-03,,True,False,True,,,1412.7,1414,False,37,3,2
+Qwen3.5 4B,core,language,language-04,,True,False,True,,,976.2,977.1,False,23,5,8
+Qwen3.5 4B,core,language,language-05,,True,False,True,,,1002.2,1029.2,False,26,4,10
+Qwen3.5 4B,core,language,language-06,,True,False,True,,,907.2,932.7,False,24,2,2
+Qwen3.5 4B,core,context,context-01,,True,False,True,,,2189.9,2190.9,False,58,5,4
+Qwen3.5 4B,core,context,context-02,,True,False,True,,,2428.3,2429.3,False,69,3,6
+Qwen3.5 4B,core,context,context-03,,True,False,True,,,2203.1,2204.2,False,61,2,1
+Qwen3.5 4B,core,context,context-04,,True,False,True,,,1649.3,1650.3,False,46,2,7
+Qwen3.5 4B,core,context,context-05,,True,False,True,,,1445.1,1446.1,False,41,2,9
+Qwen3.5 4B,core,context,context-06,,True,False,False,,,1403.6,1405.1,False,37,2,1
+Qwen3.5 4B,core,explain,explain-01,,True,False,True,,,1124.5,1841.3,False,26,40,217
+Qwen3.5 4B,core,explain,explain-02,,True,False,True,,,1109.6,1378.8,False,30,14,54
+Qwen3.5 4B,core,explain,explain-03,,True,False,True,,,1034.4,1876.1,False,28,42,211
+Qwen3.5 4B,core,explain,explain-04,,True,False,True,,,1694.8,2229,False,48,26,109
+Qwen3.5 4B,core,explain,explain-05,,True,False,True,,,1172.7,1677.6,False,28,24,156
+Qwen3.5 4B,core,explain,explain-06,,True,False,True,,,1306.7,4851.2,False,35,170,654
+Qwen3.5 4B,science,arc-easy,arc-easy-00,Mercury_417466,True,False,True,,,3922.9,3924,False,114,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,True,,,3003.1,3005.3,False,86,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,3277.8,3278.9,False,93,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,2633.4,2634.6,False,74,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,True,,,3540.5,3541.6,False,102,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-05,CSZ20679,True,False,True,,,3133.1,3134.2,False,90,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-06,Mercury_182158,True,False,True,,,3408.6,3409.6,False,100,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,3170.6,3171.6,False,92,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,True,,,2569.4,2570.3,False,73,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,True,,,4196.5,4197.7,False,121,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,True,,,3457.6,3458.6,False,108,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,True,,,4474.9,4475.9,False,131,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,True,,,3322.8,3323.9,False,97,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,True,,,2655,2656.2,False,75,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,2577,2578.1,False,72,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,2708.3,2709.4,False,76,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,True,,,4730.1,4731.2,False,140,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,True,,,4484.1,4485.1,False,130,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,True,,,2916.8,2918,False,84,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,True,,,3178.3,3179.3,False,89,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,True,,,3544.7,3545.7,False,102,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,2836.8,2838,False,78,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,True,,,3821.4,3822.5,False,114,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,True,,,3325.2,3326.2,False,95,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,True,,,3211.8,3212.9,False,92,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,True,,,3794.9,3796.1,False,115,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,True,,,3050.7,3051.4,False,86,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,2966.4,2967.4,False,85,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,False,,,3416.3,3417.4,False,101,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,2492,2493,False,68,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,True,,,2681.1,2682.1,False,76,2,1
+Qwen3.5 4B,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,True,,,3106.6,3107.7,False,88,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,True,,,3793.5,3794.7,False,113,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,4285.2,4286.3,False,124,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,True,,,4352.4,4353.4,False,120,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,4603.5,4604.6,False,134,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,True,,,5375.9,5377.2,False,157,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,True,,,5109.7,5110.8,False,157,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,True,,,5037,5038.7,False,153,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,True,,,4154.8,4155.9,False,122,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,True,,,5006.3,5007.4,False,147,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,True,,,3257.8,3258.8,False,94,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,True,,,3564.5,3565.2,False,105,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,3525.8,3526.5,False,103,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,True,,,3590,3591.3,False,114,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,False,,,3691.4,3692.4,False,109,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,True,,,2895.9,2896.9,False,82,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,True,,,3030.8,3031.9,False,87,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,True,,,4529.4,4530.2,False,136,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,True,,,4317.9,4318.9,False,127,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,True,,,4732.4,4733.5,False,141,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,True,,,3934.5,3935.6,False,116,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,3977.8,3979.5,False,116,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,5638.6,5639.7,False,169,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,True,,,3352.5,3353.6,False,95,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,True,,,4651.2,4652.3,False,145,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,2784.5,2785.5,False,79,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,True,,,3602.4,3603.5,False,106,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,True,,,4561.8,4562.6,False,136,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,True,,,5129.6,5130.7,False,158,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,True,,,3921.5,3925,False,123,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,True,,,3039.2,3040.2,False,88,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,True,,,4180.5,4181.6,False,121,2,1
+Qwen3.5 4B,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,True,,,3559.9,3560.7,False,104,2,1
+Qwen3.5 4B,reading,context,ctx-128,,True,False,True,,,4562.7,4563.5,False,135,3,5
+Qwen3.5 4B,reading,context,ctx-512,,True,False,True,,,16883.9,16885.4,False,522,2,4
+Qwen3.5 4B,reading,context,ctx-1024,,True,False,True,,,33564.5,33565.9,False,1036,3,4
+Qwen3.5 4B,reading,context,ctx-2048,,True,False,True,,,67140.6,67141.9,False,2054,3,4
+Qwen3.5 4B,practical,practical,work-01,,True,False,False,3,c1011,3439.3,4231.6,False,100,38,176
+Qwen3.5 4B,practical,practical,work-02,,True,False,False,2,c1100,3584.4,4282.6,False,101,35,123
+Qwen3.5 4B,practical,practical,work-03,,True,False,False,3,c0111,3549.2,4540.7,False,103,48,197
+Qwen3.5 4B,practical,practical,work-04,,True,False,False,3,c1011,4348.8,6674.4,False,126,109,269
+Qwen3.5 4B,practical,practical,work-05,,True,False,True,4,c1111,3100.4,3606.1,False,90,22,111
+Qwen3.5 4B,practical,practical,work-06,,True,False,False,3,c0111,3246.9,3864.8,False,94,30,155
+Qwen3.5 4B,practical,practical,work-07,,True,False,False,1,c1000,3468.5,8866.4,True,100,256,1101
+Qwen3.5 4B,practical,practical,work-08,,True,False,True,4,c1111,5059.8,5536.8,False,150,22,72
+Qwen3.5 4B,simple_vision,vision,vision-01,,True,False,True,,,7510.7,7511.9,False,224,2,4
+Qwen3.5 4B,simple_vision,vision,vision-02,,True,False,True,,,6884.2,6885.4,False,218,2,6
+Qwen3.5 4B,simple_vision,vision,vision-03,,True,False,True,,,6833.6,6834.8,False,224,2,3
+Qwen3.5 4B,simple_vision,vision,vision-04,,True,False,True,,,7015.4,7016.8,False,218,2,6
+Qwen3.5 4B,simple_vision,vision,vision-05,,True,False,True,,,7215.6,7216.7,False,224,2,5
+Qwen3.5 4B,simple_vision,vision,vision-06,,True,False,True,,,7098.9,7100.1,False,218,2,8
+Qwen3.5 4B,simple_vision,vision,vision-07,,True,False,True,,,7526.2,7527.4,False,222,2,1
+Qwen3.5 4B,simple_vision,vision,vision-08,,True,False,True,,,7695.7,7696.9,False,222,2,1
+Qwen3.5 4B,table_vision,table,table-dispatch-1,,True,False,True,,,8526.4,8527.8,False,248,3,2
+Qwen3.5 4B,table_vision,table,table-dispatch-2,,True,False,True,,,8617.1,8618.4,False,245,3,5
+Qwen3.5 4B,table_vision,table,table-kiosk-1,,True,False,True,,,8454.2,8457.7,False,246,3,2
+Qwen3.5 4B,table_vision,table,table-kiosk-2,,True,False,True,,,8152.4,8153.6,False,245,2,6
+Qwen3.5 4B,table_vision,table,table-roster-1,,True,False,True,,,8189,8191.5,False,246,3,4
+Qwen3.5 4B,table_vision,table,table-roster-2,,True,False,True,,,11173.3,11174.4,False,248,2,8
+Qwen3.5 4B,table_vision,table,table-returns-1,,True,False,True,,,10772.1,10774.2,False,250,2,5
+Qwen3.5 4B,table_vision,table,table-returns-2,,True,False,True,,,8415.1,8416.4,False,251,2,4
+SmolLM2 1.7B,core,math,math-01,,True,False,False,,,215.8,233.8,False,63,3,2
+SmolLM2 1.7B,core,math,math-02,,True,False,False,,,48,65.5,False,66,3,2
+SmolLM2 1.7B,core,math,math-03,,True,False,False,,,43.1,321,False,60,34,91
+SmolLM2 1.7B,core,math,math-04,,True,False,False,,,47.7,74.4,False,67,4,3
+SmolLM2 1.7B,core,math,math-05,,True,False,False,,,43.3,60.2,False,53,3,2
+SmolLM2 1.7B,core,math,math-06,,True,False,False,,,48.3,73.4,False,67,4,10
+SmolLM2 1.7B,core,math,math-07,,True,False,False,,,45.1,69.7,False,62,4,3
+SmolLM2 1.7B,core,math,math-08,,True,False,False,,,41.5,293.3,False,62,32,53
+SmolLM2 1.7B,core,logic,logic-01,,True,False,False,,,42.2,99.8,False,52,8,34
+SmolLM2 1.7B,core,logic,logic-02,,True,False,False,,,42.9,59.1,False,55,3,4
+SmolLM2 1.7B,core,logic,logic-03,,True,False,False,,,42.1,49.7,False,50,2,8
+SmolLM2 1.7B,core,logic,logic-04,,True,False,False,,,48.4,79.3,False,69,5,5
+SmolLM2 1.7B,core,logic,logic-05,,True,False,False,,,48.1,63.1,False,78,3,4
+SmolLM2 1.7B,core,logic,logic-06,,True,False,False,,,45.9,89.3,False,70,6,5
+SmolLM2 1.7B,core,json,json-01,,True,False,True,,,47.4,219.2,False,69,22,30
+SmolLM2 1.7B,core,json,json-02,,True,False,False,,,42.5,225,False,58,22,36
+SmolLM2 1.7B,core,json,json-03,,True,False,True,,,47.5,184.6,False,66,17,38
+SmolLM2 1.7B,core,json,json-04,,True,False,True,,,42.3,202.4,False,58,20,36
+SmolLM2 1.7B,core,json,json-05,,True,False,False,,,43.1,700.8,True,61,80,91
+SmolLM2 1.7B,core,json,json-06,,True,False,False,,,47.7,317.2,False,66,34,41
+SmolLM2 1.7B,core,format,format-01,,True,False,False,,,51.9,89,False,54,6,11
+SmolLM2 1.7B,core,format,format-02,,True,False,False,,,43.2,61.5,False,47,3,4
+SmolLM2 1.7B,core,format,format-03,,True,False,False,,,42.7,95,False,50,7,8
+SmolLM2 1.7B,core,format,format-04,,True,False,False,,,41.9,116,False,55,10,22
+SmolLM2 1.7B,core,format,format-05,,True,False,False,,,41.8,66.8,False,46,4,4
+SmolLM2 1.7B,core,format,format-06,,True,False,False,,,42.5,227.3,False,55,23,88
+SmolLM2 1.7B,core,code,code-01,,True,False,False,,,42.7,91.4,False,62,7,16
+SmolLM2 1.7B,core,code,code-02,,True,False,False,,,43.8,78.3,False,53,5,6
+SmolLM2 1.7B,core,code,code-03,,True,False,False,,,48.2,57.4,False,75,2,1
+SmolLM2 1.7B,core,code,code-04,,True,False,False,,,44.3,52.3,False,58,2,1
+SmolLM2 1.7B,core,code,code-05,,True,False,False,,,43.4,130.6,False,56,11,28
+SmolLM2 1.7B,core,code,code-06,,True,False,False,,,43,52.3,False,56,2,1
+SmolLM2 1.7B,core,language,language-01,,True,False,False,,,48.8,238.5,False,83,24,60
+SmolLM2 1.7B,core,language,language-02,,True,False,False,,,42.8,224,False,53,24,60
+SmolLM2 1.7B,core,language,language-03,,True,False,False,,,59.9,146.6,False,83,15,9
+SmolLM2 1.7B,core,language,language-04,,True,False,False,,,38.7,95.1,False,46,11,39
+SmolLM2 1.7B,core,language,language-05,,True,False,False,,,40.8,423.2,False,55,50,138
+SmolLM2 1.7B,core,language,language-06,,True,False,False,,,66.2,226.4,False,64,23,13
+SmolLM2 1.7B,core,context,context-01,,True,False,False,,,40.1,102.3,False,77,11,27
+SmolLM2 1.7B,core,context,context-02,,True,False,True,,,76.8,147,False,90,5,7
+SmolLM2 1.7B,core,context,context-03,,True,False,False,,,76.2,181.6,False,59,6,7
+SmolLM2 1.7B,core,context,context-04,,True,False,True,,,63.2,102.9,False,48,4,7
+SmolLM2 1.7B,core,context,context-05,,True,False,False,,,60.1,73.3,False,59,3,7
+SmolLM2 1.7B,core,context,context-06,,True,False,False,,,73.1,106.1,False,55,5,14
+SmolLM2 1.7B,core,explain,explain-01,,True,False,True,,,70.4,574.1,False,44,44,208
+SmolLM2 1.7B,core,explain,explain-02,,True,False,False,,,41.9,167.1,False,48,15,46
+SmolLM2 1.7B,core,explain,explain-03,,True,False,True,,,57.3,303.5,False,45,27,130
+SmolLM2 1.7B,core,explain,explain-04,,True,False,True,,,67.6,282.7,False,68,30,107
+SmolLM2 1.7B,core,explain,explain-05,,True,False,True,,,60.3,207.8,False,45,19,93
+SmolLM2 1.7B,core,explain,explain-06,,True,False,True,,,43,1122.8,False,53,134,564
+SmolLM2 1.7B,science,arc-easy,arc-easy-00,Mercury_417466,True,False,False,,,54.8,60.7,False,109,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,True,,,48.9,82.1,False,81,5,17
+SmolLM2 1.7B,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,50.1,68.5,False,88,3,2
+SmolLM2 1.7B,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,48,57.1,False,70,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,False,,,53.9,69.3,False,98,3,2
+SmolLM2 1.7B,science,arc-easy,arc-easy-05,CSZ20679,True,False,False,,,50.3,75.1,False,87,3,2
+SmolLM2 1.7B,science,arc-easy,arc-easy-06,Mercury_182158,True,False,False,,,53.1,59.5,False,96,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,50.2,64.7,False,85,3,2
+SmolLM2 1.7B,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,True,,,48.3,66.3,False,68,3,2
+SmolLM2 1.7B,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,False,,,55.5,63.6,False,117,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,True,,,54.7,63.4,False,104,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,True,,,57.5,157.6,False,125,13,64
+SmolLM2 1.7B,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,True,,,52,76.3,False,92,4,10
+SmolLM2 1.7B,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,True,,,39,44.6,False,71,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,40.6,45.6,False,68,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,43.8,62.5,False,71,4,10
+SmolLM2 1.7B,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,True,,,60.2,67.4,False,134,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,True,,,55.2,62.8,False,127,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,False,,,50.1,59.7,False,82,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,True,,,54.4,67.1,False,81,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,True,,,58.6,71.6,False,99,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,42.7,52.2,False,74,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,False,,,58.9,69.7,False,115,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,False,,,51.9,57.7,False,91,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,True,,,50.8,58,False,87,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,True,,,59.9,67.3,False,111,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,True,,,51.1,62.2,False,82,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,51.2,74.4,False,81,4,10
+SmolLM2 1.7B,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,False,,,51.8,58.2,False,97,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,50.1,59,False,65,2,1
+SmolLM2 1.7B,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,False,,,49.9,87.7,False,73,5,11
+SmolLM2 1.7B,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,False,,,48.5,55.9,False,84,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,True,,,54.2,63.1,False,103,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,60.9,118.4,False,121,8,31
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,True,,,59.3,75.3,False,111,3,2
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,60.1,68.4,False,130,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,False,,,62.1,160.4,False,154,14,59
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,True,,,60.8,67.5,False,153,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,False,,,61.1,69.1,False,145,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,True,,,55.3,64.1,False,117,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,False,,,69.6,162.8,False,140,12,47
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,False,,,49.3,76.5,False,90,5,15
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,False,,,50.7,86.9,False,91,5,19
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,54.4,59.4,False,99,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,False,,,57.2,64.6,False,112,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,True,,,56.7,62.5,False,105,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,False,,,52.7,61.2,False,78,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,False,,,51.3,109.8,False,83,8,21
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,True,,,63.1,75.4,False,131,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,False,,,54.5,66.3,False,123,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,False,,,65.8,78.9,False,136,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,False,,,57.9,70,False,111,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,59.3,110.8,False,113,6,23
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,79,88.5,False,170,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,False,,,52.7,74.7,False,94,3,2
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,False,,,62.9,71.3,False,148,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,52.6,74.5,False,75,3,2
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,False,,,56.7,101,False,101,6,17
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,False,,,66.1,76.9,False,132,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,True,,,72.2,81.4,False,154,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,True,,,53.1,112.5,False,113,8,27
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,True,,,47,106.7,False,84,8,19
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,True,,,58.4,66.4,False,117,2,1
+SmolLM2 1.7B,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,True,,,60,138.7,False,100,10,35
+SmolLM2 1.7B,reading,context,ctx-128,,True,False,False,,,64.9,126.2,True,134,8,31
+SmolLM2 1.7B,reading,context,ctx-512,,True,False,False,,,184.4,247,True,525,8,34
+SmolLM2 1.7B,reading,context,ctx-1024,,True,False,False,,,396.7,460.4,True,1045,8,34
+SmolLM2 1.7B,reading,context,ctx-2048,,True,False,True,,,837.4,865.2,False,2067,4,5
+SmolLM2 1.7B,practical,practical,work-01,,True,False,True,4,c1111,53,347.1,False,96,37,158
+SmolLM2 1.7B,practical,practical,work-02,,True,False,False,0,c0000,51.9,260.2,False,98,24,73
+SmolLM2 1.7B,practical,practical,work-03,,True,False,True,4,c1111,55.2,457.4,False,100,48,188
+SmolLM2 1.7B,practical,practical,work-04,,True,False,False,2,c1100,53.6,428.9,False,123,47,187
+SmolLM2 1.7B,practical,practical,work-05,,True,False,True,4,c1111,50.9,283.1,False,89,28,147
+SmolLM2 1.7B,practical,practical,work-06,,True,False,False,3,c0111,52.1,255.9,False,94,24,108
+SmolLM2 1.7B,practical,practical,work-07,,True,False,False,3,c0111,54.8,1447,False,100,183,721
+SmolLM2 1.7B,practical,practical,work-08,,True,False,False,0,c0000,58.3,233.5,False,149,23,56
+Mistral 7B,core,math,math-01,,True,False,False,,,291.8,381.7,False,80,9,22
+Mistral 7B,core,math,math-02,,True,False,False,,,134.9,184.9,False,85,6,4
+Mistral 7B,core,math,math-03,,True,False,False,,,121,1148.9,True,79,80,258
+Mistral 7B,core,math,math-04,,True,False,False,,,134.3,197,False,84,7,7
+Mistral 7B,core,math,math-05,,True,False,False,,,132.7,220.5,False,71,9,13
+Mistral 7B,core,math,math-06,,True,False,False,,,136.8,187.3,False,88,6,11
+Mistral 7B,core,math,math-07,,True,False,False,,,121.9,309,False,82,16,52
+Mistral 7B,core,math,math-08,,True,False,False,,,120,259.1,False,79,12,38
+Mistral 7B,core,logic,logic-01,,True,False,False,,,120.3,247.3,False,70,11,46
+Mistral 7B,core,logic,logic-02,,True,False,False,,,120,888.8,False,74,61,233
+Mistral 7B,core,logic,logic-03,,True,False,False,,,119.6,303.6,False,67,16,70
+Mistral 7B,core,logic,logic-04,,True,False,False,,,122.5,175.9,False,86,5,5
+Mistral 7B,core,logic,logic-05,,True,False,False,,,155.1,1203.3,True,99,80,276
+Mistral 7B,core,logic,logic-06,,True,False,False,,,192.9,684.1,False,87,19,49
+Mistral 7B,core,json,json-01,,True,False,True,,,222.1,702.7,False,87,26,32
+Mistral 7B,core,json,json-02,,True,False,True,,,149.9,325.5,False,77,11,21
+Mistral 7B,core,json,json-03,,True,False,True,,,150.4,523.7,False,84,22,40
+Mistral 7B,core,json,json-04,,True,False,False,,,147.4,1057.6,False,75,50,97
+Mistral 7B,core,json,json-05,,True,False,False,,,143.4,751.8,False,81,43,105
+Mistral 7B,core,json,json-06,,True,False,False,,,143.5,450.7,False,84,17,21
+Mistral 7B,core,format,format-01,,True,False,True,,,149.2,241.5,False,72,6,10
+Mistral 7B,core,format,format-02,,True,False,False,,,122.1,226.5,False,66,9,36
+Mistral 7B,core,format,format-03,,True,False,False,,,168.4,1367.3,False,70,59,217
+Mistral 7B,core,format,format-04,,True,False,True,,,145.4,201,False,75,4,10
+Mistral 7B,core,format,format-05,,True,False,False,,,114,210.4,False,63,6,7
+Mistral 7B,core,format,format-06,,True,False,False,,,154.2,260,False,74,8,19
+Mistral 7B,core,code,code-01,,True,False,False,,,133.9,159.6,False,80,4,2
+Mistral 7B,core,code,code-02,,True,False,False,,,121,1811.1,True,72,80,243
+Mistral 7B,core,code,code-03,,True,False,False,,,163.3,196.6,False,91,4,2
+Mistral 7B,core,code,code-04,,True,False,False,,,167.3,185.7,False,77,3,1
+Mistral 7B,core,code,code-05,,True,False,False,,,145.2,218.4,False,74,5,6
+Mistral 7B,core,code,code-06,,True,False,False,,,166.7,187.6,False,74,3,1
+Mistral 7B,core,language,language-01,,True,False,False,,,139.9,294.7,False,93,12,27
+Mistral 7B,core,language,language-02,,True,False,False,,,215,755.1,False,68,23,63
+Mistral 7B,core,language,language-03,,True,False,False,,,168.5,540,False,84,23,24
+Mistral 7B,core,language,language-04,,True,False,False,,,108.6,315.2,False,58,12,41
+Mistral 7B,core,language,language-05,,True,False,False,,,141.5,382.1,False,67,14,41
+Mistral 7B,core,language,language-06,,True,False,False,,,167.8,326.2,False,70,10,10
+Mistral 7B,core,context,context-01,,True,False,False,,,169.6,553.6,False,87,24,55
+Mistral 7B,core,context,context-02,,True,False,True,,,157.3,1024.6,False,95,4,7
+Mistral 7B,core,context,context-03,,True,False,False,,,131.4,399,False,48,16,54
+Mistral 7B,core,context,context-04,,True,False,False,,,107.5,481,False,40,22,86
+Mistral 7B,core,context,context-05,,True,False,True,,,143.6,157.2,False,79,2,9
+Mistral 7B,core,context,context-06,,True,False,False,,,150.7,467.2,False,73,18,71
+Mistral 7B,core,explain,explain-01,,True,False,False,,,149,697.4,False,64,32,134
+Mistral 7B,core,explain,explain-02,,True,False,True,,,143,442.3,False,66,23,99
+Mistral 7B,core,explain,explain-03,,True,False,True,,,127.7,463.1,False,63,20,77
+Mistral 7B,core,explain,explain-04,,True,False,True,,,122.2,545,False,85,33,136
+Mistral 7B,core,explain,explain-05,,True,False,True,,,93.1,511.4,False,63,34,167
+Mistral 7B,core,explain,explain-06,,True,False,True,,,120.1,3619,True,72,180,761
+Mistral 7B,science,arc-easy,arc-easy-00,Mercury_417466,True,False,True,,,186.1,206.8,False,110,2,1
+Mistral 7B,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,True,,,149,221.2,False,77,5,17
+Mistral 7B,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,135.8,201.3,False,84,6,14
+Mistral 7B,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,93.3,132.6,False,63,4,7
+Mistral 7B,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,True,,,124.2,291.7,False,94,14,60
+Mistral 7B,science,arc-easy,arc-easy-05,CSZ20679,True,False,True,,,121.8,196.6,False,81,7,14
+Mistral 7B,science,arc-easy,arc-easy-06,Mercury_182158,True,False,False,,,122.8,200.9,False,87,7,25
+Mistral 7B,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,122.8,173.8,False,87,5,8
+Mistral 7B,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,True,,,93.4,146.3,False,61,5,8
+Mistral 7B,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,True,,,164.2,177.6,False,114,2,1
+Mistral 7B,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,False,,,123.5,200.7,False,95,7,24
+Mistral 7B,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,True,,,159.2,339.1,False,127,15,64
+Mistral 7B,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,False,,,122.6,161.7,False,85,4,10
+Mistral 7B,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,True,,,119.6,169.7,False,64,5,18
+Mistral 7B,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,93.2,130.7,False,60,4,11
+Mistral 7B,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,119.8,182.1,False,70,6,10
+Mistral 7B,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,False,,,191.9,205.2,False,135,2,1
+Mistral 7B,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,True,,,158.2,262.2,False,123,9,24
+Mistral 7B,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,False,,,120.5,171.5,False,74,5,17
+Mistral 7B,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,True,,,120.6,222.1,False,79,9,17
+Mistral 7B,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,False,,,123.7,188,False,95,6,21
+Mistral 7B,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,119.6,158,False,65,4,11
+Mistral 7B,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,True,,,155.5,169.9,False,106,2,1
+Mistral 7B,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,False,,,122.9,175.3,False,86,5,19
+Mistral 7B,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,True,,,121.9,174.1,False,81,5,13
+Mistral 7B,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,False,,,155,306.7,False,104,13,82
+Mistral 7B,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,False,,,120.1,180.9,False,75,5,15
+Mistral 7B,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,121,172,False,76,5,10
+Mistral 7B,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,True,,,123.4,136.4,False,92,2,1
+Mistral 7B,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,92.9,143.9,False,58,5,13
+Mistral 7B,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,True,,,120.1,196.6,False,72,7,18
+Mistral 7B,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,True,,,120.7,221.8,False,77,9,21
+Mistral 7B,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,True,,,155.5,270.6,False,104,10,38
+Mistral 7B,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,157.7,249.9,False,115,8,31
+Mistral 7B,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,True,,,157.8,336.2,False,115,15,49
+Mistral 7B,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,191.7,324.1,False,129,11,41
+Mistral 7B,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,False,,,194.9,370.5,False,152,14,61
+Mistral 7B,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,True,,,196.2,329.2,False,158,11,36
+Mistral 7B,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,True,,,193.3,207.4,False,142,2,1
+Mistral 7B,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,True,,,157.3,307.3,False,114,12,45
+Mistral 7B,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,True,,,195.9,367.5,False,144,14,47
+Mistral 7B,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,True,,,122.6,174.9,False,85,5,11
+Mistral 7B,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,True,,,124.1,177,False,94,5,19
+Mistral 7B,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,154.6,168.3,False,96,2,1
+Mistral 7B,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,True,,,155.5,246.9,False,105,8,8
+Mistral 7B,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,True,,,154.8,269.2,False,100,10,35
+Mistral 7B,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,True,,,121,134.4,False,77,2,1
+Mistral 7B,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,True,,,122.2,225,False,82,9,20
+Mistral 7B,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,True,,,192.6,312.8,False,136,10,43
+Mistral 7B,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,True,,,158.2,263,False,117,9,26
+Mistral 7B,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,False,,,192.5,299.1,False,133,9,38
+Mistral 7B,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,False,,,155.3,269.7,False,109,10,35
+Mistral 7B,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,157.2,243.4,False,114,7,23
+Mistral 7B,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,232.1,435.4,True,164,16,19
+Mistral 7B,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,True,,,123.9,137.3,False,93,2,1
+Mistral 7B,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,False,,,192.4,388.5,True,139,16,43
+Mistral 7B,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,119.5,170.6,False,67,5,9
+Mistral 7B,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,True,,,154.9,244,False,97,8,21
+Mistral 7B,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,False,,,192.1,206.3,False,128,2,1
+Mistral 7B,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,False,,,194.4,368.8,False,147,14,31
+Mistral 7B,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,False,,,158.9,264.9,False,118,9,30
+Mistral 7B,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,True,,,120.7,223.2,False,78,9,19
+Mistral 7B,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,True,,,158.1,320,False,117,13,55
+Mistral 7B,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,True,,,124.1,242.2,False,94,10,35
+Mistral 7B,reading,context,ctx-128,,True,False,True,,,192.5,219.6,False,133,3,5
+Mistral 7B,reading,context,ctx-512,,True,False,True,,,711.9,743.7,False,557,2,4
+Mistral 7B,reading,context,ctx-1024,,True,False,True,,,1748.4,1799.5,False,1123,3,4
+Mistral 7B,reading,context,ctx-2048,,True,False,True,,,3744.3,3814,False,2226,3,4
+Mistral 7B,practical,practical,work-01,,True,False,False,3,c1110,146.2,988,False,90,47,231
+Mistral 7B,practical,practical,work-02,,True,False,False,2,c1100,139.8,1412.4,False,92,57,146
+Mistral 7B,practical,practical,work-03,,True,False,False,3,c1110,149.4,1234.1,False,92,59,222
+Mistral 7B,practical,practical,work-04,,True,False,False,2,c0101,197,4454.8,False,120,219,726
+Mistral 7B,practical,practical,work-05,,True,False,False,3,c1110,148.1,687.3,False,80,31,138
+Mistral 7B,practical,practical,work-06,,True,False,False,3,c0111,151.6,444.5,False,83,18,72
+Mistral 7B,practical,practical,work-07,,True,False,False,3,c1101,154.1,4364.1,True,95,256,886
+Mistral 7B,practical,practical,work-08,,True,False,False,0,c0000,159.9,431.2,False,125,22,55
+Llama 3.2 1B,core,math,math-01,,True,False,False,,,173.1,185.8,False,54,2,3
+Llama 3.2 1B,core,math,math-02,,True,False,False,,,36.3,54.9,False,58,5,6
+Llama 3.2 1B,core,math,math-03,,True,False,False,,,22.8,27,False,52,2,3
+Llama 3.2 1B,core,math,math-04,,True,False,False,,,22.8,39.4,False,57,4,5
+Llama 3.2 1B,core,math,math-05,,True,False,False,,,22.5,38.5,False,48,5,5
+Llama 3.2 1B,core,math,math-06,,True,False,False,,,22.1,34.6,False,60,4,3
+Llama 3.2 1B,core,math,math-07,,True,False,False,,,22.3,151.5,False,56,33,43
+Llama 3.2 1B,core,math,math-08,,True,False,False,,,21.6,25.7,False,52,2,2
+Llama 3.2 1B,core,logic,logic-01,,True,False,False,,,21.7,29.5,False,46,3,8
+Llama 3.2 1B,core,logic,logic-02,,True,False,False,,,21.7,29.8,False,50,3,4
+Llama 3.2 1B,core,logic,logic-03,,True,False,False,,,21.8,30.3,False,43,3,7
+Llama 3.2 1B,core,logic,logic-04,,True,False,False,,,23,27.5,False,62,2,1
+Llama 3.2 1B,core,logic,logic-05,,True,False,False,,,25.3,48.4,False,70,6,14
+Llama 3.2 1B,core,logic,logic-06,,True,False,False,,,23.1,36,False,57,4,5
+Llama 3.2 1B,core,json,json-01,,True,False,False,,,22,347.3,True,59,80,276
+Llama 3.2 1B,core,json,json-02,,True,False,False,,,21,202.6,False,52,46,146
+Llama 3.2 1B,core,json,json-03,,True,False,False,,,22,85.2,False,58,16,39
+Llama 3.2 1B,core,json,json-04,,True,False,False,,,21.9,107.4,False,50,22,40
+Llama 3.2 1B,core,json,json-05,,True,False,False,,,21.5,204,False,53,47,102
+Llama 3.2 1B,core,json,json-06,,True,False,False,,,21.6,71.3,False,57,13,17
+Llama 3.2 1B,core,format,format-01,,True,False,False,,,22.1,44,False,46,6,11
+Llama 3.2 1B,core,format,format-02,,True,False,False,,,22.4,75.5,False,41,13,35
+Llama 3.2 1B,core,format,format-03,,True,False,False,,,22.6,40.4,False,42,5,8
+Llama 3.2 1B,core,format,format-04,,True,False,False,,,22.7,70.8,False,46,8,30
+Llama 3.2 1B,core,format,format-05,,True,False,False,,,21.1,90.8,False,40,19,60
+Llama 3.2 1B,core,format,format-06,,True,False,False,,,21.8,118.2,False,49,25,108
+Llama 3.2 1B,core,code,code-01,,True,False,False,,,21.5,25.6,False,54,2,1
+Llama 3.2 1B,core,code,code-02,,True,False,False,,,21.8,68.5,False,46,12,23
+Llama 3.2 1B,core,code,code-03,,True,False,False,,,22.4,26.7,False,63,2,1
+Llama 3.2 1B,core,code,code-04,,True,False,False,,,22,26.2,False,50,2,3
+Llama 3.2 1B,core,code,code-05,,True,False,False,,,22.5,39.8,False,46,5,5
+Llama 3.2 1B,core,code,code-06,,True,False,False,,,21.9,26,False,48,2,2
+Llama 3.2 1B,core,language,language-01,,True,False,False,,,22.4,61,False,61,10,27
+Llama 3.2 1B,core,language,language-02,,True,False,False,,,22.5,105.3,False,43,20,60
+Llama 3.2 1B,core,language,language-03,,True,False,False,,,29.2,232,False,52,52,63
+Llama 3.2 1B,core,language,language-04,,True,False,False,,,20.7,64,False,36,12,41
+Llama 3.2 1B,core,language,language-05,,True,False,False,,,22.2,48.9,False,42,7,16
+Llama 3.2 1B,core,language,language-06,,True,False,False,,,24.3,42,False,38,5,8
+Llama 3.2 1B,core,context,context-01,,True,False,True,,,25.2,34.5,False,66,3,4
+Llama 3.2 1B,core,context,context-02,,True,False,True,,,25.3,38.5,False,81,4,6
+Llama 3.2 1B,core,context,context-03,,True,False,False,,,22.7,27.1,False,58,2,1
+Llama 3.2 1B,core,context,context-04,,True,False,False,,,22.5,130.7,False,43,27,116
+Llama 3.2 1B,core,context,context-05,,True,False,False,,,21.8,26,False,52,2,2
+Llama 3.2 1B,core,context,context-06,,True,False,False,,,22.5,198.2,False,49,44,217
+Llama 3.2 1B,core,explain,explain-01,,True,False,True,,,20.8,167.6,False,38,37,210
+Llama 3.2 1B,core,explain,explain-02,,True,False,True,,,20.8,169.7,False,42,39,169
+Llama 3.2 1B,core,explain,explain-03,,True,False,True,,,20.8,148.8,False,40,35,160
+Llama 3.2 1B,core,explain,explain-04,,True,False,True,,,21,125.1,False,60,26,97
+Llama 3.2 1B,core,explain,explain-05,,True,False,False,,,26.1,110,False,40,21,105
+Llama 3.2 1B,core,explain,explain-06,,True,False,True,,,21.3,285.3,False,47,70,275
+Llama 3.2 1B,science,arc-easy,arc-easy-00,Mercury_417466,True,False,True,,,27.9,36,False,106,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-01,Mercury_7081673,True,False,False,,,25.7,35.4,False,82,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-02,Mercury_7239733,True,False,True,,,26,30.4,False,89,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-03,NYSEDREGENTS_2015_4_8,True,False,True,,,25.7,35.3,False,70,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-04,Mercury_7037258,True,False,False,,,29.7,34.4,False,98,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-05,CSZ20679,True,False,False,,,27,31.9,False,84,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-06,Mercury_182158,True,False,True,,,30.7,49.6,False,96,5,13
+Llama 3.2 1B,science,arc-easy,arc-easy-07,Mercury_7216668,True,False,True,,,25.9,34.5,False,88,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-08,MCAS_2001_5_19,True,False,False,,,24.9,42.2,False,66,5,8
+Llama 3.2 1B,science,arc-easy,arc-easy-09,Mercury_SC_413631,True,False,True,,,29.3,38.5,False,113,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-10,MCAS_2005_5_10,True,False,False,,,29.9,39.4,False,99,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-11,Mercury_7166145,True,False,True,,,31,35.6,False,127,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-12,MSA_2013_5_6,True,False,True,,,26.9,32.2,False,93,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-13,Mercury_SC_405199,True,False,False,,,26.7,35.8,False,71,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-14,NYSEDREGENTS_2015_8_28,True,False,True,,,25.8,30.2,False,69,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-15,Mercury_SC_401777,True,False,True,,,26.3,31.6,False,72,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-16,Mercury_7198188,True,False,False,,,35.7,46,False,136,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-17,MCAS_1998_4_11,True,False,False,,,30.8,40.4,False,123,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-18,Mercury_SC_LBS10784,True,False,True,,,26.3,40.1,False,80,4,8
+Llama 3.2 1B,science,arc-easy,arc-easy-19,Mercury_7033548,True,False,True,,,26.4,31.2,False,83,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-20,Mercury_7146195,True,False,False,,,29.2,38.5,False,98,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-21,NCEOGA_2013_8_36,True,False,True,,,25,29.5,False,74,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-22,Mercury_SC_415412,True,False,False,,,30.1,39.3,False,101,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-23,Mercury_7126840,True,False,False,,,25.8,34.5,False,91,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-24,Mercury_SC_408362,True,False,False,,,25.8,30.1,False,88,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-25,MDSA_2008_8_35,True,False,False,,,29.8,39.2,False,111,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-26,NYSEDREGENTS_2015_8_21,True,False,True,,,26.3,35.9,False,82,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-27,VASoL_2008_5_12,True,False,True,,,26.3,39.7,False,81,4,10
+Llama 3.2 1B,science,arc-easy,arc-easy-28,Mercury_SC_LBS10680,True,False,True,,,29.4,38.3,False,97,3,2
+Llama 3.2 1B,science,arc-easy,arc-easy-29,MCAS_2003_5_3,True,False,True,,,25.2,29.6,False,64,2,1
+Llama 3.2 1B,science,arc-easy,arc-easy-30,VASoL_2010_5_18,True,False,True,,,25.5,47.6,False,72,6,18
+Llama 3.2 1B,science,arc-easy,arc-easy-31,Mercury_7074900,True,False,False,,,26.5,35.6,False,81,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-00,Mercury_7175875,True,False,False,,,30,39,False,105,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-01,Mercury_SC_409171,True,False,True,,,30.1,41.5,False,120,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-02,Mercury_SC_408547,True,False,False,,,29.5,34,False,112,2,1
+Llama 3.2 1B,science,arc-challenge,arc-challenge-03,Mercury_407327,True,False,True,,,33.9,38.5,False,129,2,1
+Llama 3.2 1B,science,arc-challenge,arc-challenge-04,MCAS_2006_9_44,True,False,False,,,34.5,44.2,False,149,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-05,Mercury_7270393,True,False,False,,,35.6,44.7,False,153,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-06,MCAS_2014_5_7,True,False,True,,,33.9,38.3,False,149,2,1
+Llama 3.2 1B,science,arc-challenge,arc-challenge-07,Mercury_7086660,True,False,False,,,29.7,38.9,False,115,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-08,Mercury_7168805,True,False,False,,,34.8,45,False,139,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-09,MCAS_2003_8_11,True,False,True,,,27.2,45.4,False,90,5,11
+Llama 3.2 1B,science,arc-challenge,arc-challenge-10,Mercury_7250058,True,False,False,,,29.4,34.6,False,101,2,1
+Llama 3.2 1B,science,arc-challenge,arc-challenge-11,Mercury_7012740,True,False,True,,,26.2,35.9,False,95,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-12,Mercury_LBS10610,True,False,False,,,30.1,40.3,False,105,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-13,Mercury_SC_407400,True,False,False,,,30.6,40.1,False,101,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-14,Mercury_7212993,True,False,False,,,26.5,31.7,False,78,2,1
+Llama 3.2 1B,science,arc-challenge,arc-challenge-15,Mercury_SC_413240,True,False,True,,,25.6,51.7,False,78,7,20
+Llama 3.2 1B,science,arc-challenge,arc-challenge-16,Mercury_7186358,True,False,False,,,33.7,43,False,132,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-17,Mercury_7166425,True,False,False,,,30.1,66.8,False,123,9,26
+Llama 3.2 1B,science,arc-challenge,arc-challenge-18,MDSA_2007_8_3,True,False,True,,,33.8,48.4,False,138,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-19,Mercury_7094290,True,False,False,,,47.7,55.9,False,109,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-20,Mercury_7186568,True,False,True,,,29,33.7,False,112,2,1
+Llama 3.2 1B,science,arc-challenge,arc-challenge-21,Mercury_402216,True,False,True,,,38.3,42.8,False,163,2,1
+Llama 3.2 1B,science,arc-challenge,arc-challenge-22,Mercury_404894,True,False,True,,,25.3,34.2,False,87,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-23,MCAS_2002_8_11,True,False,False,,,33.8,42.8,False,130,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-24,Mercury_SC_405086,True,False,True,,,25.9,30.3,False,72,2,1
+Llama 3.2 1B,science,arc-challenge,arc-challenge-25,Mercury_SC_408324,True,False,False,,,29.4,51.9,False,98,6,16
+Llama 3.2 1B,science,arc-challenge,arc-challenge-26,Mercury_7218820,True,False,False,,,30.4,40.2,False,127,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-27,Mercury_412202,True,False,False,,,34.5,43.7,False,154,3,2
+Llama 3.2 1B,science,arc-challenge,arc-challenge-28,Mercury_SC_409139,True,False,False,,,29.1,66.2,False,115,9,25
+Llama 3.2 1B,science,arc-challenge,arc-challenge-29,Mercury_400687,True,False,True,,,26.2,31.1,False,80,2,1
+Llama 3.2 1B,science,arc-challenge,arc-challenge-30,Mercury_7171605,True,False,False,,,29,63.9,False,117,9,31
+Llama 3.2 1B,science,arc-challenge,arc-challenge-31,Mercury_7210245,True,False,False,,,29.1,34.3,False,100,2,1
+Llama 3.2 1B,reading,context,ctx-128,,True,False,False,,,29.6,59.8,True,118,8,39
+Llama 3.2 1B,reading,context,ctx-512,,True,False,True,,,87.6,99.8,False,439,3,5
+Llama 3.2 1B,reading,context,ctx-1024,,True,False,True,,,181.6,197.8,False,866,4,5
+Llama 3.2 1B,reading,context,ctx-2048,,True,False,True,,,383.3,405.2,False,1713,4,5
+Llama 3.2 1B,practical,practical,work-01,,True,False,False,3,c1011,27.9,220.2,False,96,51,254
+Llama 3.2 1B,practical,practical,work-02,,True,False,False,0,c0000,27.8,230.6,False,97,49,158
+Llama 3.2 1B,practical,practical,work-03,,True,False,False,3,c1110,27.9,266.1,False,97,63,259
+Llama 3.2 1B,practical,practical,work-04,,True,False,False,2,c1100,27.9,427.4,False,110,101,428
+Llama 3.2 1B,practical,practical,work-05,,True,False,False,3,c1110,23.9,131.9,False,86,30,158
+Llama 3.2 1B,practical,practical,work-06,,True,False,False,3,c0111,24.5,90.9,False,91,18,92
+Llama 3.2 1B,practical,practical,work-07,,True,False,False,1,c1000,24.7,1107.3,True,95,256,1022
+Llama 3.2 1B,practical,practical,work-08,,True,False,False,0,c0000,32.7,71.6,False,147,11,34

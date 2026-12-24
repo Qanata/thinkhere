@@ -7,10 +7,10 @@
   <title>Blog — ThinkHere | Private AI in Your Browser</title>
   <meta name="description"
     content="News, updates, and technical deep dives from the ThinkHere team. Learn about in-browser AI, WebGPU, and private language models.">
-  <meta property="og:title" content="Introducing ThinkHere — Private AI That Runs in Your Browser">
+  <meta property="og:title" content="ThinkHere Blog">
   <meta property="og:description"
-    content="We built an AI chat tool that runs entirely in your browser. No cloud, no servers, no data collection. Here's why and how.">
-  <meta property="og:type" content="article">
+    content="Browser benchmarks, product updates and notes on how ThinkHere runs AI on your device.">
+  <meta property="og:type" content="website">
   <meta name="author" content="ThinkHere Team">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -186,9 +186,11 @@
       transition: opacity 0.2s ease;
     }
 
-    .read-more:hover {
-      opacity: 0.8;
-    }
+    .read-more:hover { text-decoration: underline; }
+    .post-card .post-meta, .post-card .post-excerpt { color: var(--text-muted); }
+    [data-theme="dark"] .post-card :is(.post-meta, .post-excerpt) { color: #b6b6ca; }
+    [data-theme="dark"] .post-card :is(.read-more, h2 a:hover) { color: #eb966c; }
+    [data-theme="light"] .post-card :is(.read-more, h2 a:hover) { color: #963714; }
 
     /* Full post */
     .post-full {
@@ -406,7 +408,14 @@
         <p>Updates, announcements, and technical deep dives from the ThinkHere team.</p>
       </div>
 
-      <!-- Post Preview Card -->
+      <article class="post-card">
+        <div class="post-meta"><time datetime="2026-12-24">24 December 2026</time> &middot; Benchmarks</div>
+        <h2><a href="benchmarks.html">Which ThinkHere model fits your task?</a></h2>
+        <p class="post-excerpt">A model can write more slowly and still finish first. We timed all ten chat models
+          on one Mac and checked how well they followed instructions, returned usable JSON and read images.</p>
+        <a class="read-more" href="benchmarks.html">Explore the results &rarr;</a>
+      </article>
+
       <article class="post-card">
         <div class="post-meta">March 2026</div>
         <h2><a href="#post-launch">Introducing ThinkHere &mdash; Private AI That Runs in Your Browser</a></h2>

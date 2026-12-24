@@ -1,0 +1,6019 @@
+{
+  "study": {
+    "dates_utc": [
+      "2026-12-24"
+    ],
+    "app_revision": "966077c258c1a7fb0e2895de7cf9e39146171ca8",
+    "study_sha256": "d7cb3ba081480f80c9d545fe54c97df5a10efb427abf31c9471adca06213c943",
+    "hardware": "Apple M5 Max",
+    "memory_gib": 128,
+    "macos": "27.2",
+    "gpu_backend": "metal-3",
+    "features": [
+      "atomic-vec2u-min-max",
+      "bgra8unorm-storage",
+      "clip-distances",
+      "core-features-and-limits",
+      "depth-clip-control",
+      "depth32float-stencil8",
+      "dual-source-blending",
+      "float32-blendable",
+      "float32-filterable",
+      "indirect-first-instance",
+      "primitive-index",
+      "rg11b10ufloat-renderable",
+      "shader-f16",
+      "subgroup-size-control",
+      "subgroups",
+      "texture-component-swizzle",
+      "texture-compression-astc",
+      "texture-compression-astc-sliced-3d",
+      "texture-compression-bc",
+      "texture-compression-bc-sliced-3d",
+      "texture-compression-etc2",
+      "texture-compression-unaligned",
+      "texture-formats-tier1",
+      "texture-formats-tier2",
+      "timestamp-query"
+    ],
+    "browser": "Chrome for Testing 161 (headless)",
+    "libraries": {
+      "@mlc-ai/web-llm": "0.2.89",
+      "@huggingface/transformers": "4.3.2"
+    },
+    "temperature": 0,
+    "top_p": 0.9,
+    "speed_token_limit": 64,
+    "think": false,
+    "practical_review": "One AI reviewer (Codex) with model identities hidden. Four checks per task.",
+    "speed_note": "Six prompts in each of three fresh browser sessions per model, saved weights, one separate warm-up each. Inclusive quartiles over answered trials. Visible characters per second include first-text latency.",
+    "download_note": "Sum of distinct model objects fetched from ThinkHere CDN in a clean profile. Excludes JS and WASM runtime files. First load includes download, setup and transition to chat.",
+    "tasks": {
+      "work-01": "Summarize a change",
+      "work-02": "Extract action items",
+      "work-03": "Request missing information",
+      "work-04": "Compare options",
+      "work-05": "Revise a draft",
+      "work-06": "Handle uncertainty",
+      "work-07": "Explain code",
+      "work-08": "Follow a correction"
+    },
+    "quality_count": 1372,
+    "speed_count": 180,
+    "passage_followup_count": 60,
+    "arithmetic_followup_count": 240,
+    "arithmetic_followup_note": "Original 80 attempts plus three more sets of 80. We tested both “Give only the final number.” and “Show a short calculation. End your reply with the final number.” at 80 and 256 tokens. The final numeric value must match. Replies at the limit count as misses. The three additional sets are excluded from quality totals.",
+    "passage_followup_note": "Two fixed fact lookups repeated in three separate sessions per model after the primary study. All attempts count toward accuracy. Times use replies that appeared. One long Qwen3.5 4B attempt returned a runtime error. Excluded from original quality scores and writing speed."
+  },
+  "models": [
+    {
+      "name": "ThinkHere Mini",
+      "key": "thinkhere-mini",
+      "model_id": "ipattis/ThinkHere-Mini-Qwen3.5-0.8B-Qwen4-Distill-ONNX-v1",
+      "model_url": "https://huggingface.co/ipattis/ThinkHere-Mini-Qwen3.5-0.8B-Qwen4-Distill-ONNX-v1",
+      "vision": true,
+      "runtime": "Transformers.js",
+      "model_bytes": 813337676,
+      "model_files": 12,
+      "ready_first_load_ms": 72660,
+      "first_prompt": {
+        "model": "ThinkHere Mini",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 1218.6,
+        "first_text_ms": 323.3,
+        "visible_characters": 331,
+        "characters_per_second": 271.6232,
+        "tokens": 64,
+        "first_token_ms": 286.9,
+        "last_token_ms": 1212,
+        "decode_tokens_per_second": 68.1007
+      },
+      "cached_loads_ms": [
+        1662,
+        1662.9,
+        1669.4
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 1662.9,
+        "q1": 1662.45,
+        "q3": 1666.15
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 147.85,
+          "q1": 138.775,
+          "q3": 155.725
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 1055.95,
+          "q1": 1039.375,
+          "q3": 1073.725
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 305.0,
+          "q1": 261.0,
+          "q3": 344.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 276.8182,
+          "q1": 254.8707,
+          "q3": 313.3846
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 120.1,
+          "q1": 117.3,
+          "q3": 121.375
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 67.9298,
+          "q1": 66.8933,
+          "q3": 69.0319
+        }
+      },
+      "quality": {
+        "answers": 142,
+        "trials": 142,
+        "timed_out": 0,
+        "hit_limit": 0,
+        "core": {
+          "pass": 16,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 0
+        },
+        "categories": {
+          "math": {
+            "pass": 0,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 0
+          },
+          "logic": {
+            "pass": 1,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "json": {
+            "pass": 3,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "format": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "language": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 3,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "explain": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          }
+        },
+        "arc_easy": {
+          "pass": 31,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 19,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "reading": {
+          "pass": 4,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 0
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 135,
+            "first_text_ms": 283.3,
+            "elapsed_ms": 284.3,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 522,
+            "first_text_ms": 415.7,
+            "elapsed_ms": 416.7,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 1036,
+            "first_text_ms": 676.7,
+            "elapsed_ms": 677.9,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 2054,
+            "first_text_ms": 1076.1,
+            "elapsed_ms": 1077.4,
+            "correct": true
+          }
+        ],
+        "simple_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "table_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "practical": {
+          "points": 19,
+          "criteria": 32,
+          "complete": 1,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 3,
+            "work-02": 2,
+            "work-03": 2,
+            "work-04": 4,
+            "work-05": 3,
+            "work-06": 2,
+            "work-07": 3,
+            "work-08": 0
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 0,
+            "shorter": 8,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 159.1,
+              "q1": 156.425,
+              "q3": 184.3
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 796.25,
+              "q1": 540.625,
+              "q3": 1126.4
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 174.5,
+              "q1": 137.25,
+              "q3": 262.25
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 213.283,
+              "q1": 192.5107,
+              "q3": 239.3041
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 123.3,
+              "q1": 120.075,
+              "q3": 125.725
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 45.5,
+              "q1": 28.0,
+              "q3": 66.5
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 66.4443,
+              "q1": 64.9967,
+              "q3": 67.4023
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 135,
+          "first_text_ms": {
+            "n": 3,
+            "median": 233.5,
+            "q1": 219.2,
+            "q3": 239.3
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 2054,
+          "first_text_ms": {
+            "n": 3,
+            "median": 1174.8,
+            "q1": 1120.8,
+            "q3": 1393.05
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 308.9
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 161.5
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 174.1
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 178.1
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 165.6
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 180.1
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 186
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 165.7
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 193.8
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 162.2
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 176.2
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 204.3
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 161.6
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 206.9
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 182.1
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 161.4
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 623.8
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 965.2
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 597.9
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 701.5
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 420.5
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 725.7
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 883.4
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 893.7
+            }
+          ],
+          "matches": 5,
+          "cutoffs": 0
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 617.7
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1015.8
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 594.8
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 700.9
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 410.9
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 729.3
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 879.5
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 833.1
+            }
+          ],
+          "matches": 5,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "name": "ThinkHere Compact",
+      "key": "thinkhere-compact",
+      "model_id": "ipattis/ThinkHere-Compact-Qwen3.5-2B-Qwen4-Distill-ONNX-v1",
+      "model_url": "https://huggingface.co/ipattis/ThinkHere-Compact-Qwen3.5-2B-Qwen4-Distill-ONNX-v1",
+      "vision": true,
+      "runtime": "Transformers.js",
+      "model_bytes": 2078028303,
+      "model_files": 19,
+      "ready_first_load_ms": 183066.7,
+      "first_prompt": {
+        "model": "ThinkHere Compact",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 1543.6,
+        "first_text_ms": 309,
+        "visible_characters": 343,
+        "characters_per_second": 222.2078,
+        "tokens": 64,
+        "first_token_ms": 270.5,
+        "last_token_ms": 1541.6,
+        "decode_tokens_per_second": 49.5634
+      },
+      "cached_loads_ms": [
+        2050.7,
+        2008.9,
+        2049.5
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 2049.5,
+        "q1": 2029.2,
+        "q3": 2050.1
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 175.8,
+          "q1": 164.375,
+          "q3": 205.575
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 1382.85,
+          "q1": 1381.075,
+          "q3": 1396.025
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 316.0,
+          "q1": 288.0,
+          "q3": 326.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 223.8972,
+          "q1": 206.7633,
+          "q3": 235.7451
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 145.5,
+          "q1": 143.725,
+          "q3": 148.4
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 50.9832,
+          "q1": 50.4465,
+          "q3": 51.0597
+        }
+      },
+      "quality": {
+        "answers": 142,
+        "trials": 142,
+        "timed_out": 0,
+        "hit_limit": 0,
+        "core": {
+          "pass": 21,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 0
+        },
+        "categories": {
+          "math": {
+            "pass": 0,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 0
+          },
+          "logic": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "json": {
+            "pass": 3,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "format": {
+            "pass": 1,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 1,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "language": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "explain": {
+            "pass": 6,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          }
+        },
+        "arc_easy": {
+          "pass": 30,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 25,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "reading": {
+          "pass": 4,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 0
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 135,
+            "first_text_ms": 289.9,
+            "elapsed_ms": 290.9,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 522,
+            "first_text_ms": 447.4,
+            "elapsed_ms": 448.5,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 1036,
+            "first_text_ms": 804.7,
+            "elapsed_ms": 805.9,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 2054,
+            "first_text_ms": 1401.6,
+            "elapsed_ms": 1402.7,
+            "correct": true
+          }
+        ],
+        "simple_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "table_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "practical": {
+          "points": 21,
+          "criteria": 32,
+          "complete": 3,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 3,
+            "work-02": 2,
+            "work-03": 2,
+            "work-04": 4,
+            "work-05": 4,
+            "work-06": 2,
+            "work-07": 4,
+            "work-08": 0
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 0,
+            "shorter": 8,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 214.55,
+              "q1": 178.4,
+              "q3": 246.325
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1097.0,
+              "q1": 687.45,
+              "q3": 1816.675
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 169.5,
+              "q1": 124.0,
+              "q3": 294.5
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 158.3314,
+              "q1": 126.7424,
+              "q3": 186.8414
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 159.45,
+              "q1": 154.55,
+              "q3": 174.925
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 47.0,
+              "q1": 26.25,
+              "q3": 80.75
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 48.8774,
+              "q1": 48.5098,
+              "q3": 49.0752
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 135,
+          "first_text_ms": {
+            "n": 3,
+            "median": 246.4,
+            "q1": 244.45,
+            "q3": 253.7
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 2054,
+          "first_text_ms": {
+            "n": 3,
+            "median": 1437.5,
+            "q1": 1424.7,
+            "q3": 1472.6
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 305.9
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 233.3
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 189.6
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 192
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 192
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 212.9
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 187.3
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 188.7
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 221.9
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 242.9
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 187
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 236.6
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 191.8
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 212.6
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 188.4
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 187.7
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 841.9
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1496.8
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 675.8
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 988.5
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 500.9
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1338.1
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1353.1
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1893
+            }
+          ],
+          "matches": 6,
+          "cutoffs": 1
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 822.7
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1471.6
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 666
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 968.2
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 481.5
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1288.3
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1343.5
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1897.1
+            }
+          ],
+          "matches": 7,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "name": "Gemma 4 E2B",
+      "key": "gemma-4-e2b",
+      "model_id": "onnx-community/gemma-4-E2B-it-ONNX",
+      "model_url": "https://huggingface.co/onnx-community/gemma-4-E2B-it-ONNX",
+      "vision": true,
+      "runtime": "Transformers.js",
+      "model_bytes": 3401440243,
+      "model_files": 14,
+      "ready_first_load_ms": 302291.1,
+      "first_prompt": {
+        "model": "Gemma 4 E2B",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 1146.4,
+        "first_text_ms": 321.7,
+        "visible_characters": 311,
+        "characters_per_second": 271.284,
+        "tokens": 64,
+        "first_token_ms": 295.6,
+        "last_token_ms": 1144.9,
+        "decode_tokens_per_second": 74.1787
+      },
+      "cached_loads_ms": [
+        2352.8,
+        2276.6,
+        2366
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 2352.8,
+        "q1": 2314.7,
+        "q3": 2359.4
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 73.3,
+          "q1": 72.225,
+          "q3": 102.0
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 772.65,
+          "q1": 765.575,
+          "q3": 776.025
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 332.5,
+          "q1": 297.0,
+          "q3": 355.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 433.4664,
+          "q1": 386.2429,
+          "q3": 457.5234
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 60.4,
+          "q1": 59.775,
+          "q3": 60.65
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 88.6575,
+          "q1": 88.1274,
+          "q3": 89.4646
+        }
+      },
+      "quality": {
+        "answers": 142,
+        "trials": 142,
+        "timed_out": 0,
+        "hit_limit": 6,
+        "core": {
+          "pass": 22,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 5
+        },
+        "categories": {
+          "math": {
+            "pass": 0,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 4
+          },
+          "logic": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "json": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "format": {
+            "pass": 3,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 1,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "language": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 4,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "explain": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          }
+        },
+        "arc_easy": {
+          "pass": 26,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 22,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "reading": {
+          "pass": 4,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 0
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 124,
+            "first_text_ms": 88.4,
+            "elapsed_ms": 89.4,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 495,
+            "first_text_ms": 209.9,
+            "elapsed_ms": 211.3,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 987,
+            "first_text_ms": 436.6,
+            "elapsed_ms": 437.7,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 1948,
+            "first_text_ms": 973.8,
+            "elapsed_ms": 974.9,
+            "correct": true
+          }
+        ],
+        "simple_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "table_images": {
+          "pass": 7,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "practical": {
+          "points": 26,
+          "criteria": 32,
+          "complete": 4,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 4,
+            "work-02": 2,
+            "work-03": 3,
+            "work-04": 4,
+            "work-05": 4,
+            "work-06": 3,
+            "work-07": 2,
+            "work-08": 4
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 1,
+            "shorter": 7,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 83.55,
+              "q1": 80.725,
+              "q3": 93.1
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 455.1,
+              "q1": 298.0,
+              "q3": 807.65
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 128.5,
+              "q1": 93.75,
+              "q3": 225.0
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 310.3201,
+              "q1": 277.9783,
+              "q3": 337.7784
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 68.35,
+              "q1": 68.175,
+              "q3": 70.2
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 33.5,
+              "q1": 20.0,
+              "q3": 55.5
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 84.3937,
+              "q1": 82.602,
+              "q3": 85.8085
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 124,
+          "first_text_ms": {
+            "n": 3,
+            "median": 87.5,
+            "q1": 87.0,
+            "q3": 91.0
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 1948,
+          "first_text_ms": {
+            "n": 3,
+            "median": 973.5,
+            "q1": 969.85,
+            "q3": 1063.4
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 166.7
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 968.3
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 83.3
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 940.1
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 100.9
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 936.4
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 96.1
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 939.7
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 4
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 95.6
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 3171.2
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 84.6
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 3215.1
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 109.1
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2025.1
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 98.6
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2750.1
+            }
+          ],
+          "matches": 2,
+          "cutoffs": 2
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1018.9
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1021.1
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 998.6
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1001.2
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1009.7
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1019.5
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1000
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 974.1
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 8
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1226.3
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2117.7
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1502.4
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 3269.8
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1434.4
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2608.5
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3244.9
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2700.4
+            }
+          ],
+          "matches": 7,
+          "cutoffs": 1
+        }
+      }
+    },
+    {
+      "name": "Gemma 4 E4B",
+      "key": "gemma-4-e4b",
+      "model_id": "onnx-community/gemma-4-E4B-it-ONNX",
+      "model_url": "https://huggingface.co/onnx-community/gemma-4-E4B-it-ONNX",
+      "vision": true,
+      "runtime": "Transformers.js",
+      "model_bytes": 5198339872,
+      "model_files": 15,
+      "ready_first_load_ms": 465491.6,
+      "first_prompt": {
+        "model": "Gemma 4 E4B",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 1575.9,
+        "first_text_ms": 574.4,
+        "visible_characters": 318,
+        "characters_per_second": 201.7895,
+        "tokens": 64,
+        "first_token_ms": 430.6,
+        "last_token_ms": 1574.4,
+        "decode_tokens_per_second": 55.0796
+      },
+      "cached_loads_ms": [
+        4232,
+        3435.2,
+        2891.3
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 3435.2,
+        "q1": 3163.25,
+        "q3": 3833.6
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 109.55,
+          "q1": 107.175,
+          "q3": 110.475
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 1085.15,
+          "q1": 1080.175,
+          "q3": 1087.975
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 331.0,
+          "q1": 301.0,
+          "q3": 356.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 304.6146,
+          "q1": 277.1768,
+          "q3": 325.3516
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 93.45,
+          "q1": 91.35,
+          "q3": 94.05
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 63.5914,
+          "q1": 63.4329,
+          "q3": 63.7829
+        }
+      },
+      "quality": {
+        "answers": 142,
+        "trials": 142,
+        "timed_out": 0,
+        "hit_limit": 3,
+        "core": {
+          "pass": 27,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 1
+        },
+        "categories": {
+          "math": {
+            "pass": 1,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 0
+          },
+          "logic": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "json": {
+            "pass": 1,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "format": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 1,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "language": {
+            "pass": 6,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "explain": {
+            "pass": 6,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          }
+        },
+        "arc_easy": {
+          "pass": 29,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 29,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "reading": {
+          "pass": 4,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 0
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 124,
+            "first_text_ms": 143.5,
+            "elapsed_ms": 144.5,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 495,
+            "first_text_ms": 375.6,
+            "elapsed_ms": 376.7,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 987,
+            "first_text_ms": 933.3,
+            "elapsed_ms": 934.3,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 1948,
+            "first_text_ms": 1752.8,
+            "elapsed_ms": 1754,
+            "correct": true
+          }
+        ],
+        "simple_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "table_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "practical": {
+          "points": 27,
+          "criteria": 32,
+          "complete": 6,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 4,
+            "work-02": 4,
+            "work-03": 4,
+            "work-04": 2,
+            "work-05": 4,
+            "work-06": 4,
+            "work-07": 1,
+            "work-08": 4
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 2,
+            "shorter": 6,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 133.0,
+              "q1": 123.9,
+              "q3": 141.1
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 649.6,
+              "q1": 480.75,
+              "q3": 1717.2
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 139.0,
+              "q1": 105.0,
+              "q3": 334.5
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 215.9989,
+              "q1": 173.8589,
+              "q3": 235.0527
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 107.65,
+              "q1": 106.8,
+              "q3": 112.8
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 34.5,
+              "q1": 24.25,
+              "q3": 96.25
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 61.4934,
+              "q1": 59.661,
+              "q3": 62.0269
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 124,
+          "first_text_ms": {
+            "n": 3,
+            "median": 144.7,
+            "q1": 144.55,
+            "q3": 144.95
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 1948,
+          "first_text_ms": {
+            "n": 3,
+            "median": 1769.5,
+            "q1": 1752.4,
+            "q3": 1772.45
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 198.6
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 156.7
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 124.4
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 156
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 146.9
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 125.5
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 124.5
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 124.3
+            }
+          ],
+          "matches": 1,
+          "cutoffs": 0
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 141.2
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 157.2
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 125.6
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 157.9
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 148
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 125.1
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 125.5
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 125.3
+            }
+          ],
+          "matches": 1,
+          "cutoffs": 0
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 876.9
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1358.2
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1274
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1342.3
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1254.9
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1322.5
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1560.7
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1389
+            }
+          ],
+          "matches": 3,
+          "cutoffs": 5
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 900.4
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2863.3
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1289
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1820.5
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1319.8
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2136.2
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2396.6
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2193.6
+            }
+          ],
+          "matches": 8,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "name": "Qwen3.5 0.8B",
+      "key": "qwen3-5-0-8b",
+      "model_id": "onnx-community/Qwen3.5-0.8B-ONNX",
+      "model_url": "https://huggingface.co/onnx-community/Qwen3.5-0.8B-ONNX",
+      "vision": true,
+      "runtime": "Transformers.js",
+      "model_bytes": 873424509,
+      "model_files": 11,
+      "ready_first_load_ms": 76902.9,
+      "first_prompt": {
+        "model": "Qwen3.5 0.8B",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 2081.2,
+        "first_text_ms": 1353.3,
+        "visible_characters": 297,
+        "characters_per_second": 142.7061,
+        "tokens": 64,
+        "first_token_ms": 1319.4,
+        "last_token_ms": 2079.1,
+        "decode_tokens_per_second": 82.9275
+      },
+      "cached_loads_ms": [
+        1541.4,
+        1541,
+        1518.1
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 1541.0,
+        "q1": 1529.55,
+        "q3": 1541.2
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 1122.0,
+          "q1": 1100.35,
+          "q3": 1147.6
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 1857.2,
+          "q1": 1818.675,
+          "q3": 1872.95
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 328.5,
+          "q1": 305.0,
+          "q3": 338.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 173.6234,
+          "q1": 165.7916,
+          "q3": 181.4388
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 1103.55,
+          "q1": 1082.675,
+          "q3": 1128.6
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 85.4717,
+          "q1": 83.2785,
+          "q3": 87.0739
+        }
+      },
+      "quality": {
+        "answers": 142,
+        "trials": 142,
+        "timed_out": 0,
+        "hit_limit": 13,
+        "core": {
+          "pass": 12,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 11
+        },
+        "categories": {
+          "math": {
+            "pass": 0,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 8
+          },
+          "logic": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 2
+          },
+          "json": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "format": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "language": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          },
+          "explain": {
+            "pass": 6,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          }
+        },
+        "arc_easy": {
+          "pass": 28,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 19,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "reading": {
+          "pass": 4,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 0
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 135,
+            "first_text_ms": 3306.2,
+            "elapsed_ms": 3308,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 522,
+            "first_text_ms": 12496.6,
+            "elapsed_ms": 12497.8,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 1036,
+            "first_text_ms": 25654.6,
+            "elapsed_ms": 25656.5,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 2054,
+            "first_text_ms": 50850,
+            "elapsed_ms": 50851.9,
+            "correct": true
+          }
+        ],
+        "simple_images": {
+          "pass": 6,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "table_images": {
+          "pass": 7,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "practical": {
+          "points": 17,
+          "criteria": 32,
+          "complete": 0,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 3,
+            "work-02": 2,
+            "work-03": 1,
+            "work-04": 3,
+            "work-05": 3,
+            "work-06": 3,
+            "work-07": 1,
+            "work-08": 1
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 2,
+            "shorter": 6,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 3489.35,
+              "q1": 3340.025,
+              "q3": 3956.8
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 5431.6,
+              "q1": 3862.325,
+              "q3": 9535.35
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 133.5,
+              "q1": 109.0,
+              "q3": 561.75
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 33.9184,
+              "q1": 28.2155,
+              "q3": 58.4812
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 3427.55,
+              "q1": 3298.4,
+              "q3": 3895.5
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 31.0,
+              "q1": 22.75,
+              "q3": 192.25
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 36.2138,
+              "q1": 35.5242,
+              "q3": 36.3649
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 135,
+          "first_text_ms": {
+            "n": 3,
+            "median": 2509.7,
+            "q1": 2489.3,
+            "q3": 2976.55
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 2054,
+          "first_text_ms": {
+            "n": 3,
+            "median": 40531.0,
+            "q1": 39031.25,
+            "q3": 45307.1
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1919.8
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1824.1
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1744.3
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1797.9
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1752.4
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1861.4
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2316.1
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2496.5
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 8
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 3122.9
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 4300.2
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 4239.8
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 4316.4
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3064.1
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 4263.9
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 4277.3
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3925.7
+            }
+          ],
+          "matches": 3,
+          "cutoffs": 4
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2161.1
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2203.9
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2242
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1975.2
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1829.2
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2160.4
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2188.9
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2090.7
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 8
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 3394.4
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 3574.6
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2048.9
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2579.8
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2192.8
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 4077.2
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3630.5
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3822.1
+            }
+          ],
+          "matches": 5,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "name": "Qwen3.5 2B",
+      "key": "qwen3-5-2b",
+      "model_id": "onnx-community/Qwen3.5-2B-ONNX",
+      "model_url": "https://huggingface.co/onnx-community/Qwen3.5-2B-ONNX",
+      "vision": true,
+      "runtime": "Transformers.js",
+      "model_bytes": 2223142204,
+      "model_files": 11,
+      "ready_first_load_ms": 197996.2,
+      "first_prompt": {
+        "model": "Qwen3.5 2B",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 2171.2,
+        "first_text_ms": 1422.2,
+        "visible_characters": 407,
+        "characters_per_second": 187.4539,
+        "tokens": 64,
+        "first_token_ms": 1346.1,
+        "last_token_ms": 2169.8,
+        "decode_tokens_per_second": 76.4842
+      },
+      "cached_loads_ms": [
+        2021.2,
+        1990,
+        1943.8
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 1990.0,
+        "q1": 1966.9,
+        "q3": 2005.6
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 1148.3,
+          "q1": 1103.2,
+          "q3": 1179.9
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 1886.05,
+          "q1": 1852.65,
+          "q3": 1909.9
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 354.5,
+          "q1": 329.0,
+          "q3": 373.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 186.1127,
+          "q1": 177.0014,
+          "q3": 195.2263
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 1130.4,
+          "q1": 1084.025,
+          "q3": 1140.45
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 82.6231,
+          "q1": 81.7572,
+          "q3": 83.215
+        }
+      },
+      "quality": {
+        "answers": 142,
+        "trials": 142,
+        "timed_out": 0,
+        "hit_limit": 6,
+        "core": {
+          "pass": 19,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 5
+        },
+        "categories": {
+          "math": {
+            "pass": 0,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 3
+          },
+          "logic": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          },
+          "json": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "format": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 1,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "language": {
+            "pass": 4,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 4,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          },
+          "explain": {
+            "pass": 6,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          }
+        },
+        "arc_easy": {
+          "pass": 30,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 25,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "reading": {
+          "pass": 4,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 0
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 135,
+            "first_text_ms": 2637.4,
+            "elapsed_ms": 2638.4,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 522,
+            "first_text_ms": 9736.4,
+            "elapsed_ms": 9737.5,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 1036,
+            "first_text_ms": 19013.7,
+            "elapsed_ms": 19014.8,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 2054,
+            "first_text_ms": 38479.1,
+            "elapsed_ms": 38480.5,
+            "correct": true
+          }
+        ],
+        "simple_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "table_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "practical": {
+          "points": 15,
+          "criteria": 32,
+          "complete": 0,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 3,
+            "work-02": 1,
+            "work-03": 3,
+            "work-04": 2,
+            "work-05": 3,
+            "work-06": 2,
+            "work-07": 1,
+            "work-08": 0
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 1,
+            "shorter": 7,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 1999.65,
+              "q1": 1921.5,
+              "q3": 2147.4
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 2755.05,
+              "q1": 2324.625,
+              "q3": 3588.025
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 181.5,
+              "q1": 92.5,
+              "q3": 324.5
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 68.3341,
+              "q1": 45.9128,
+              "q3": 98.9401
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1969.95,
+              "q1": 1876.95,
+              "q3": 2094.05
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 41.5,
+              "q1": 19.75,
+              "q3": 103.25
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 74.3878,
+              "q1": 71.9609,
+              "q3": 77.5202
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 135,
+          "first_text_ms": {
+            "n": 3,
+            "median": 2572.3,
+            "q1": 2567.3,
+            "q3": 2586.45
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 2054,
+          "first_text_ms": {
+            "n": 3,
+            "median": 38319.6,
+            "q1": 38152.15,
+            "q3": 42602.45
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1041.9
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1905.6
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 857.8
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1022.2
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 792.3
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1034
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1895.6
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1776.9
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 3
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1051.5
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2966.8
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 956.9
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1129.1
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 895
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1166.5
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3584.9
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2491.8
+            }
+          ],
+          "matches": 3,
+          "cutoffs": 0
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1745.2
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2198.1
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2127.9
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2163.4
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1909.3
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2177
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2155.8
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 2360
+            }
+          ],
+          "matches": 3,
+          "cutoffs": 5
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1589.7
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2001.8
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2487.9
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2143.8
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1989.9
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3319.6
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3275.7
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 4304.1
+            }
+          ],
+          "matches": 7,
+          "cutoffs": 1
+        }
+      }
+    },
+    {
+      "name": "Qwen3.5 4B",
+      "key": "qwen3-5-4b",
+      "model_id": "onnx-community/Qwen3.5-4B-ONNX",
+      "model_url": "https://huggingface.co/onnx-community/Qwen3.5-4B-ONNX",
+      "vision": true,
+      "runtime": "Transformers.js",
+      "model_bytes": 3800647421,
+      "model_files": 12,
+      "ready_first_load_ms": 332363.9,
+      "first_prompt": {
+        "model": "Qwen3.5 4B",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 3734.1,
+        "first_text_ms": 2358.7,
+        "visible_characters": 362,
+        "characters_per_second": 96.9444,
+        "tokens": 64,
+        "first_token_ms": 2287.7,
+        "last_token_ms": 3732.5,
+        "decode_tokens_per_second": 43.6047
+      },
+      "cached_loads_ms": [
+        2557.7,
+        2513.6,
+        2605.7
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 2557.7,
+        "q1": 2535.65,
+        "q3": 2581.7
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 2094.3,
+          "q1": 2041.075,
+          "q3": 2139.55
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 3391.0,
+          "q1": 3345.1,
+          "q3": 3423.625
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 364.5,
+          "q1": 335.0,
+          "q3": 392.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 109.086,
+          "q1": 98.6216,
+          "q3": 114.5268
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 2049.95,
+          "q1": 1996.875,
+          "q3": 2077.875
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 46.6632,
+          "q1": 45.8902,
+          "q3": 47.5606
+        }
+      },
+      "quality": {
+        "answers": 142,
+        "trials": 142,
+        "timed_out": 0,
+        "hit_limit": 1,
+        "core": {
+          "pass": 29,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 0
+        },
+        "categories": {
+          "math": {
+            "pass": 0,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 0
+          },
+          "logic": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "json": {
+            "pass": 6,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "format": {
+            "pass": 3,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 1,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "language": {
+            "pass": 6,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "explain": {
+            "pass": 6,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          }
+        },
+        "arc_easy": {
+          "pass": 31,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 31,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "reading": {
+          "pass": 4,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 0
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 135,
+            "first_text_ms": 4562.7,
+            "elapsed_ms": 4563.5,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 522,
+            "first_text_ms": 16883.9,
+            "elapsed_ms": 16885.4,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 1036,
+            "first_text_ms": 33564.5,
+            "elapsed_ms": 33565.9,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 2054,
+            "first_text_ms": 67140.6,
+            "elapsed_ms": 67141.9,
+            "correct": true
+          }
+        ],
+        "simple_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "table_images": {
+          "pass": 8,
+          "total": 8,
+          "answers": 8,
+          "hit_limit": 0
+        },
+        "practical": {
+          "points": 23,
+          "criteria": 32,
+          "complete": 2,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 3,
+            "work-02": 2,
+            "work-03": 3,
+            "work-04": 3,
+            "work-05": 4,
+            "work-06": 3,
+            "work-07": 1,
+            "work-08": 4
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 1,
+            "shorter": 7,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 3508.85,
+              "q1": 3391.2,
+              "q3": 3775.5
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 4411.65,
+              "q1": 4139.9,
+              "q3": 5821.2
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 165.5,
+              "q1": 120.0,
+              "q3": 215.0
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 40.2044,
+              "q1": 30.2661,
+              "q3": 42.0402
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 3426.6,
+              "q1": 3297.65,
+              "q3": 3694.65
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 36.5,
+              "q1": 28.0,
+              "q3": 63.25
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 43.0896,
+              "q1": 40.9994,
+              "q3": 45.1317
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 135,
+          "first_text_ms": {
+            "n": 3,
+            "median": 4729.8,
+            "q1": 4532.25,
+            "q3": 5500.35
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 2054,
+          "first_text_ms": {
+            "n": 2,
+            "median": 74562.0,
+            "q1": 71554.3,
+            "q3": 77569.7
+          },
+          "correct": 2,
+          "attempts": 3,
+          "failed": 1
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2470.3
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2555.9
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2238.8
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2548.2
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2002.8
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2434.1
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2849.9
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2280.2
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1882.8
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1973.5
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1535.6
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1822.9
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1605.3
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2061.8
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1883.5
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1800.7
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 3886.3
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3832.5
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 3639.5
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 3839.2
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2676.4
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3420.2
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 4004.6
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 4083.7
+            }
+          ],
+          "matches": 3,
+          "cutoffs": 5
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3678.7
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3983.5
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 4128.5
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 4206.8
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2644.1
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3379.7
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 5259.7
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 4042.5
+            }
+          ],
+          "matches": 8,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "name": "SmolLM2 1.7B",
+      "key": "smollm2-1-7b",
+      "model_id": "SmolLM2-1.7B-Instruct-q4f16_1-MLC",
+      "model_url": "https://huggingface.co/mlc-ai/SmolLM2-1.7B-Instruct-q4f16_1-MLC",
+      "vision": false,
+      "runtime": "WebLLM",
+      "model_bytes": 965001014,
+      "model_files": 40,
+      "ready_first_load_ms": 86304.4,
+      "first_prompt": {
+        "model": "SmolLM2 1.7B",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 869.7,
+        "first_text_ms": 486.2,
+        "visible_characters": 350,
+        "characters_per_second": 402.4376,
+        "tokens": 64,
+        "first_token_ms": 481,
+        "last_token_ms": 868.6,
+        "decode_tokens_per_second": 162.5387
+      },
+      "cached_loads_ms": [
+        1337,
+        1340.1,
+        1350.7
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 1340.1,
+        "q1": 1338.55,
+        "q3": 1345.4
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 31.2,
+          "q1": 31.0,
+          "q3": 31.475
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 348.25,
+          "q1": 341.825,
+          "q3": 350.95
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 329.0,
+          "q1": 304.0,
+          "q3": 347.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 936.6469,
+          "q1": 884.5227,
+          "q3": 991.5028
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 30.1,
+          "q1": 29.85,
+          "q3": 30.275
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 198.6473,
+          "q1": 197.0136,
+          "q3": 202.7292
+        }
+      },
+      "quality": {
+        "answers": 126,
+        "trials": 126,
+        "timed_out": 0,
+        "hit_limit": 4,
+        "core": {
+          "pass": 10,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 1
+        },
+        "categories": {
+          "math": {
+            "pass": 0,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 0
+          },
+          "logic": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "json": {
+            "pass": 3,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          },
+          "format": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "language": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "explain": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          }
+        },
+        "arc_easy": {
+          "pass": 21,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 17,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "reading": {
+          "pass": 1,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 3
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 134,
+            "first_text_ms": 64.9,
+            "elapsed_ms": 126.2,
+            "correct": false
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 525,
+            "first_text_ms": 184.4,
+            "elapsed_ms": 247,
+            "correct": false
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 1045,
+            "first_text_ms": 396.7,
+            "elapsed_ms": 460.4,
+            "correct": false
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 2067,
+            "first_text_ms": 837.4,
+            "elapsed_ms": 865.2,
+            "correct": true
+          }
+        ],
+        "simple_images": null,
+        "table_images": null,
+        "practical": {
+          "points": 20,
+          "criteria": 32,
+          "complete": 3,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 4,
+            "work-02": 0,
+            "work-03": 4,
+            "work-04": 2,
+            "work-05": 4,
+            "work-06": 3,
+            "work-07": 3,
+            "work-08": 0
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 0,
+            "shorter": 8,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 53.3,
+              "q1": 52.05,
+              "q3": 54.9
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 315.1,
+              "q1": 259.125,
+              "q3": 436.025
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 152.5,
+              "q1": 99.25,
+              "q3": 187.25
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 429.0195,
+              "q1": 378.4025,
+              "q3": 465.9682
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 52.0,
+              "q1": 50.75,
+              "q3": 53.55
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 32.5,
+              "q1": 24.0,
+              "q3": 47.25
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 119.5264,
+              "q1": 115.218,
+              "q3": 123.2947
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 134,
+          "first_text_ms": {
+            "n": 3,
+            "median": 50.3,
+            "q1": 50.25,
+            "q3": 65.0
+          },
+          "correct": 0,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 2067,
+          "first_text_ms": {
+            "n": 3,
+            "median": 734.5,
+            "q1": 734.05,
+            "q3": 809.25
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 233.8
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 65.5
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 321
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 74.4
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 60.2
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 73.4
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 69.7
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 293.3
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 42.3
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 47.8
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 211.2
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 53.9
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 42
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 53.5
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 47.6
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 200.2
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 435.2
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 475.1
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 472
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 481.5
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 402.9
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 472.7
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 468
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 430
+            }
+          ],
+          "matches": 2,
+          "cutoffs": 5
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 410.1
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 557.4
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 516.2
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 514.4
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 399.9
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1563.3
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 646.4
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 412.3
+            }
+          ],
+          "matches": 3,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "name": "Mistral 7B",
+      "key": "mistral-7b",
+      "model_id": "Mistral-7B-Instruct-v0.3-q4f16_1-MLC",
+      "model_url": "https://huggingface.co/mlc-ai/Mistral-7B-Instruct-v0.3-q4f16_1-MLC",
+      "vision": false,
+      "runtime": "WebLLM",
+      "model_bytes": 4079507586,
+      "model_files": 109,
+      "ready_first_load_ms": 374030.5,
+      "first_prompt": {
+        "model": "Mistral 7B",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 1770.1,
+        "first_text_ms": 789.9,
+        "visible_characters": 272,
+        "characters_per_second": 153.6636,
+        "tokens": 64,
+        "first_token_ms": 783.4,
+        "last_token_ms": 1769,
+        "decode_tokens_per_second": 63.9205
+      },
+      "cached_loads_ms": [
+        2902,
+        2905.1,
+        2872.9
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 2902.0,
+        "q1": 2887.45,
+        "q3": 2903.55
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 92.55,
+          "q1": 91.55,
+          "q3": 92.825
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 882.05,
+          "q1": 880.5,
+          "q3": 887.05
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 261.0,
+          "q1": 244.0,
+          "q3": 271.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 290.5952,
+          "q1": 276.7068,
+          "q3": 307.7011
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 91.2,
+          "q1": 90.45,
+          "q3": 91.575
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 79.7872,
+          "q1": 79.2877,
+          "q3": 79.8353
+        }
+      },
+      "quality": {
+        "answers": 126,
+        "trials": 126,
+        "timed_out": 0,
+        "hit_limit": 7,
+        "core": {
+          "pass": 12,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 4
+        },
+        "categories": {
+          "math": {
+            "pass": 0,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 1
+          },
+          "logic": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          },
+          "json": {
+            "pass": 3,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "format": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          },
+          "language": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "explain": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          }
+        },
+        "arc_easy": {
+          "pass": 23,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 25,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 2
+        },
+        "reading": {
+          "pass": 4,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 0
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 133,
+            "first_text_ms": 192.5,
+            "elapsed_ms": 219.6,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 557,
+            "first_text_ms": 711.9,
+            "elapsed_ms": 743.7,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 1123,
+            "first_text_ms": 1748.4,
+            "elapsed_ms": 1799.5,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 2226,
+            "first_text_ms": 3744.3,
+            "elapsed_ms": 3814,
+            "correct": true
+          }
+        ],
+        "simple_images": null,
+        "table_images": null,
+        "practical": {
+          "points": 19,
+          "criteria": 32,
+          "complete": 0,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 3,
+            "work-02": 2,
+            "work-03": 3,
+            "work-04": 2,
+            "work-05": 3,
+            "work-06": 3,
+            "work-07": 3,
+            "work-08": 0
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 1,
+            "shorter": 7,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 150.5,
+              "q1": 147.625,
+              "q3": 155.55
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1111.05,
+              "q1": 626.6,
+              "q3": 2150.325
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 184.0,
+              "q1": 121.5,
+              "q3": 354.75
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 171.4292,
+              "q1": 153.3726,
+              "q3": 201.3443
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 149.05,
+              "q1": 146.375,
+              "q3": 154.375
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 52.0,
+              "q1": 28.75,
+              "q3": 99.0
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 55.162,
+              "q1": 52.9304,
+              "q3": 58.6282
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 133,
+          "first_text_ms": {
+            "n": 3,
+            "median": 193.1,
+            "q1": 193.1,
+            "q3": 206.45
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 2226,
+          "first_text_ms": {
+            "n": 3,
+            "median": 3259.6,
+            "q1": 3252.25,
+            "q3": 3388.15
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 381.7
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 184.9
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1148.9
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 197
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 220.5
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 187.3
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 309
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 259.1
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 1
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 226.1
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 188.3
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 3768.3
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 201.6
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 222.6
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 187.9
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 322.5
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 264
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 1
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1189.5
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1194.9
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1181.3
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1187.2
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1172
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1184
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1180.8
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 1206.8
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 8
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1479.4
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 3146.3
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 3079.3
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1734.2
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 2622.2
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 2761.6
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1291.5
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 1605.3
+            }
+          ],
+          "matches": 3,
+          "cutoffs": 0
+        }
+      }
+    },
+    {
+      "name": "Llama 3.2 1B",
+      "key": "llama-3-2-1b",
+      "model_id": "Llama-3.2-1B-Instruct-q4f16_1-MLC",
+      "model_url": "https://huggingface.co/mlc-ai/Llama-3.2-1B-Instruct-q4f16_1-MLC",
+      "vision": false,
+      "runtime": "WebLLM",
+      "model_bytes": 704397819,
+      "model_files": 25,
+      "ready_first_load_ms": 63319.5,
+      "first_prompt": {
+        "model": "Llama 3.2 1B",
+        "round": "cold",
+        "order": 0,
+        "prompt": "speed-0",
+        "answered": true,
+        "timed_out": false,
+        "hit_limit": true,
+        "verified_stream": true,
+        "elapsed_ms": 1981.6,
+        "first_text_ms": 1546.7,
+        "visible_characters": 330,
+        "characters_per_second": 166.5321,
+        "tokens": 64,
+        "first_token_ms": 1541.6,
+        "last_token_ms": 1980.1,
+        "decode_tokens_per_second": 143.6716
+      },
+      "cached_loads_ms": [
+        1356.8,
+        1368.7,
+        1358.3
+      ],
+      "cached_load_ms": {
+        "n": 3,
+        "median": 1358.3,
+        "q1": 1357.55,
+        "q3": 1363.5
+      },
+      "reused": 3,
+      "speed": {
+        "trials": 18,
+        "answers": 18,
+        "timed_out": 0,
+        "hit_limit": 18,
+        "shorter": 0,
+        "verified_streams": 18,
+        "first_text_ms": {
+          "n": 18,
+          "median": 21.7,
+          "q1": 21.3,
+          "q3": 22.15
+        },
+        "elapsed_ms": {
+          "n": 18,
+          "median": 267.45,
+          "q1": 262.2,
+          "q3": 276.225
+        },
+        "visible_characters": {
+          "n": 18,
+          "median": 328.5,
+          "q1": 310.0,
+          "q3": 360.0
+        },
+        "characters_per_second": {
+          "n": 18,
+          "median": 1217.1185,
+          "q1": 1126.7051,
+          "q3": 1326.2657
+        },
+        "first_token_ms": {
+          "n": 18,
+          "median": 20.8,
+          "q1": 20.5,
+          "q3": 21.275
+        },
+        "generated_tokens": {
+          "n": 18,
+          "median": 64.0,
+          "q1": 64.0,
+          "q3": 64.0
+        },
+        "decode_tokens_per_second": {
+          "n": 18,
+          "median": 256.5693,
+          "q1": 248.0559,
+          "q3": 261.657
+        }
+      },
+      "quality": {
+        "answers": 126,
+        "trials": 126,
+        "timed_out": 0,
+        "hit_limit": 3,
+        "core": {
+          "pass": 7,
+          "total": 50,
+          "answers": 50,
+          "hit_limit": 1
+        },
+        "categories": {
+          "math": {
+            "pass": 0,
+            "total": 8,
+            "answers": 8,
+            "hit_limit": 0
+          },
+          "logic": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "json": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 1
+          },
+          "format": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "code": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "language": {
+            "pass": 0,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "context": {
+            "pass": 2,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          },
+          "explain": {
+            "pass": 5,
+            "total": 6,
+            "answers": 6,
+            "hit_limit": 0
+          }
+        },
+        "arc_easy": {
+          "pass": 18,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "arc_challenge": {
+          "pass": 12,
+          "total": 32,
+          "answers": 32,
+          "hit_limit": 0
+        },
+        "reading": {
+          "pass": 3,
+          "total": 4,
+          "answers": 4,
+          "hit_limit": 1
+        },
+        "reading_trials": [
+          {
+            "prompt": "ctx-128",
+            "input_tokens": 118,
+            "first_text_ms": 29.6,
+            "elapsed_ms": 59.8,
+            "correct": false
+          },
+          {
+            "prompt": "ctx-512",
+            "input_tokens": 439,
+            "first_text_ms": 87.6,
+            "elapsed_ms": 99.8,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-1024",
+            "input_tokens": 866,
+            "first_text_ms": 181.6,
+            "elapsed_ms": 197.8,
+            "correct": true
+          },
+          {
+            "prompt": "ctx-2048",
+            "input_tokens": 1713,
+            "first_text_ms": 383.3,
+            "elapsed_ms": 405.2,
+            "correct": true
+          }
+        ],
+        "simple_images": null,
+        "table_images": null,
+        "practical": {
+          "points": 15,
+          "criteria": 32,
+          "complete": 0,
+          "tasks": 8,
+          "task_scores": {
+            "work-01": 3,
+            "work-02": 0,
+            "work-03": 3,
+            "work-04": 2,
+            "work-05": 3,
+            "work-06": 3,
+            "work-07": 1,
+            "work-08": 0
+          },
+          "time": {
+            "trials": 8,
+            "answers": 8,
+            "timed_out": 0,
+            "hit_limit": 1,
+            "shorter": 7,
+            "verified_streams": 8,
+            "first_text_ms": {
+              "n": 8,
+              "median": 27.85,
+              "q1": 24.65,
+              "q3": 27.9
+            },
+            "elapsed_ms": {
+              "n": 8,
+              "median": 225.4,
+              "q1": 121.65,
+              "q3": 306.425
+            },
+            "visible_characters": {
+              "n": 8,
+              "median": 206.0,
+              "q1": 141.5,
+              "q3": 301.25
+            },
+            "characters_per_second": {
+              "n": 8,
+              "median": 987.3611,
+              "q1": 863.5166,
+              "q3": 1047.4501
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 27.05,
+              "q1": 23.675,
+              "q3": 27.125
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 50.0,
+              "q1": 27.0,
+              "q3": 72.5
+            },
+            "decode_tokens_per_second": {
+              "n": 8,
+              "median": 256.1623,
+              "q1": 246.8771,
+              "q3": 260.0599
+            }
+          }
+        }
+      },
+      "passage_followup": {
+        "short": {
+          "prompt": "ctx-128",
+          "input_tokens": 118,
+          "first_text_ms": {
+            "n": 3,
+            "median": 28.7,
+            "q1": 28.45,
+            "q3": 29.1
+          },
+          "correct": 0,
+          "attempts": 3,
+          "failed": 0
+        },
+        "long": {
+          "prompt": "ctx-2048",
+          "input_tokens": 1713,
+          "first_text_ms": {
+            "n": 3,
+            "median": 382.7,
+            "q1": 382.7,
+            "q3": 383.0
+          },
+          "correct": 3,
+          "attempts": 3,
+          "failed": 0
+        }
+      },
+      "arithmetic_followup": {
+        "original_last_number": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 185.8
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 54.9
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 27
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 39.4
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 38.5
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 34.6
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 151.5
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 25.7
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "number_256": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 26
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 38.6
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 26
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 34.8
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 38.5
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 34.5
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 155
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 25.6
+            }
+          ],
+          "matches": 0,
+          "cutoffs": 0
+        },
+        "calculation_80": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 355.7
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 388.4
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 391.4
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 375.6
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 378.3
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 361
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 367.9
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": false,
+              "hit_limit": true,
+              "elapsed_ms": 396.5
+            }
+          ],
+          "matches": 1,
+          "cutoffs": 7
+        },
+        "with_calculation": {
+          "trials": [
+            {
+              "item": "math-01",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 348.6
+            },
+            {
+              "item": "math-02",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 409.4
+            },
+            {
+              "item": "math-03",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 718.6
+            },
+            {
+              "item": "math-04",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 673.3
+            },
+            {
+              "item": "math-05",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 441.6
+            },
+            {
+              "item": "math-06",
+              "answered": true,
+              "correct": false,
+              "hit_limit": false,
+              "elapsed_ms": 773.3
+            },
+            {
+              "item": "math-07",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 1165.7
+            },
+            {
+              "item": "math-08",
+              "answered": true,
+              "correct": true,
+              "hit_limit": false,
+              "elapsed_ms": 717.3
+            }
+          ],
+          "matches": 4,
+          "cutoffs": 0
+        }
+      }
+    }
+  ],
+  "supporting": {
+    "embedding": {
+      "model_id": "onnx-community/Qwen3-Embedding-0.6B-ONNX",
+      "model_url": "https://huggingface.co/onnx-community/Qwen3-Embedding-0.6B-ONNX",
+      "model_bytes": 925556474,
+      "ready_first_load_ms": 120954.1,
+      "cached_load_ms": 870.7,
+      "device": "WASM",
+      "count": 20,
+      "index_ms": 14750.7,
+      "query_ms": {
+        "n": 20,
+        "median": 646.9,
+        "q1": 629.85,
+        "q3": 663.375
+      },
+      "dimensions": 1024,
+      "semantic": [
+        18,
+        20
+      ],
+      "hybrid": [
+        17,
+        20
+      ],
+      "ranks": [
+        {
+          "id": "A01",
+          "semantic": 2,
+          "hybrid": 2,
+          "ms": 567.5
+        },
+        {
+          "id": "A02",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 665.1
+        },
+        {
+          "id": "A03",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 690.5
+        },
+        {
+          "id": "A04",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 609.1
+        },
+        {
+          "id": "A05",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 657.7
+        },
+        {
+          "id": "A06",
+          "semantic": 1,
+          "hybrid": 2,
+          "ms": 609
+        },
+        {
+          "id": "A07",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 654.5
+        },
+        {
+          "id": "A08",
+          "semantic": 3,
+          "hybrid": 1,
+          "ms": 693.9
+        },
+        {
+          "id": "A09",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 643.7
+        },
+        {
+          "id": "A10",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 633.2
+        },
+        {
+          "id": "A11",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 656
+        },
+        {
+          "id": "A12",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 634.4
+        },
+        {
+          "id": "A13",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 674.5
+        },
+        {
+          "id": "A14",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 643.4
+        },
+        {
+          "id": "A15",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 662.8
+        },
+        {
+          "id": "A16",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 643.7
+        },
+        {
+          "id": "A17",
+          "semantic": 1,
+          "hybrid": 2,
+          "ms": 650.1
+        },
+        {
+          "id": "A18",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 686.8
+        },
+        {
+          "id": "A19",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 619.8
+        },
+        {
+          "id": "A20",
+          "semantic": 1,
+          "hybrid": 1,
+          "ms": 619.6
+        }
+      ]
+    },
+    "asr": {
+      "model_id": "onnx-community/whisper-large-v3-turbo",
+      "model_url": "https://huggingface.co/onnx-community/whisper-large-v3-turbo",
+      "model_bytes": 761859026,
+      "ready_first_load_ms": 67686.6,
+      "cached_load_ms": 993.5,
+      "device": "WebGPU",
+      "count": 24,
+      "words": 240,
+      "errors": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "substitutions": 0,
+      "ms": 12060.0,
+      "audioSeconds": 75.4756,
+      "wer": 0.0,
+      "real_time_factor": 0.1598,
+      "clips": [
+        {
+          "id": "samantha-01.wav",
+          "words": 8,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 600.2,
+          "audioSeconds": 2.5914
+        },
+        {
+          "id": "samantha-02.wav",
+          "words": 11,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 503.9,
+          "audioSeconds": 2.8541
+        },
+        {
+          "id": "samantha-03.wav",
+          "words": 10,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 502.9,
+          "audioSeconds": 3.2475
+        },
+        {
+          "id": "samantha-04.wav",
+          "words": 9,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 496.3,
+          "audioSeconds": 2.9378
+        },
+        {
+          "id": "samantha-05.wav",
+          "words": 11,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 500.1,
+          "audioSeconds": 3.2721
+        },
+        {
+          "id": "samantha-06.wav",
+          "words": 9,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 490.3,
+          "audioSeconds": 2.7829
+        },
+        {
+          "id": "samantha-07.wav",
+          "words": 10,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 500.4,
+          "audioSeconds": 3.0539
+        },
+        {
+          "id": "samantha-08.wav",
+          "words": 12,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 509.1,
+          "audioSeconds": 3.7931
+        },
+        {
+          "id": "samantha-09.wav",
+          "words": 10,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 496.1,
+          "audioSeconds": 3.5183
+        },
+        {
+          "id": "samantha-10.wav",
+          "words": 9,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 492.1,
+          "audioSeconds": 2.4772
+        },
+        {
+          "id": "samantha-11.wav",
+          "words": 9,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 488.1,
+          "audioSeconds": 2.7075
+        },
+        {
+          "id": "samantha-12.wav",
+          "words": 12,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 509.8,
+          "audioSeconds": 3.5531
+        },
+        {
+          "id": "daniel-01.wav",
+          "words": 8,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 489.6,
+          "audioSeconds": 2.6493
+        },
+        {
+          "id": "daniel-02.wav",
+          "words": 11,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 499.5,
+          "audioSeconds": 2.9141
+        },
+        {
+          "id": "daniel-03.wav",
+          "words": 10,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 498.7,
+          "audioSeconds": 3.3353
+        },
+        {
+          "id": "daniel-04.wav",
+          "words": 9,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 495.4,
+          "audioSeconds": 3.0861
+        },
+        {
+          "id": "daniel-05.wav",
+          "words": 11,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 499.9,
+          "audioSeconds": 3.3205
+        },
+        {
+          "id": "daniel-06.wav",
+          "words": 9,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 491.1,
+          "audioSeconds": 3.196
+        },
+        {
+          "id": "daniel-07.wav",
+          "words": 10,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 497.3,
+          "audioSeconds": 3.0975
+        },
+        {
+          "id": "daniel-08.wav",
+          "words": 12,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 511.2,
+          "audioSeconds": 3.9083
+        },
+        {
+          "id": "daniel-09.wav",
+          "words": 10,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 498.2,
+          "audioSeconds": 3.7126
+        },
+        {
+          "id": "daniel-10.wav",
+          "words": 9,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 489.9,
+          "audioSeconds": 2.9977
+        },
+        {
+          "id": "daniel-11.wav",
+          "words": 9,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 492.1,
+          "audioSeconds": 2.6493
+        },
+        {
+          "id": "daniel-12.wav",
+          "words": 12,
+          "errors": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "substitutions": 0,
+          "ms": 507.8,
+          "audioSeconds": 3.8199
+        }
+      ]
+    }
+  }
+}

@@ -689,7 +689,7 @@ window.sendMessage = async function () {
   const bubble = appendMessage("assistant", "");
   let fullResponse = "";
   const startTime = performance.now();
-  let tokenCount = 0;
+  let tokenCount;
 
   try {
     const completion = await webllmEngine.chat.completions.create({
@@ -697,17 +697,21 @@ window.sendMessage = async function () {
       temperature: 0.7,
       max_tokens: 2048,
       stream: true,
+      stream_options: { include_usage: true },
     });
 
     for await (const chunk of completion) {
       if (shouldStop) break;
-      const delta = chunk.choices[0]?.delta?.content || "";
+      // The last event reports runtime tokens. Text deltas can span multiple tokens.
+      if (chunk.usage) tokenCount = chunk.usage.completion_tokens;
+      const delta = chunk.choices?.[0]?.delta?.content;
+      if (!delta) continue;
       fullResponse += delta;
-      tokenCount++;
       renderStreamingMarkdown(bubble, fullResponse);
       scrollToBottom();
     }
 
+    const elapsed = (performance.now() - startTime) / 1000;
     chatHistory.push({ role: "assistant", content: fullResponse });
     pendingFiles = [];
 
@@ -720,9 +724,11 @@ window.sendMessage = async function () {
     }
 
     if (!shouldStop) {
-      const elapsed = (performance.now() - startTime) / 1000;
-      const tps = (tokenCount / elapsed).toFixed(1);
-      document.getElementById("tokenInfo").textContent = `${tokenCount} tokens · ${tps} tok/s`;
+      const rate = tokenCount / elapsed;
+      document.getElementById("tokenInfo").textContent =
+        Number.isSafeInteger(tokenCount) && tokenCount > 0 && elapsed > 0
+          ? `${tokenCount} ${tokenCount === 1 ? "token" : "tokens"} · ${rate < 0.1 ? "<0.1" : rate.toFixed(1)} tok/s`
+          : `${Math.round(elapsed * 1000)} ms`;
     }
 
     // Final markdown render

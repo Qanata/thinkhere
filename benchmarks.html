@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare 10 WebGPU models by speed and answer quality | ThinkHere</title>
+  <meta name="description" content="Compare download size, response speed, writing and image results for all ten ThinkHere chat models, including Mini and Compact. Tested in Chrome on one Apple M5 Max.">
+  <link rel="canonical" href="https://thinkhere.ai/benchmarks.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Which ThinkHere model fits your task?">
+  <meta property="og:description" content="See how ten WebGPU models handled the same questions in Chrome. Explore response speed, download size and task scores.">
+  <meta property="og:url" content="https://thinkhere.ai/benchmarks.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ThinkHere">
+  <meta property="og:image" content="https://thinkhere.ai/data/benchmarks/2026-12/benchmarks-dec-2026.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Median wait for first text across 18 trials on an M5 Max. ThinkHere Mini 148 ms, Qwen3.5 0.8B 1,122 ms, ThinkHere Compact 176 ms and Qwen3.5 2B 1,148 ms.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css?v=60993b1a46a9">
+  <link rel="stylesheet" href="css/benchmarks.css?v=94a8c3cf78be">
+  <script>
+    try {
+      if (localStorage.getItem('thinkhere-theme') === 'light') document.documentElement.dataset.theme = 'light'
+    } catch {}
+  </script>
+  <script defer src="js/benchmarks.js?v=5d33844f7271"></script>
+</head>
+<body class="bench">
+  <a class="skip" href="#comparison">Skip to results</a>
+  <header class="page-header">
+    <a class="page-header-logo" href="/">ThinkHere</a>
+    <nav class="page-header-right" aria-label="Main">
+      <a class="page-nav" href="guide.html#quick-models">Guide</a>
+      <button type="button" class="theme-control" id="theme" aria-label="Switch to light theme" hidden>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"/>
+        </svg>
+      </button>
+      <a class="launch" href="https://app.thinkhere.ai/#models">Open app <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <header class="intro">
+      <div class="kicker"><span>Model benchmarks</span> <time datetime="2026-12-24">24 December 2026</time></div>
+      <h1>Which model fits <em>your task?</em></h1>
+      <p class="lead">Gemma 4 E4B followed the most everyday instructions. Qwen3.5 4B led the core text tests. At 813 MB, ThinkHere Mini answered all 16 image questions correctly.</p>
+      <p class="sample">10 chat models · 180 writing trials · 1,372 quality tests · Chrome on one Apple M5 Max</p>
+      <nav class="jump" aria-label="On this page">
+        <a href="#comparison">Compare</a>
+        <a href="#findings">Model notes</a>
+        <a href="#students">Mini &amp; Compact</a>
+        <a href="#supporting">Search &amp; speech</a>
+        <a href="#method">Method &amp; data</a>
+        <a href="data/benchmarks/2026-12/ThinkHere-model-comparison.pdf" download>Download PDF</a>
+      </nav>
+    </header>
+
+    <section id="comparison" aria-labelledby="compare-title">
+      <div class="section-line">
+        <h2 id="compare-title">Compare models</h2>
+        <a class="data-link" href="data/benchmarks/2026-12/models.csv" download>
+          <svg width="15" height="15" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
+          </svg> Summary CSV
+        </a>
+      </div>
+      <div class="controls" id="controls" hidden>
+        <label>Task
+          <select id="task">
+            <option value="core">Core text · 50 tests</option>
+            <option value="practical">Everyday tasks · 32 checks</option>
+            <option value="complete">Complete tasks · 8 tasks</option>
+            <optgroup label="Images">
+              <option value="simple_images">Simple images · 8 tests</option>
+              <option value="table_images">Tables in images · 8 tests</option>
+            </optgroup>
+            <optgroup label="Science &amp; reading">
+              <option value="arc_easy">ARC Easy · 32 tests</option>
+              <option value="arc_challenge">ARC Challenge · 32 tests</option>
+              <option value="reading">Reading · 4 tests</option>
+            </optgroup>
+            <optgroup label="Inside the core text set">
+              <option value="math">Arithmetic · 8 tests</option>
+              <option value="logic">Logic · 6 tests</option>
+              <option value="json">JSON · 6 tests</option>
+              <option value="format">Formatting · 6 tests</option>
+              <option value="code">Code output · 6 tests</option>
+              <option value="language">Language · 6 tests</option>
+              <option value="context">Context · 6 tests</option>
+              <option value="explain">Explanations · 6 tests</option>
+            </optgroup>
+          </select>
+        </label>
+        <label>Speed
+          <select id="timing">
+            <option value="visible">Time to first text</option>
+            <option value="chars">Visible characters/sec</option>
+            <option value="decode">Decoded tokens/sec</option>
+            <option value="elapsed">Time to finish</option>
+            <option value="cold">First load with download</option>
+            <option value="restart">Load from cache</option>
+          </select>
+        </label>
+        <label>Download
+          <select id="budget">
+            <option value="0">Any size</option>
+            <option value="1">Up to 1 GB</option>
+            <option value="2.5">Up to 2.5 GB</option>
+            <option value="4">Up to 4 GB</option>
+          </select>
+        </label>
+        <label class="image-filter"><input id="vision" type="checkbox"> Image support</label>
+      </div>
+      <div class="table-help">
+        <p id="task-note">Each correct answer earns one point across eight kinds of text questions.</p>
+        <span class="shown" id="shown" role="status" aria-live="polite">10 models</span>
+      </div>
+      <div class="frame">
+        <table class="comparison" aria-labelledby="compare-title" aria-describedby="task-note speed-note">
+          <thead>
+            <tr>
+              <th scope="col" data-sort="name">Model</th>
+              <th scope="col" data-sort="size" class="download">Download</th>
+              <th scope="col" data-sort="timing">First text</th>
+              <th scope="col" data-sort="score" aria-sort="descending">Score</th>
+            </tr>
+          </thead>
+          <tbody id="measurements">
+            <tr data-id="qwen3-5-4b">
+              <th scope="row"><a href="#qwen3-5-4b">Qwen3.5 4B</a><span class="compact-size">3.80 GB</span></th>
+              <td class="download">3.80 GB</td>
+              <td class="time" title="Middle half from 2.04 s to 2.14 s"><div class="measure-cell">
+                <span class="value">2.09 s</span><span class="spread">Middle half from 2.04 s to 2.14 s</span>
+                <span class="range" style="--low: 95.40%; --mid: 97.89%; --high: 100.00%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">29/50</span>
+                <span class="bar" style="--fill: 58.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+            <tr data-id="gemma-4-e4b">
+              <th scope="row"><a href="#gemma-4-e4b">Gemma 4 E4B</a><span class="compact-size">5.20 GB</span></th>
+              <td class="download">5.20 GB</td>
+              <td class="time" title="Middle half from 107 ms to 110 ms"><div class="measure-cell">
+                <span class="value">110 ms</span><span class="spread">Middle half from 107 ms to 110 ms</span>
+                <span class="range" style="--low: 5.01%; --mid: 5.12%; --high: 5.16%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">27/50</span>
+                <span class="bar" style="--fill: 54.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+            <tr data-id="gemma-4-e2b">
+              <th scope="row"><a href="#gemma-4-e2b">Gemma 4 E2B</a><span class="compact-size">3.40 GB</span></th>
+              <td class="download">3.40 GB</td>
+              <td class="time" title="Middle half from 72 ms to 102 ms"><div class="measure-cell">
+                <span class="value">73 ms</span><span class="spread">Middle half from 72 ms to 102 ms</span>
+                <span class="range" style="--low: 3.38%; --mid: 3.43%; --high: 4.77%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">22/50</span>
+                <span class="bar" style="--fill: 44.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+            <tr data-id="thinkhere-compact">
+              <th scope="row"><a href="#thinkhere-compact">ThinkHere Compact</a><span class="compact-size">2.08 GB</span></th>
+              <td class="download">2.08 GB</td>
+              <td class="time" title="Middle half from 164 ms to 206 ms"><div class="measure-cell">
+                <span class="value">176 ms</span><span class="spread">Middle half from 164 ms to 206 ms</span>
+                <span class="range" style="--low: 7.68%; --mid: 8.22%; --high: 9.61%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">21/50</span>
+                <span class="bar" style="--fill: 42.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+            <tr data-id="qwen3-5-2b">
+              <th scope="row"><a href="#qwen3-5-2b">Qwen3.5 2B</a><span class="compact-size">2.22 GB</span></th>
+              <td class="download">2.22 GB</td>
+              <td class="time" title="Middle half from 1.10 s to 1.18 s"><div class="measure-cell">
+                <span class="value">1.15 s</span><span class="spread">Middle half from 1.10 s to 1.18 s</span>
+                <span class="range" style="--low: 51.56%; --mid: 53.67%; --high: 55.15%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">19/50</span>
+                <span class="bar" style="--fill: 38.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+            <tr data-id="thinkhere-mini">
+              <th scope="row"><a href="#thinkhere-mini">ThinkHere Mini</a><span class="compact-size">813 MB</span></th>
+              <td class="download">813 MB</td>
+              <td class="time" title="Middle half from 139 ms to 156 ms"><div class="measure-cell">
+                <span class="value">148 ms</span><span class="spread">Middle half from 139 ms to 156 ms</span>
+                <span class="range" style="--low: 6.49%; --mid: 6.91%; --high: 7.28%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">16/50</span>
+                <span class="bar" style="--fill: 32.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+            <tr data-id="qwen3-5-0-8b">
+              <th scope="row"><a href="#qwen3-5-0-8b">Qwen3.5 0.8B</a><span class="compact-size">873 MB</span></th>
+              <td class="download">873 MB</td>
+              <td class="time" title="Middle half from 1.10 s to 1.15 s"><div class="measure-cell">
+                <span class="value">1.12 s</span><span class="spread">Middle half from 1.10 s to 1.15 s</span>
+                <span class="range" style="--low: 51.43%; --mid: 52.44%; --high: 53.64%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">12/50</span>
+                <span class="bar" style="--fill: 24.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+            <tr data-id="mistral-7b">
+              <th scope="row"><a href="#mistral-7b">Mistral 7B</a><span class="compact-size">4.08 GB</span></th>
+              <td class="download">4.08 GB</td>
+              <td class="time" title="Middle half from 92 ms to 93 ms"><div class="measure-cell">
+                <span class="value">93 ms</span><span class="spread">Middle half from 92 ms to 93 ms</span>
+                <span class="range" style="--low: 4.28%; --mid: 4.33%; --high: 4.34%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">12/50</span>
+                <span class="bar" style="--fill: 24.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+            <tr data-id="smollm2-1-7b">
+              <th scope="row"><a href="#smollm2-1-7b">SmolLM2 1.7B</a><span class="compact-size">965 MB</span></th>
+              <td class="download">965 MB</td>
+              <td class="time" title="Middle half from 31 ms to 31 ms"><div class="measure-cell">
+                <span class="value">31 ms</span><span class="spread">Middle half from 31 ms to 31 ms</span>
+                <span class="range" style="--low: 1.45%; --mid: 1.46%; --high: 1.47%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">10/50</span>
+                <span class="bar" style="--fill: 20.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+            <tr data-id="llama-3-2-1b">
+              <th scope="row"><a href="#llama-3-2-1b">Llama 3.2 1B</a><span class="compact-size">704 MB</span></th>
+              <td class="download">704 MB</td>
+              <td class="time" title="Middle half from 21 ms to 22 ms"><div class="measure-cell">
+                <span class="value">22 ms</span><span class="spread">Middle half from 21 ms to 22 ms</span>
+                <span class="range" style="--low: 1.00%; --mid: 1.01%; --high: 1.04%" aria-hidden="true"></span>
+              </div></td>
+              <td><div class="measure-cell">
+                <span class="points">7/50</span>
+                <span class="bar" style="--fill: 14.0%" aria-hidden="true"></span>
+              </div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="chart-notes">
+        <p id="speed-note">Time from Send to the first visible answer text. Lower is faster.</p>
+        <p id="chart-key"><span class="range-key" aria-hidden="true"></span> The dot marks the median. The line spans the middle half of the observations.</p>
+      </div>
+      <p class="small">We timed replies to six writing prompts in three sessions per model with a 64-token limit. Changing the task changes the score only.
+        Downloads exclude the runtime. Select a model name for its strengths and limitations.</p>
+      <noscript><p>The table shows core text scores and median first-text times. The downloads include all tests.</p></noscript>
+      <details id="tasks">
+        <summary>Which models followed every instruction on an everyday task?</summary>
+        <p class="small" id="tasks-note">One AI reviewer (Codex) checked the replies with model names hidden.
+          Each model had one attempt. The table lists models that met all four requirements for that task.
+          We read the Python answers without running them. Seven of those ten replies reached the 256-token limit.</p>
+        <table class="lookup task-list" aria-describedby="tasks-note" aria-label="Models meeting all four requirements on each everyday task">
+          <thead><tr><th scope="col">Task</th><th scope="col">Met all four requirements</th></tr></thead>
+          <tbody>
+<tr><th scope="row">Announce a schedule change in two sentences</th><td>Gemma 4 E2B, Gemma 4 E4B, SmolLM2 1.7B</td></tr>
+<tr><th scope="row">List only the open tasks from a meeting</th><td>Gemma 4 E4B</td></tr>
+<tr><th scope="row">Ask a customer for the missing postcode</th><td>Gemma 4 E4B, SmolLM2 1.7B</td></tr>
+<tr><th scope="row">Pick a venue within three constraints</th><td>ThinkHere Mini, ThinkHere Compact, Gemma 4 E2B</td></tr>
+<tr><th scope="row">Simplify a policy in 25 words or fewer</th><td>ThinkHere Compact, Gemma 4 E2B, Gemma 4 E4B, Qwen3.5 4B, SmolLM2 1.7B</td></tr>
+<tr><th scope="row">Say when the notice leaves availability unclear</th><td>Gemma 4 E4B</td></tr>
+<tr><th scope="row">Explain and fix a Python function</th><td>ThinkHere Compact</td></tr>
+<tr><th scope="row">Write two signs using a corrected floor number</th><td>Gemma 4 E2B, Gemma 4 E4B, Qwen3.5 4B</td></tr>
+          </tbody>
+        </table>
+        <p class="small">A partial answer can still be useful. Select “Everyday tasks” above to compare the number of individual checks met.
+          <a href="data/benchmarks/2026-12/protocol.txt">Read the full prompts and scoring rules</a></p>
+      </details>
+      <details id="passages">
+        <summary>How long does it take to find a fact in a longer text?</summary>
+        <p>On the 2,054-token lookup, Mini started in <strong>1.17 s</strong> and Compact in <strong>1.44 s</strong>. Qwen3.5 0.8B took 40.53 s and Qwen3.5 2B took 38.32 s. All four gave the correct name in every trial.</p>
+        <p class="small" id="lookup-note">We asked for one fact in a short set of notes and another in a longer set, about 128 and 2,048 input tokens.
+          The times are medians for replies that appeared, including wrong answers. Each score counts all three attempts.</p>
+        <table class="lookup" aria-describedby="lookup-note" aria-label="Time to first text and correct replies by passage length">
+          <thead>
+            <tr><th scope="col">Model</th><th scope="col">Short text</th><th scope="col">Long text</th></tr>
+          </thead>
+          <tbody>
+<tr><th scope="row">Llama 3.2 1B</th><td>29 ms<span>0/3 correct</span></td><td>383 ms<span>3/3 correct</span></td></tr>
+<tr><th scope="row">SmolLM2 1.7B</th><td>50 ms<span>0/3 correct</span></td><td>735 ms<span>3/3 correct</span></td></tr>
+<tr><th scope="row">Gemma 4 E2B</th><td>88 ms<span>3/3 correct</span></td><td>974 ms<span>3/3 correct</span></td></tr>
+<tr><th scope="row">ThinkHere Mini</th><td>234 ms<span>3/3 correct</span></td><td>1.17 s<span>3/3 correct</span></td></tr>
+<tr><th scope="row">ThinkHere Compact</th><td>246 ms<span>3/3 correct</span></td><td>1.44 s<span>3/3 correct</span></td></tr>
+<tr><th scope="row">Gemma 4 E4B</th><td>145 ms<span>3/3 correct</span></td><td>1.77 s<span>3/3 correct</span></td></tr>
+<tr><th scope="row">Mistral 7B</th><td>193 ms<span>3/3 correct</span></td><td>3.26 s<span>3/3 correct</span></td></tr>
+<tr><th scope="row">Qwen3.5 2B</th><td>2.57 s<span>3/3 correct</span></td><td>38.32 s<span>3/3 correct</span></td></tr>
+<tr><th scope="row">Qwen3.5 0.8B</th><td>2.51 s<span>3/3 correct</span></td><td>40.53 s<span>3/3 correct</span></td></tr>
+<tr><th scope="row">Qwen3.5 4B</th><td>4.73 s<span>3/3 correct</span></td><td>74.56 s<span>2/3 correct</span><span>1 failed</span></td></tr>
+          </tbody>
+        </table>
+        <p class="small">We got replies on 59 of 60 attempts. <strong>Qwen3.5 4B returned a runtime error on one long passage.</strong>
+          Its median uses the two replies that appeared.</p>
+        <p class="small">The first reading results prompted this follow-up. We restarted Chrome for each pair and varied which passage came first.
+          These 60 additional attempts are separate from the scores above. The text and position of the fact also changed.
+          <a href="data/benchmarks/2026-12/passages.csv" download>Download passage timings (CSV)</a></p>
+      </details>
+      <details id="arithmetic">
+        <summary>Does asking for a short calculation help?</summary>
+        <p>At the same 256-token limit, asking for just the number gave <strong>9 correct results in 80 attempts</strong>. Asking for a short calculation gave <strong>57 in 80</strong>.</p>
+        <p class="small" id="calculation-note">We tried two instructions at both 80 and 256 tokens.
+          One was “Give only the final number.” The other was “Show a short calculation. End your reply with the final number.”
+          We checked the last number. A reply at the limit counted as a miss, even if the correct number appeared.</p>
+        <table class="lookup math-list" aria-describedby="calculation-note" aria-label="Correct final numbers by instruction and reply limit in tokens">
+          <colgroup><col></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+          <thead>
+            <tr><th scope="col" rowspan="2">Model</th><th scope="colgroup" colspan="2">Number only</th><th scope="colgroup" colspan="2">Show work</th></tr>
+            <tr><th scope="col">80</th><th scope="col">256</th><th scope="col">80</th><th scope="col">256</th></tr>
+          </thead>
+          <tbody>
+<tr><th scope="row">Qwen3.5 4B</th><td>0/8</td><td>0/8</td><td>3/8</td><td>8/8</td></tr>
+<tr><th scope="row">Gemma 4 E4B</th><td>1/8</td><td>1/8</td><td>3/8</td><td>8/8</td></tr>
+<tr><th scope="row">ThinkHere Compact</th><td>0/8</td><td>0/8</td><td>6/8</td><td>7/8</td></tr>
+<tr><th scope="row">Qwen3.5 2B</th><td>0/8</td><td>3/8</td><td>3/8</td><td>7/8</td></tr>
+<tr><th scope="row">Gemma 4 E2B</th><td>0/8</td><td>2/8</td><td>0/8</td><td>7/8</td></tr>
+<tr><th scope="row">ThinkHere Mini</th><td>0/8</td><td>0/8</td><td>5/8</td><td>5/8</td></tr>
+<tr><th scope="row">Qwen3.5 0.8B</th><td>0/8</td><td>3/8</td><td>0/8</td><td>5/8</td></tr>
+<tr><th scope="row">Llama 3.2 1B</th><td>0/8</td><td>0/8</td><td>1/8</td><td>4/8</td></tr>
+<tr><th scope="row">SmolLM2 1.7B</th><td>0/8</td><td>0/8</td><td>2/8</td><td>3/8</td></tr>
+<tr><th scope="row">Mistral 7B</th><td>0/8</td><td>0/8</td><td>0/8</td><td>3/8</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row">All models</th><td>1/80</td><td>9/80</td><td>23/80</td><td>57/80</td></tr></tfoot>
+        </table>
+        <p>Median reply time rose from 0.20 s to 1.60 s. Space mattered too. At 80 tokens, 52 of the 80 calculation replies reached the limit. At 256 tokens, just two did.</p>
+        <p class="small">The first result column rechecks 80 original answers. The other columns cover 240 extra attempts on the same eight
+          problems. We added the middle two columns after seeing the first results. The original scores are unchanged.
+          A correct final number can still follow incorrect steps.
+          <a href="data/benchmarks/2026-12/arithmetic.csv" download>Download arithmetic results (CSV)</a></p>
+      </details>
+    </section>
+
+    <section id="findings" aria-labelledby="notes-title">
+      <div class="section-line">
+        <h2 id="notes-title">What each model did well</h2>
+        <a class="back" href="#comparison">Back to results ↑</a>
+      </div>
+      <p>Only two models met every requirement in the reply about a late parcel. One was the 965 MB demo model, SmolLM2. The other was the 5.20 GB Gemma 4 E4B. Select a name below to open the model on Hugging Face.</p>
+      <div class="notes">
+        <article id="thinkhere-mini">
+          <h3><a href="https://huggingface.co/ipattis/ThinkHere-Mini-Qwen3.5-0.8B-Qwen4-Distill-ONNX-v1" rel="noopener noreferrer" target="_blank">ThinkHere Mini <span aria-hidden="true">↗</span></a>
+            <small>813 MB · Text + images</small></h3>
+          <p>At <strong>813 MB</strong>, Mini was the smallest image model. It got all 16 image questions right and picked a venue that met three constraints. It missed all six code-output tests.</p>
+        </article>
+        <article id="thinkhere-compact">
+          <h3><a href="https://huggingface.co/ipattis/ThinkHere-Compact-Qwen3.5-2B-Qwen4-Distill-ONNX-v1" rel="noopener noreferrer" target="_blank">ThinkHere Compact <span aria-hidden="true">↗</span></a>
+            <small>2.08 GB · Text + images</small></h3>
+          <p>It completed <strong>3 of 8 everyday tasks</strong> and alone passed the Python repair. Seven other replies hit the 256-token limit on that task. Compact missed five of six code-output tests.</p>
+        </article>
+        <article id="gemma-4-e2b">
+          <h3><a href="https://huggingface.co/onnx-community/gemma-4-E2B-it-ONNX" rel="noopener noreferrer" target="_blank">Gemma 4 E2B <span aria-hidden="true">↗</span></a>
+            <small>3.40 GB · Text + images</small></h3>
+          <p>At <strong>73 ms</strong>, it was the quickest image model to start writing. It met 26 of 32 everyday requirements and answered seven of eight questions on table screenshots correctly.</p>
+        </article>
+        <article id="gemma-4-e4b">
+          <h3><a href="https://huggingface.co/onnx-community/gemma-4-E4B-it-ONNX" rel="noopener noreferrer" target="_blank">Gemma 4 E4B <span aria-hidden="true">↗</span></a>
+            <small>5.20 GB · Text + images</small></h3>
+          <p>It met <strong>27 of 32 requirements</strong> and completed six everyday tasks, including the only fully correct meeting checklist. Its 5.20 GB download was the largest.</p>
+        </article>
+        <article id="qwen3-5-0-8b">
+          <h3><a href="https://huggingface.co/onnx-community/Qwen3.5-0.8B-ONNX" rel="noopener noreferrer" target="_blank">Qwen3.5 0.8B <span aria-hidden="true">↗</span></a>
+            <small>873 MB · Text + images</small></h3>
+          <p>At <strong>873 MB</strong>, it passed all four reading tests and decoded 85.5 tokens/s. It identified two shapes correctly but answered in sentences when asked for one word.</p>
+        </article>
+        <article id="qwen3-5-2b">
+          <h3><a href="https://huggingface.co/onnx-community/Qwen3.5-2B-ONNX" rel="noopener noreferrer" target="_blank">Qwen3.5 2B <span aria-hidden="true">↗</span></a>
+            <small>2.22 GB · Text + images</small></h3>
+          <p>It got <strong>all 16 image questions</strong> right and tied Compact on both science sets. It decoded 82.6 tokens/s but took 1.15 s to start. No everyday reply met all four requirements.</p>
+        </article>
+        <article id="qwen3-5-4b">
+          <h3><a href="https://huggingface.co/onnx-community/Qwen3.5-4B-ONNX" rel="noopener noreferrer" target="_blank">Qwen3.5 4B <span aria-hidden="true">↗</span></a>
+            <small>3.80 GB · Text + images</small></h3>
+          <p>It led on core text (29/50), passed <strong>all six JSON tests</strong> and scored 31/32 on ARC Challenge. It started last at 2.09 s. One of three long-passage attempts failed.</p>
+        </article>
+        <article id="smollm2-1-7b">
+          <h3><a href="https://huggingface.co/mlc-ai/SmolLM2-1.7B-Instruct-q4f16_1-MLC" rel="noopener noreferrer" target="_blank">SmolLM2 1.7B <span aria-hidden="true">↗</span></a>
+            <small>965 MB · Text only</small></h3>
+          <p>The public demo completed <strong>3 of 8 everyday tasks</strong>, including the short edit and customer reply. That led the text-only models. It passed one of four reading tests.</p>
+        </article>
+        <article id="mistral-7b">
+          <h3><a href="https://huggingface.co/mlc-ai/Mistral-7B-Instruct-v0.3-q4f16_1-MLC" rel="noopener noreferrer" target="_blank">Mistral 7B <span aria-hidden="true">↗</span></a>
+            <small>4.08 GB · Text only</small></h3>
+          <p>Among text-only models it led on <strong>ARC Challenge with 25/32</strong> and found all four facts in the reading test. None of its eight everyday answers met every requirement.</p>
+        </article>
+        <article id="llama-3-2-1b">
+          <h3><a href="https://huggingface.co/mlc-ai/Llama-3.2-1B-Instruct-q4f16_1-MLC" rel="noopener noreferrer" target="_blank">Llama 3.2 1B <span aria-hidden="true">↗</span></a>
+            <small>704 MB · Text only</small></h3>
+          <p>The smallest download at 704 MB and the fastest writer. It started in <strong>22 ms</strong> and decoded 257 tokens/s. Its 7/50 core score was the lowest.</p>
+        </article>
+      </div>
+      <aside class="example" aria-labelledby="example-title">
+        <h3 id="example-title">When correct data still fails</h3>
+        <p>Gemma 4 E4B returned the right data on all six JSON questions. It wrapped five answers in Markdown code blocks. A person could read them, but a JSON parser rejected them. Qwen3.5 4B returned six usable answers directly.</p>
+        <h3>When the notice didn’t give an answer</h3>
+        <p>Only Gemma 4 E4B explicitly said a notice left evening class availability unknown. All ten models supplied the right contact email. Eight claimed places were available or unavailable, and one gave only the contact details.</p>
+      </aside>
+    </section>
+
+    <section id="students" aria-labelledby="students-title">
+      <h2 id="students-title">Mini and Compact vs. Qwen3.5</h2>
+      <p>We trained two Qwen3.5 models using answers from Qwen4 35B and, when available, its predictions for other likely next tokens.
+        This is called distillation. The training set included 2,308 examples, 281 with images. We kept the image encoders fixed and updated the text decoders.
+        <a href="guide.html#thinkhere-models">How we trained them</a></p>
+      <div class="pair">
+        <article>
+          <h3>ThinkHere Mini</h3>
+          <p>Mini started in <strong>148 ms</strong> versus 1,122 ms for Qwen3.5 0.8B. It finished 64 tokens in 1.06 s versus 1.86 s, despite slower decoding (67.9 vs. 85.5 tokens/s). It saved 60 MB, passed 16 vs. 12 core tests and got 16 vs. 13 image questions right.</p>
+          <a class="card-destination" href="https://huggingface.co/ipattis/ThinkHere-Mini-Qwen3.5-0.8B-Qwen4-Distill-ONNX-v1" rel="noopener noreferrer" target="_blank">Mini on Hugging Face <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <h3>ThinkHere Compact</h3>
+          <p>Compact started in <strong>176 ms</strong> versus 1,148 ms for Qwen3.5 2B. It finished 64 tokens in 1.38 s versus 1.89 s and decoded at 51.0 vs. 82.6 tokens/s. It saved 145 MB and met 21 vs. 15 everyday requirements. Both scored 16/16 on images.</p>
+          <a class="card-destination" href="https://huggingface.co/ipattis/ThinkHere-Compact-Qwen3.5-2B-Qwen4-Distill-ONNX-v1" rel="noopener noreferrer" target="_blank">Compact on Hugging Face <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <h3>Why the first words can appear sooner</h3>
+      <p>We matched each writing prompt by session. At both sizes the ThinkHere model started earlier and reached 64 tokens sooner
+        in all 18 comparisons, even though its Qwen3.5 counterpart wrote faster once it got going.</p>
+      <p>Before writing a reply, a model has to process the prompt. Mini and Compact handle this step in blocks of 128 tokens.
+        They still generate the answer one token at a time. On longer replies, the speed of that second step matters more.</p>
+      <p class="small">The model cards describe separate tests that changed only the prompt processing step and kept the trained weights fixed.
+        This app comparison uses the downloadable builds. Their weights, quantization and configuration differ, so a speed or quality gap
+        cannot be attributed to distillation alone. The earlier model-card quality checks used a different runtime version.</p>
+    </section>
+
+    <section id="supporting" aria-labelledby="support-title">
+      <h2 id="support-title">Search and speech</h2>
+      <p>Two more models power knowledge base search and voice input. Each has its own test.</p>
+      <div class="notes">
+        <article>
+          <h3><a href="https://huggingface.co/onnx-community/Qwen3-Embedding-0.6B-ONNX" target="_blank" rel="noopener noreferrer">Qwen3 Embedding 0.6B <span aria-hidden="true">↗</span></a> <small>WebAssembly</small></h3>
+          <p>With 20 questions and 20 passages, semantic search put the correct passage first 18 times. The app’s hybrid search did so 17 times. Both placed it in the top three every time. The median query took <strong>647 ms</strong> to embed.</p>
+        </article>
+        <article>
+          <h3><a href="https://huggingface.co/onnx-community/whisper-large-v3-turbo" target="_blank" rel="noopener noreferrer">Whisper Large V3 Turbo <span aria-hidden="true">↗</span></a> <small>WebGPU</small></h3>
+          <p>Whisper took <strong>12.1 seconds</strong> to transcribe 75.5 seconds of clean synthetic speech. It made zero word errors in 240 words across two voices. Background noise, accents and overlapping speech could change that result.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="method" aria-labelledby="method-title">
+      <h2 id="method-title">Method and data</h2>
+      <p>We tested the ThinkHere app (build 966077c) on an Apple M5 Max with 128 GiB of memory, macOS 27.2 and headless Chrome for Testing 161. We simulated account access and ran one chat model at a time on WebGPU using Transformers.js 4.3.2 or WebLLM 0.2.89, with temperature zero and Think off.</p>
+      <details open>
+        <summary>How we measured speed</summary>
+        <p>We loaded each model in a fresh browser profile from the ThinkHere CDN. First load includes transfer, initialization and the app’s transition to chat.
+          We recorded the first reply separately. Network conditions affect these one-off measurements.</p>
+        <p>For each of three timed sessions we restarted Chrome, blocked requests for model files and excluded one warm-up.
+          We changed the order of the models and prompts between rounds. All 180 writing trials reached the 64-token limit. All 30 timed restarts reused saved model files. First loads averaged 10.9 to 11.4 MB/s per model including setup on this connection.</p>
+        <p>We started the timer at Send and recorded the first nonempty text in the answer bubble. This measures the browser’s page update.
+          Visible characters per second include the initial wait. We counted characters displayed after rendering, excluding markup.</p>
+        <p>Chat shows tokens per second including prompt processing. Here, decode speed counts tokens after the first, divided by the time from the first generated token to the last. Tokenizers differ between models.
+          Results show the median and 25th to 75th percentiles across successful trials.</p>
+      </details>
+      <details>
+        <summary>What counted as a correct answer</summary>
+        <p>The 50 core prompts cover arithmetic, logic, JSON, formatting, code output, language, context and explanations.
+          Fixed rules check answers, including exact formatting on some questions and required terms in explanations. They can reject a correct fact in the wrong format or miss an error in an explanation.</p>
+        <p>We also checked four short-passage lookups and the first 32 test questions from each <a href="https://huggingface.co/datasets/allenai/ai2_arc">AI2 ARC</a>
+          split, Easy and Challenge. We checked the initial answer letter. These small subsets do not estimate full benchmark performance.</p>
+        <p>For eight everyday tasks we shuffled answers and hid model names. One AI reviewer (Codex) scored four checks per task, with no independent human review.
+          A complete task passed all four. We read code without running it.</p>
+        <p>The seven image-capable models also answered eight simple visual questions and eight questions about four table screenshots.
+          An unavailable task earns no score. The same fixed quality prompts ran once each. Small score differences may change with different questions.</p>
+        <p>Every one of the 1,372 original trials returned an answer within the time limit. We found no exact matches for the normalized questions or image files
+          in our distillation and validation data. Some questions were used in earlier release checks, and we cannot rule out overlap with pretraining.</p>
+      </details>
+      <details>
+        <summary>How we checked search and transcription</summary>
+        <p>We paired 20 short passages with 20 questions. We ranked the passage vectors by cosine similarity, then repeated the ranking using
+          the app’s 70% semantic and 30% keyword weights with a minimum score of 0.15. The embedding model ran with 4-bit weights, mean pooling and normalization.</p>
+        <p>Whisper transcribed 12 English sentences in each of two synthetic voices, 24 clips at 16 kHz in mono.
+          We divided word insertions, deletions and substitutions by all reference words after normalizing case, punctuation and spacing.
+          Processing time excludes the download, warm-up and audio preparation.</p>
+      </details>
+      <div class="files">
+        <h3>Download the report and data</h3>
+        <nav aria-label="Download benchmark results">
+          <a href="data/benchmarks/2026-12/ThinkHere-model-comparison.pdf" download>Full report <span>PDF</span></a>
+          <a href="data/benchmarks/2026-12/models.csv" download>Model summary <span>CSV</span></a>
+          <a href="data/benchmarks/2026-12/timings.csv" download>180 writing trials <span>CSV</span></a>
+          <a href="data/benchmarks/2026-12/passages.csv" download>60 passage trials <span>CSV</span></a>
+          <a href="data/benchmarks/2026-12/arithmetic.csv" download>320 arithmetic results <span>CSV</span></a>
+          <a href="data/benchmarks/2026-12/quality.csv" download>1,372 quality tests <span>CSV</span></a>
+          <a href="data/benchmarks/2026-12/results.json" download>Results &amp; settings <span>JSON</span></a>
+          <a href="data/benchmarks/2026-12/protocol.txt" download>Scoring guide <span>TXT</span></a>
+        </nav>
+      </div>
+    </section>
+    <footer class="page-end">
+      <a href="guide.html#quick-models">Read the model guide</a>
+      <a class="launch" href="https://app.thinkhere.ai/#models">Choose a model <span aria-hidden="true">↗</span></a>
+    </footer>
+  </main>
+  <script type="application/json" id="metrics">[{"key":"thinkhere-mini","name":"ThinkHere Mini","bytes":813337676,"vision":true,"scores":{"core":[16,50],"simple_images":[8,8],"table_images":[8,8],"arc_easy":[31,32],"arc_challenge":[19,32],"reading":[4,4],"math":[0,8],"logic":[1,6],"json":[3,6],"format":[2,6],"code":[0,6],"language":[2,6],"context":[3,6],"explain":[5,6],"practical":[19,32],"complete":[1,8]},"speed":{"visible":[138.775,147.85,155.725],"chars":[254.8707,276.8182,313.3846],"decode":[66.8933,67.9298,69.0319],"elapsed":[1039.375,1055.95,1073.725],"restart":[1662.45,1662.9,1666.15],"cold":[null,72660,null]}},{"key":"thinkhere-compact","name":"ThinkHere Compact","bytes":2078028303,"vision":true,"scores":{"core":[21,50],"simple_images":[8,8],"table_images":[8,8],"arc_easy":[30,32],"arc_challenge":[25,32],"reading":[4,4],"math":[0,8],"logic":[0,6],"json":[3,6],"format":[1,6],"code":[1,6],"language":[5,6],"context":[5,6],"explain":[6,6],"practical":[21,32],"complete":[3,8]},"speed":{"visible":[164.375,175.8,205.575],"chars":[206.7633,223.8972,235.7451],"decode":[50.4465,50.9832,51.0597],"elapsed":[1381.075,1382.85,1396.025],"restart":[2029.2,2049.5,2050.1],"cold":[null,183066.7,null]}},{"key":"gemma-4-e2b","name":"Gemma 4 E2B","bytes":3401440243,"vision":true,"scores":{"core":[22,50],"simple_images":[8,8],"table_images":[7,8],"arc_easy":[26,32],"arc_challenge":[22,32],"reading":[4,4],"math":[0,8],"logic":[2,6],"json":[2,6],"format":[3,6],"code":[1,6],"language":[5,6],"context":[4,6],"explain":[5,6],"practical":[26,32],"complete":[4,8]},"speed":{"visible":[72.225,73.3,102.0],"chars":[386.2429,433.4664,457.5234],"decode":[88.1274,88.6575,89.4646],"elapsed":[765.575,772.65,776.025],"restart":[2314.7,2352.8,2359.4],"cold":[null,302291.1,null]}},{"key":"gemma-4-e4b","name":"Gemma 4 E4B","bytes":5198339872,"vision":true,"scores":{"core":[27,50],"simple_images":[8,8],"table_images":[8,8],"arc_easy":[29,32],"arc_challenge":[29,32],"reading":[4,4],"math":[1,8],"logic":[2,6],"json":[1,6],"format":[5,6],"code":[1,6],"language":[6,6],"context":[5,6],"explain":[6,6],"practical":[27,32],"complete":[6,8]},"speed":{"visible":[107.175,109.55,110.475],"chars":[277.1768,304.6146,325.3516],"decode":[63.4329,63.5914,63.7829],"elapsed":[1080.175,1085.15,1087.975],"restart":[3163.25,3435.2,3833.6],"cold":[null,465491.6,null]}},{"key":"qwen3-5-0-8b","name":"Qwen3.5 0.8B","bytes":873424509,"vision":true,"scores":{"core":[12,50],"simple_images":[6,8],"table_images":[7,8],"arc_easy":[28,32],"arc_challenge":[19,32],"reading":[4,4],"math":[0,8],"logic":[0,6],"json":[2,6],"format":[0,6],"code":[0,6],"language":[2,6],"context":[2,6],"explain":[6,6],"practical":[17,32],"complete":[0,8]},"speed":{"visible":[1100.35,1122.0,1147.6],"chars":[165.7916,173.6234,181.4388],"decode":[83.2785,85.4717,87.0739],"elapsed":[1818.675,1857.2,1872.95],"restart":[1529.55,1541.0,1541.2],"cold":[null,76902.9,null]}},{"key":"qwen3-5-2b","name":"Qwen3.5 2B","bytes":2223142204,"vision":true,"scores":{"core":[19,50],"simple_images":[8,8],"table_images":[8,8],"arc_easy":[30,32],"arc_challenge":[25,32],"reading":[4,4],"math":[0,8],"logic":[0,6],"json":[2,6],"format":[2,6],"code":[1,6],"language":[4,6],"context":[4,6],"explain":[6,6],"practical":[15,32],"complete":[0,8]},"speed":{"visible":[1103.2,1148.3,1179.9],"chars":[177.0014,186.1127,195.2263],"decode":[81.7572,82.6231,83.215],"elapsed":[1852.65,1886.05,1909.9],"restart":[1966.9,1990.0,2005.6],"cold":[null,197996.2,null]}},{"key":"qwen3-5-4b","name":"Qwen3.5 4B","bytes":3800647421,"vision":true,"scores":{"core":[29,50],"simple_images":[8,8],"table_images":[8,8],"arc_easy":[31,32],"arc_challenge":[31,32],"reading":[4,4],"math":[0,8],"logic":[2,6],"json":[6,6],"format":[3,6],"code":[1,6],"language":[6,6],"context":[5,6],"explain":[6,6],"practical":[23,32],"complete":[2,8]},"speed":{"visible":[2041.075,2094.3,2139.55],"chars":[98.6216,109.086,114.5268],"decode":[45.8902,46.6632,47.5606],"elapsed":[3345.1,3391.0,3423.625],"restart":[2535.65,2557.7,2581.7],"cold":[null,332363.9,null]}},{"key":"smollm2-1-7b","name":"SmolLM2 1.7B","bytes":965001014,"vision":false,"scores":{"core":[10,50],"simple_images":[null,null],"table_images":[null,null],"arc_easy":[21,32],"arc_challenge":[17,32],"reading":[1,4],"math":[0,8],"logic":[0,6],"json":[3,6],"format":[0,6],"code":[0,6],"language":[0,6],"context":[2,6],"explain":[5,6],"practical":[20,32],"complete":[3,8]},"speed":{"visible":[31.0,31.2,31.475],"chars":[884.5227,936.6469,991.5028],"decode":[197.0136,198.6473,202.7292],"elapsed":[341.825,348.25,350.95],"restart":[1338.55,1340.1,1345.4],"cold":[null,86304.4,null]}},{"key":"mistral-7b","name":"Mistral 7B","bytes":4079507586,"vision":false,"scores":{"core":[12,50],"simple_images":[null,null],"table_images":[null,null],"arc_easy":[23,32],"arc_challenge":[25,32],"reading":[4,4],"math":[0,8],"logic":[0,6],"json":[3,6],"format":[2,6],"code":[0,6],"language":[0,6],"context":[2,6],"explain":[5,6],"practical":[19,32],"complete":[0,8]},"speed":{"visible":[91.55,92.55,92.825],"chars":[276.7068,290.5952,307.7011],"decode":[79.2877,79.7872,79.8353],"elapsed":[880.5,882.05,887.05],"restart":[2887.45,2902.0,2903.55],"cold":[null,374030.5,null]}},{"key":"llama-3-2-1b","name":"Llama 3.2 1B","bytes":704397819,"vision":false,"scores":{"core":[7,50],"simple_images":[null,null],"table_images":[null,null],"arc_easy":[18,32],"arc_challenge":[12,32],"reading":[3,4],"math":[0,8],"logic":[0,6],"json":[0,6],"format":[0,6],"code":[0,6],"language":[0,6],"context":[2,6],"explain":[5,6],"practical":[15,32],"complete":[0,8]},"speed":{"visible":[21.3,21.7,22.15],"chars":[1126.7051,1217.1185,1326.2657],"decode":[248.0559,256.5693,261.657],"elapsed":[262.2,267.45,276.225],"restart":[1357.55,1358.3,1363.5],"cold":[null,63319.5,null]}}]</script>
+</body>
+</html>

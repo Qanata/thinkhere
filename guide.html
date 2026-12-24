@@ -249,7 +249,7 @@
     .models-table td {
       padding: 12px 16px;
       border-bottom: 1px solid var(--border);
-      color: var(--text-muted);
+      color: var(--text);
     }
 
     .models-table tbody tr:last-child td {
@@ -263,6 +263,28 @@
     .models-table .model-name {
       font-weight: 500;
       color: var(--text);
+    }
+
+    :is(#quick-models, #thinkhere-models) a, a[href^="benchmarks.html"] {
+      color: #ffa87d;
+      text-decoration: underline;
+      text-underline-offset: .18em;
+    }
+    [data-theme="light"] :is(#quick-models, #thinkhere-models) a,
+    [data-theme="light"] a[href^="benchmarks.html"] { color: #963714; }
+    #quick-models > p + p { margin-top: .8rem; }
+    .runtime-note { display: none; }
+    @media (max-width: 800px) {
+      .runtime-note { display: block; margin-bottom: 1.2rem; }
+      .models-table { min-width: 0; font-size: .82rem; }
+      .models-table :is(th,td) { padding: .75rem .55rem; }
+      .models-table th { font-size: .67rem; }
+      .models-table td:nth-child(4) { white-space: nowrap; }
+      .models-table :is(th,td):nth-child(3),
+      .models-table :is(th,td):last-child,
+      .chat-options :is(th,td):nth-child(2) { display: none; }
+      .chat-options :is(th,td):nth-child(5) { text-align: center; }
+      .models-table:not(.chat-options) td { overflow-wrap: anywhere; }
     }
 
     .tag {
@@ -431,7 +453,7 @@
                   <td><span class="check">&#10003;</span></td>
                 </tr>
                 <tr>
-                  <td class="feature-name">Image & audio file upload as context</td>
+                  <td class="feature-name">Image attachments with compatible models</td>
                   <td><span class="dash">&mdash;</span></td>
                   <td><span class="check">&#10003;</span></td>
                   <td><span class="check">&#10003;</span></td>
@@ -490,19 +512,22 @@
 
         <section class="doc-section" id="quick-models">
           <h2>Chat Models</h2>
-          <p>The free tier on thinkhere.ai includes SmolLM2 1.7B. All 10 models are available with a free account at <a
-              href="https://app.thinkhere.ai" style="color: var(--accent); text-decoration: none;">app.thinkhere.ai</a>.
+          <p>Try SmolLM2 1.7B without signing in. A free account gives you all 10 chat models at
+            <a href="https://app.thinkhere.ai">app.thinkhere.ai</a>.
           </p>
+          <p><a href="benchmarks.html">Compare model speed and answer quality</a> on the same computer.
+            For a specific job, see which models <a href="benchmarks.html#tasks">followed every instruction</a>
+            on eight everyday tasks, from editing a notice to fixing Python code.</p>
 
           <div class="models-table-wrap">
-            <table class="models-table">
+            <table class="models-table chat-options" aria-label="Chat models and download sizes">
               <thead>
                 <tr>
                   <th>Model</th>
                   <th>Family</th>
                   <th>Runtime</th>
                   <th>Size</th>
-                  <th>Multi-modal</th>
+                  <th>Images</th>
                   <th>Tier</th>
                 </tr>
               </thead>
@@ -512,7 +537,7 @@
                   <td>Qwen3.5 0.8B</td>
                   <td>Transformers.js</td>
                   <td>813 MB</td>
-                  <td><span class="check">&#10003;</span></td>
+                  <td>Yes</td>
                   <td>Logged In</td>
                 </tr>
                 <tr>
@@ -520,7 +545,7 @@
                   <td>Qwen3.5 2B</td>
                   <td>Transformers.js</td>
                   <td>2.08 GB</td>
-                  <td><span class="check">&#10003;</span></td>
+                  <td>Yes</td>
                   <td>Logged In</td>
                 </tr>
                 <tr>
@@ -528,7 +553,7 @@
                   <td>Gemma</td>
                   <td>Transformers.js</td>
                   <td>~3.4 GB</td>
-                  <td><span class="check">&#10003;</span></td>
+                  <td>Yes</td>
                   <td>Logged In</td>
                 </tr>
                 <tr>
@@ -536,7 +561,7 @@
                   <td>Gemma</td>
                   <td>Transformers.js</td>
                   <td>~5.2 GB</td>
-                  <td><span class="check">&#10003;</span></td>
+                  <td>Yes</td>
                   <td>Logged In</td>
                 </tr>
                 <tr>
@@ -544,7 +569,7 @@
                   <td>Qwen</td>
                   <td>Transformers.js</td>
                   <td>~873 MB</td>
-                  <td><span class="check">&#10003;</span></td>
+                  <td>Yes</td>
                   <td>Logged In</td>
                 </tr>
                 <tr>
@@ -552,7 +577,7 @@
                   <td>Qwen</td>
                   <td>Transformers.js</td>
                   <td>~2.22 GB</td>
-                  <td><span class="check">&#10003;</span></td>
+                  <td>Yes</td>
                   <td>Logged In</td>
                 </tr>
                 <tr>
@@ -560,15 +585,15 @@
                   <td>Qwen</td>
                   <td>Transformers.js</td>
                   <td>~3.8 GB</td>
-                  <td><span class="check">&#10003;</span></td>
+                  <td>Yes</td>
                   <td>Logged In</td>
                 </tr>
                 <tr>
                   <td class="model-name">SmolLM2 1.7B</td>
                   <td>SmolLM</td>
                   <td>WebLLM</td>
-                  <td>~1 GB</td>
-                  <td><span class="dash">&mdash;</span></td>
+                  <td>~965 MB</td>
+                  <td>No</td>
                   <td><span class="tag free">Free</span></td>
                 </tr>
                 <tr>
@@ -576,15 +601,15 @@
                   <td>Mistral AI</td>
                   <td>WebLLM</td>
                   <td>~4.08 GB</td>
-                  <td><span class="dash">&mdash;</span></td>
+                  <td>No</td>
                   <td>Logged In</td>
                 </tr>
                 <tr>
                   <td class="model-name">Llama 3.2 1B</td>
                   <td>Llama</td>
                   <td>WebLLM</td>
-                  <td>~700 MB</td>
-                  <td><span class="dash">&mdash;</span></td>
+                  <td>~704 MB</td>
+                  <td>No</td>
                   <td>Logged In</td>
                 </tr>
               </tbody>
@@ -594,13 +619,17 @@
           <p>Sizes are approximate first downloads. Allow additional room for browser storage and GPU memory.
             Multimodal models can answer questions about images as well as text.
             <a href="#thinkhere-models">Compare ThinkHere Mini and Compact</a>.</p>
+          <p class="runtime-note">SmolLM2, Mistral and Llama use WebLLM. The seven image models use Transformers.js.
+            Mini and Compact belong to the Qwen3.5 family.</p>
 
           <h3 style="margin: 36px 0 16px;">Supporting models</h3>
-          <p>ThinkHere also uses the following models behind the scenes for Pro features. All run entirely on-device via
-            WebGPU &mdash; no data is sent to any server.</p>
+          <p>Two more models power Pro features on your device. Knowledge base search runs in WebAssembly.
+            Voice transcription uses WebGPU when available. Whisper turns microphone recordings into editable text
+            before you send your message.
+            <a href="benchmarks.html#supporting">See our search and transcription tests</a>.</p>
 
           <div class="models-table-wrap">
-            <table class="models-table">
+            <table class="models-table" aria-label="Pro search and transcription models">
               <thead>
                 <tr>
                   <th>Model</th>
@@ -614,15 +643,15 @@
                 <tr>
                   <td class="model-name">Qwen3 Embedding 0.6B</td>
                   <td>Knowledge base embeddings (RAG)</td>
-                  <td>Transformers.js · ONNX Runtime</td>
-                  <td>—</td>
+                  <td>Transformers.js · WASM</td>
+                  <td>~926 MB</td>
                   <td>Pro</td>
                 </tr>
                 <tr>
                   <td class="model-name">Whisper Large V3 Turbo</td>
                   <td>Voice transcription</td>
-                  <td>Transformers.js · ONNX Runtime</td>
-                  <td>—</td>
+                  <td>Transformers.js · WebGPU or WASM</td>
+                  <td>~762 MB</td>
                   <td>Pro</td>
                 </tr>
               </tbody>
@@ -661,12 +690,21 @@
           <p class="body">We kept each student’s image encoder fixed and trained small, low-rank updates in its last 24 decoder
             layers. Mini uses rank 16 and Compact uses rank 8. We packaged those updates with calibrated 4-bit text weights and
             a 16-bit vision encoder in ONNX. Only the student runs in your browser. No teacher or extra adapter download is needed.</p>
+          <p class="body">To shorten the wait for the first words, we changed how the models read a prompt on WebGPU.
+            Both process the input in blocks of 128 tokens, then write the reply one token at a time.
+            The model cards compare the two ways of processing prompts with the same trained weights.</p>
           <h3>What to expect</h3>
-          <p class="body">The Hugging Face model cards report 23 of 58 checks passed for Mini and 29 for Compact.
-            We repeated the same checks in the ThinkHere app using Transformers.js 4.3.2.
-            Mini passed 24 and Compact passed 29. In this run, both answered all eight image questions correctly
-            and missed all eight arithmetic questions. Both struggled to predict code output.
-            Verify calculations and run code independently. These results cover a small test set on one device.</p>
+          <p class="body">In our <a href="benchmarks.html#students">comparison on one Apple M5 Max</a>, both models
+            answered all eight simple image questions and all eight table questions correctly. Compact met every
+            requirement on three of eight everyday tasks. Mini did so on one.</p>
+          <p class="body">Both models missed all eight arithmetic questions when we first asked for just the number.
+            We then tried “Show a short calculation. End your reply with the final number.” With room for 256 tokens,
+            Mini gave five correct final numbers and Compact gave seven.
+            <a href="benchmarks.html#arithmetic">See the results at both reply limits</a>.
+            Check calculations and test generated code independently.</p>
+          <p class="body">The earlier Hugging Face checks covered 50 text questions and eight simple images.
+            Mini passed 23 of 58 and Compact passed 29. In the ThinkHere app with Transformers.js 4.3.2,
+            the same set scored 24 for Mini and 29 for Compact.</p>
           <h3>Load a model in ThinkHere</h3>
           <p class="body">Open <a href="https://app.thinkhere.ai/">the app</a> with a Free or Pro account.
             In <strong>Models</strong>, choose <strong>ThinkHere Mini</strong> or <strong>ThinkHere Compact</strong>,
@@ -1043,16 +1081,13 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               21. How fast is ThinkHere?</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">On a
-              modern laptop or desktop with a dedicated or integrated GPU, ThinkHere typically generates
-              <strong>10–30+ tokens per second</strong> — fast enough for natural back-and-forth conversation. High-spec
-              devices at the top end of that range feel noticeably more responsive.
-            </p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Speed
-              depends on three factors: the model you have selected (smaller models are faster), your
-              device's GPU capability, and how much RAM is available. On older or lower-powered hardware, generation may
-              be
-              slower but still functional with a lighter model.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
+              For short questions, look at <strong>time to first text</strong>. For longer replies, compare how
+              many visible characters each model produces per second, including the initial wait.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
+              We timed six writing prompts in three browser sessions per model on one Apple M5 Max.
+              <a href="benchmarks.html#comparison">See how the ten models compared</a>. Your GPU, browser,
+              available memory and prompt length can all change the timing.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1230,12 +1265,12 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               33. ThinkHere feels slow</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Slow
-              generation speed is usually caused by one or more of these factors:</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
+              Tokens per second (tok/s) in chat include the time the model spends reading your prompt.
+              A long document can lower this rate even if the answer streams quickly once it starts.
+              <a href="benchmarks.html#passages">See how prompt length affected the wait for the first text</a>.</p>
             <ul class="doc-list">
-              <li><strong>Model size</strong> — larger models generate more slowly. Switch to a smaller model if speed
-                is a
-                priority.</li>
+              <li><strong>Model choice</strong> — try a model with a shorter time to first text. For a long conversation, compare the same prompt in a new chat.</li>
               <li><strong>Available RAM</strong> — if your device is low on memory, generation slows. Close other
                 applications and browser tabs.</li>
               <li><strong>Background workloads</strong> — other GPU-intensive tasks (video playback, games, video calls)
@@ -1243,9 +1278,8 @@
               <li><strong>Browser</strong> — Chrome and Edge currently have the most mature WebGPU implementations. Try
                 switching if you are on Safari and performance is poor.</li>
             </ul>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">On
-              modern hardware with the recommended RAM, expect 10–30+ tokens per second with appropriately
-              sized models.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
+              The <a href="benchmarks.html">model comparison</a> shows both speed and task results so you can weigh the trade-offs.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 

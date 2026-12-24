@@ -1,0 +1,321 @@
+model,instruction,token_limit,original_trial,item,answered,correct,hit_limit,elapsed_ms
+ThinkHere Mini,number_only,80,True,math-01,True,False,False,308.9
+ThinkHere Mini,number_only,80,True,math-02,True,False,False,161.5
+ThinkHere Mini,number_only,80,True,math-03,True,False,False,174.1
+ThinkHere Mini,number_only,80,True,math-04,True,False,False,178.1
+ThinkHere Mini,number_only,80,True,math-05,True,False,False,165.6
+ThinkHere Mini,number_only,80,True,math-06,True,False,False,180.1
+ThinkHere Mini,number_only,80,True,math-07,True,False,False,186
+ThinkHere Mini,number_only,80,True,math-08,True,False,False,165.7
+ThinkHere Mini,number_only,256,False,math-01,True,False,False,193.8
+ThinkHere Mini,number_only,256,False,math-02,True,False,False,162.2
+ThinkHere Mini,number_only,256,False,math-03,True,False,False,176.2
+ThinkHere Mini,number_only,256,False,math-04,True,False,False,204.3
+ThinkHere Mini,number_only,256,False,math-05,True,False,False,161.6
+ThinkHere Mini,number_only,256,False,math-06,True,False,False,206.9
+ThinkHere Mini,number_only,256,False,math-07,True,False,False,182.1
+ThinkHere Mini,number_only,256,False,math-08,True,False,False,161.4
+ThinkHere Mini,calculation,80,False,math-01,True,True,False,623.8
+ThinkHere Mini,calculation,80,False,math-02,True,True,False,965.2
+ThinkHere Mini,calculation,80,False,math-03,True,True,False,597.9
+ThinkHere Mini,calculation,80,False,math-04,True,True,False,701.5
+ThinkHere Mini,calculation,80,False,math-05,True,True,False,420.5
+ThinkHere Mini,calculation,80,False,math-06,True,False,False,725.7
+ThinkHere Mini,calculation,80,False,math-07,True,False,False,883.4
+ThinkHere Mini,calculation,80,False,math-08,True,False,False,893.7
+ThinkHere Mini,calculation,256,False,math-01,True,True,False,617.7
+ThinkHere Mini,calculation,256,False,math-02,True,True,False,1015.8
+ThinkHere Mini,calculation,256,False,math-03,True,True,False,594.8
+ThinkHere Mini,calculation,256,False,math-04,True,True,False,700.9
+ThinkHere Mini,calculation,256,False,math-05,True,True,False,410.9
+ThinkHere Mini,calculation,256,False,math-06,True,False,False,729.3
+ThinkHere Mini,calculation,256,False,math-07,True,False,False,879.5
+ThinkHere Mini,calculation,256,False,math-08,True,False,False,833.1
+ThinkHere Compact,number_only,80,True,math-01,True,False,False,305.9
+ThinkHere Compact,number_only,80,True,math-02,True,False,False,233.3
+ThinkHere Compact,number_only,80,True,math-03,True,False,False,189.6
+ThinkHere Compact,number_only,80,True,math-04,True,False,False,192
+ThinkHere Compact,number_only,80,True,math-05,True,False,False,192
+ThinkHere Compact,number_only,80,True,math-06,True,False,False,212.9
+ThinkHere Compact,number_only,80,True,math-07,True,False,False,187.3
+ThinkHere Compact,number_only,80,True,math-08,True,False,False,188.7
+ThinkHere Compact,number_only,256,False,math-01,True,False,False,221.9
+ThinkHere Compact,number_only,256,False,math-02,True,False,False,242.9
+ThinkHere Compact,number_only,256,False,math-03,True,False,False,187
+ThinkHere Compact,number_only,256,False,math-04,True,False,False,236.6
+ThinkHere Compact,number_only,256,False,math-05,True,False,False,191.8
+ThinkHere Compact,number_only,256,False,math-06,True,False,False,212.6
+ThinkHere Compact,number_only,256,False,math-07,True,False,False,188.4
+ThinkHere Compact,number_only,256,False,math-08,True,False,False,187.7
+ThinkHere Compact,calculation,80,False,math-01,True,True,False,841.9
+ThinkHere Compact,calculation,80,False,math-02,True,True,False,1496.8
+ThinkHere Compact,calculation,80,False,math-03,True,False,False,675.8
+ThinkHere Compact,calculation,80,False,math-04,True,True,False,988.5
+ThinkHere Compact,calculation,80,False,math-05,True,True,False,500.9
+ThinkHere Compact,calculation,80,False,math-06,True,True,False,1338.1
+ThinkHere Compact,calculation,80,False,math-07,True,True,False,1353.1
+ThinkHere Compact,calculation,80,False,math-08,True,False,True,1893
+ThinkHere Compact,calculation,256,False,math-01,True,True,False,822.7
+ThinkHere Compact,calculation,256,False,math-02,True,True,False,1471.6
+ThinkHere Compact,calculation,256,False,math-03,True,False,False,666
+ThinkHere Compact,calculation,256,False,math-04,True,True,False,968.2
+ThinkHere Compact,calculation,256,False,math-05,True,True,False,481.5
+ThinkHere Compact,calculation,256,False,math-06,True,True,False,1288.3
+ThinkHere Compact,calculation,256,False,math-07,True,True,False,1343.5
+ThinkHere Compact,calculation,256,False,math-08,True,True,False,1897.1
+Gemma 4 E2B,number_only,80,True,math-01,True,False,False,166.7
+Gemma 4 E2B,number_only,80,True,math-02,True,False,True,968.3
+Gemma 4 E2B,number_only,80,True,math-03,True,False,False,83.3
+Gemma 4 E2B,number_only,80,True,math-04,True,False,True,940.1
+Gemma 4 E2B,number_only,80,True,math-05,True,False,False,100.9
+Gemma 4 E2B,number_only,80,True,math-06,True,False,True,936.4
+Gemma 4 E2B,number_only,80,True,math-07,True,False,False,96.1
+Gemma 4 E2B,number_only,80,True,math-08,True,False,True,939.7
+Gemma 4 E2B,number_only,256,False,math-01,True,False,False,95.6
+Gemma 4 E2B,number_only,256,False,math-02,True,False,True,3171.2
+Gemma 4 E2B,number_only,256,False,math-03,True,False,False,84.6
+Gemma 4 E2B,number_only,256,False,math-04,True,False,True,3215.1
+Gemma 4 E2B,number_only,256,False,math-05,True,False,False,109.1
+Gemma 4 E2B,number_only,256,False,math-06,True,True,False,2025.1
+Gemma 4 E2B,number_only,256,False,math-07,True,False,False,98.6
+Gemma 4 E2B,number_only,256,False,math-08,True,True,False,2750.1
+Gemma 4 E2B,calculation,80,False,math-01,True,False,True,1018.9
+Gemma 4 E2B,calculation,80,False,math-02,True,False,True,1021.1
+Gemma 4 E2B,calculation,80,False,math-03,True,False,True,998.6
+Gemma 4 E2B,calculation,80,False,math-04,True,False,True,1001.2
+Gemma 4 E2B,calculation,80,False,math-05,True,False,True,1009.7
+Gemma 4 E2B,calculation,80,False,math-06,True,False,True,1019.5
+Gemma 4 E2B,calculation,80,False,math-07,True,False,True,1000
+Gemma 4 E2B,calculation,80,False,math-08,True,False,True,974.1
+Gemma 4 E2B,calculation,256,False,math-01,True,True,False,1226.3
+Gemma 4 E2B,calculation,256,False,math-02,True,True,False,2117.7
+Gemma 4 E2B,calculation,256,False,math-03,True,True,False,1502.4
+Gemma 4 E2B,calculation,256,False,math-04,True,False,True,3269.8
+Gemma 4 E2B,calculation,256,False,math-05,True,True,False,1434.4
+Gemma 4 E2B,calculation,256,False,math-06,True,True,False,2608.5
+Gemma 4 E2B,calculation,256,False,math-07,True,True,False,3244.9
+Gemma 4 E2B,calculation,256,False,math-08,True,True,False,2700.4
+Gemma 4 E4B,number_only,80,True,math-01,True,False,False,198.6
+Gemma 4 E4B,number_only,80,True,math-02,True,False,False,156.7
+Gemma 4 E4B,number_only,80,True,math-03,True,False,False,124.4
+Gemma 4 E4B,number_only,80,True,math-04,True,False,False,156
+Gemma 4 E4B,number_only,80,True,math-05,True,True,False,146.9
+Gemma 4 E4B,number_only,80,True,math-06,True,False,False,125.5
+Gemma 4 E4B,number_only,80,True,math-07,True,False,False,124.5
+Gemma 4 E4B,number_only,80,True,math-08,True,False,False,124.3
+Gemma 4 E4B,number_only,256,False,math-01,True,False,False,141.2
+Gemma 4 E4B,number_only,256,False,math-02,True,False,False,157.2
+Gemma 4 E4B,number_only,256,False,math-03,True,False,False,125.6
+Gemma 4 E4B,number_only,256,False,math-04,True,False,False,157.9
+Gemma 4 E4B,number_only,256,False,math-05,True,True,False,148
+Gemma 4 E4B,number_only,256,False,math-06,True,False,False,125.1
+Gemma 4 E4B,number_only,256,False,math-07,True,False,False,125.5
+Gemma 4 E4B,number_only,256,False,math-08,True,False,False,125.3
+Gemma 4 E4B,calculation,80,False,math-01,True,True,False,876.9
+Gemma 4 E4B,calculation,80,False,math-02,True,False,True,1358.2
+Gemma 4 E4B,calculation,80,False,math-03,True,True,False,1274
+Gemma 4 E4B,calculation,80,False,math-04,True,False,True,1342.3
+Gemma 4 E4B,calculation,80,False,math-05,True,True,False,1254.9
+Gemma 4 E4B,calculation,80,False,math-06,True,False,True,1322.5
+Gemma 4 E4B,calculation,80,False,math-07,True,False,True,1560.7
+Gemma 4 E4B,calculation,80,False,math-08,True,False,True,1389
+Gemma 4 E4B,calculation,256,False,math-01,True,True,False,900.4
+Gemma 4 E4B,calculation,256,False,math-02,True,True,False,2863.3
+Gemma 4 E4B,calculation,256,False,math-03,True,True,False,1289
+Gemma 4 E4B,calculation,256,False,math-04,True,True,False,1820.5
+Gemma 4 E4B,calculation,256,False,math-05,True,True,False,1319.8
+Gemma 4 E4B,calculation,256,False,math-06,True,True,False,2136.2
+Gemma 4 E4B,calculation,256,False,math-07,True,True,False,2396.6
+Gemma 4 E4B,calculation,256,False,math-08,True,True,False,2193.6
+Qwen3.5 0.8B,number_only,80,True,math-01,True,False,True,1919.8
+Qwen3.5 0.8B,number_only,80,True,math-02,True,False,True,1824.1
+Qwen3.5 0.8B,number_only,80,True,math-03,True,False,True,1744.3
+Qwen3.5 0.8B,number_only,80,True,math-04,True,False,True,1797.9
+Qwen3.5 0.8B,number_only,80,True,math-05,True,False,True,1752.4
+Qwen3.5 0.8B,number_only,80,True,math-06,True,False,True,1861.4
+Qwen3.5 0.8B,number_only,80,True,math-07,True,False,True,2316.1
+Qwen3.5 0.8B,number_only,80,True,math-08,True,False,True,2496.5
+Qwen3.5 0.8B,number_only,256,False,math-01,True,False,False,3122.9
+Qwen3.5 0.8B,number_only,256,False,math-02,True,False,True,4300.2
+Qwen3.5 0.8B,number_only,256,False,math-03,True,False,True,4239.8
+Qwen3.5 0.8B,number_only,256,False,math-04,True,False,True,4316.4
+Qwen3.5 0.8B,number_only,256,False,math-05,True,True,False,3064.1
+Qwen3.5 0.8B,number_only,256,False,math-06,True,True,False,4263.9
+Qwen3.5 0.8B,number_only,256,False,math-07,True,False,True,4277.3
+Qwen3.5 0.8B,number_only,256,False,math-08,True,True,False,3925.7
+Qwen3.5 0.8B,calculation,80,False,math-01,True,False,True,2161.1
+Qwen3.5 0.8B,calculation,80,False,math-02,True,False,True,2203.9
+Qwen3.5 0.8B,calculation,80,False,math-03,True,False,True,2242
+Qwen3.5 0.8B,calculation,80,False,math-04,True,False,True,1975.2
+Qwen3.5 0.8B,calculation,80,False,math-05,True,False,True,1829.2
+Qwen3.5 0.8B,calculation,80,False,math-06,True,False,True,2160.4
+Qwen3.5 0.8B,calculation,80,False,math-07,True,False,True,2188.9
+Qwen3.5 0.8B,calculation,80,False,math-08,True,False,True,2090.7
+Qwen3.5 0.8B,calculation,256,False,math-01,True,False,False,3394.4
+Qwen3.5 0.8B,calculation,256,False,math-02,True,False,False,3574.6
+Qwen3.5 0.8B,calculation,256,False,math-03,True,False,False,2048.9
+Qwen3.5 0.8B,calculation,256,False,math-04,True,True,False,2579.8
+Qwen3.5 0.8B,calculation,256,False,math-05,True,True,False,2192.8
+Qwen3.5 0.8B,calculation,256,False,math-06,True,True,False,4077.2
+Qwen3.5 0.8B,calculation,256,False,math-07,True,True,False,3630.5
+Qwen3.5 0.8B,calculation,256,False,math-08,True,True,False,3822.1
+Qwen3.5 2B,number_only,80,True,math-01,True,False,False,1041.9
+Qwen3.5 2B,number_only,80,True,math-02,True,False,True,1905.6
+Qwen3.5 2B,number_only,80,True,math-03,True,False,False,857.8
+Qwen3.5 2B,number_only,80,True,math-04,True,False,False,1022.2
+Qwen3.5 2B,number_only,80,True,math-05,True,False,False,792.3
+Qwen3.5 2B,number_only,80,True,math-06,True,False,False,1034
+Qwen3.5 2B,number_only,80,True,math-07,True,False,True,1895.6
+Qwen3.5 2B,number_only,80,True,math-08,True,False,True,1776.9
+Qwen3.5 2B,number_only,256,False,math-01,True,False,False,1051.5
+Qwen3.5 2B,number_only,256,False,math-02,True,True,False,2966.8
+Qwen3.5 2B,number_only,256,False,math-03,True,False,False,956.9
+Qwen3.5 2B,number_only,256,False,math-04,True,False,False,1129.1
+Qwen3.5 2B,number_only,256,False,math-05,True,False,False,895
+Qwen3.5 2B,number_only,256,False,math-06,True,False,False,1166.5
+Qwen3.5 2B,number_only,256,False,math-07,True,True,False,3584.9
+Qwen3.5 2B,number_only,256,False,math-08,True,True,False,2491.8
+Qwen3.5 2B,calculation,80,False,math-01,True,True,False,1745.2
+Qwen3.5 2B,calculation,80,False,math-02,True,True,False,2198.1
+Qwen3.5 2B,calculation,80,False,math-03,True,False,True,2127.9
+Qwen3.5 2B,calculation,80,False,math-04,True,True,False,2163.4
+Qwen3.5 2B,calculation,80,False,math-05,True,False,True,1909.3
+Qwen3.5 2B,calculation,80,False,math-06,True,False,True,2177
+Qwen3.5 2B,calculation,80,False,math-07,True,False,True,2155.8
+Qwen3.5 2B,calculation,80,False,math-08,True,False,True,2360
+Qwen3.5 2B,calculation,256,False,math-01,True,True,False,1589.7
+Qwen3.5 2B,calculation,256,False,math-02,True,True,False,2001.8
+Qwen3.5 2B,calculation,256,False,math-03,True,True,False,2487.9
+Qwen3.5 2B,calculation,256,False,math-04,True,True,False,2143.8
+Qwen3.5 2B,calculation,256,False,math-05,True,True,False,1989.9
+Qwen3.5 2B,calculation,256,False,math-06,True,True,False,3319.6
+Qwen3.5 2B,calculation,256,False,math-07,True,True,False,3275.7
+Qwen3.5 2B,calculation,256,False,math-08,True,False,True,4304.1
+Qwen3.5 4B,number_only,80,True,math-01,True,False,False,2470.3
+Qwen3.5 4B,number_only,80,True,math-02,True,False,False,2555.9
+Qwen3.5 4B,number_only,80,True,math-03,True,False,False,2238.8
+Qwen3.5 4B,number_only,80,True,math-04,True,False,False,2548.2
+Qwen3.5 4B,number_only,80,True,math-05,True,False,False,2002.8
+Qwen3.5 4B,number_only,80,True,math-06,True,False,False,2434.1
+Qwen3.5 4B,number_only,80,True,math-07,True,False,False,2849.9
+Qwen3.5 4B,number_only,80,True,math-08,True,False,False,2280.2
+Qwen3.5 4B,number_only,256,False,math-01,True,False,False,1882.8
+Qwen3.5 4B,number_only,256,False,math-02,True,False,False,1973.5
+Qwen3.5 4B,number_only,256,False,math-03,True,False,False,1535.6
+Qwen3.5 4B,number_only,256,False,math-04,True,False,False,1822.9
+Qwen3.5 4B,number_only,256,False,math-05,True,False,False,1605.3
+Qwen3.5 4B,number_only,256,False,math-06,True,False,False,2061.8
+Qwen3.5 4B,number_only,256,False,math-07,True,False,False,1883.5
+Qwen3.5 4B,number_only,256,False,math-08,True,False,False,1800.7
+Qwen3.5 4B,calculation,80,False,math-01,True,False,True,3886.3
+Qwen3.5 4B,calculation,80,False,math-02,True,True,False,3832.5
+Qwen3.5 4B,calculation,80,False,math-03,True,False,True,3639.5
+Qwen3.5 4B,calculation,80,False,math-04,True,False,True,3839.2
+Qwen3.5 4B,calculation,80,False,math-05,True,True,False,2676.4
+Qwen3.5 4B,calculation,80,False,math-06,True,True,False,3420.2
+Qwen3.5 4B,calculation,80,False,math-07,True,False,True,4004.6
+Qwen3.5 4B,calculation,80,False,math-08,True,False,True,4083.7
+Qwen3.5 4B,calculation,256,False,math-01,True,True,False,3678.7
+Qwen3.5 4B,calculation,256,False,math-02,True,True,False,3983.5
+Qwen3.5 4B,calculation,256,False,math-03,True,True,False,4128.5
+Qwen3.5 4B,calculation,256,False,math-04,True,True,False,4206.8
+Qwen3.5 4B,calculation,256,False,math-05,True,True,False,2644.1
+Qwen3.5 4B,calculation,256,False,math-06,True,True,False,3379.7
+Qwen3.5 4B,calculation,256,False,math-07,True,True,False,5259.7
+Qwen3.5 4B,calculation,256,False,math-08,True,True,False,4042.5
+SmolLM2 1.7B,number_only,80,True,math-01,True,False,False,233.8
+SmolLM2 1.7B,number_only,80,True,math-02,True,False,False,65.5
+SmolLM2 1.7B,number_only,80,True,math-03,True,False,False,321
+SmolLM2 1.7B,number_only,80,True,math-04,True,False,False,74.4
+SmolLM2 1.7B,number_only,80,True,math-05,True,False,False,60.2
+SmolLM2 1.7B,number_only,80,True,math-06,True,False,False,73.4
+SmolLM2 1.7B,number_only,80,True,math-07,True,False,False,69.7
+SmolLM2 1.7B,number_only,80,True,math-08,True,False,False,293.3
+SmolLM2 1.7B,number_only,256,False,math-01,True,False,False,42.3
+SmolLM2 1.7B,number_only,256,False,math-02,True,False,False,47.8
+SmolLM2 1.7B,number_only,256,False,math-03,True,False,False,211.2
+SmolLM2 1.7B,number_only,256,False,math-04,True,False,False,53.9
+SmolLM2 1.7B,number_only,256,False,math-05,True,False,False,42
+SmolLM2 1.7B,number_only,256,False,math-06,True,False,False,53.5
+SmolLM2 1.7B,number_only,256,False,math-07,True,False,False,47.6
+SmolLM2 1.7B,number_only,256,False,math-08,True,False,False,200.2
+SmolLM2 1.7B,calculation,80,False,math-01,True,True,False,435.2
+SmolLM2 1.7B,calculation,80,False,math-02,True,False,True,475.1
+SmolLM2 1.7B,calculation,80,False,math-03,True,False,True,472
+SmolLM2 1.7B,calculation,80,False,math-04,True,False,True,481.5
+SmolLM2 1.7B,calculation,80,False,math-05,True,True,False,402.9
+SmolLM2 1.7B,calculation,80,False,math-06,True,False,True,472.7
+SmolLM2 1.7B,calculation,80,False,math-07,True,False,True,468
+SmolLM2 1.7B,calculation,80,False,math-08,True,False,False,430
+SmolLM2 1.7B,calculation,256,False,math-01,True,True,False,410.1
+SmolLM2 1.7B,calculation,256,False,math-02,True,True,False,557.4
+SmolLM2 1.7B,calculation,256,False,math-03,True,False,False,516.2
+SmolLM2 1.7B,calculation,256,False,math-04,True,False,False,514.4
+SmolLM2 1.7B,calculation,256,False,math-05,True,True,False,399.9
+SmolLM2 1.7B,calculation,256,False,math-06,True,False,False,1563.3
+SmolLM2 1.7B,calculation,256,False,math-07,True,False,False,646.4
+SmolLM2 1.7B,calculation,256,False,math-08,True,False,False,412.3
+Mistral 7B,number_only,80,True,math-01,True,False,False,381.7
+Mistral 7B,number_only,80,True,math-02,True,False,False,184.9
+Mistral 7B,number_only,80,True,math-03,True,False,True,1148.9
+Mistral 7B,number_only,80,True,math-04,True,False,False,197
+Mistral 7B,number_only,80,True,math-05,True,False,False,220.5
+Mistral 7B,number_only,80,True,math-06,True,False,False,187.3
+Mistral 7B,number_only,80,True,math-07,True,False,False,309
+Mistral 7B,number_only,80,True,math-08,True,False,False,259.1
+Mistral 7B,number_only,256,False,math-01,True,False,False,226.1
+Mistral 7B,number_only,256,False,math-02,True,False,False,188.3
+Mistral 7B,number_only,256,False,math-03,True,False,True,3768.3
+Mistral 7B,number_only,256,False,math-04,True,False,False,201.6
+Mistral 7B,number_only,256,False,math-05,True,False,False,222.6
+Mistral 7B,number_only,256,False,math-06,True,False,False,187.9
+Mistral 7B,number_only,256,False,math-07,True,False,False,322.5
+Mistral 7B,number_only,256,False,math-08,True,False,False,264
+Mistral 7B,calculation,80,False,math-01,True,False,True,1189.5
+Mistral 7B,calculation,80,False,math-02,True,False,True,1194.9
+Mistral 7B,calculation,80,False,math-03,True,False,True,1181.3
+Mistral 7B,calculation,80,False,math-04,True,False,True,1187.2
+Mistral 7B,calculation,80,False,math-05,True,False,True,1172
+Mistral 7B,calculation,80,False,math-06,True,False,True,1184
+Mistral 7B,calculation,80,False,math-07,True,False,True,1180.8
+Mistral 7B,calculation,80,False,math-08,True,False,True,1206.8
+Mistral 7B,calculation,256,False,math-01,True,True,False,1479.4
+Mistral 7B,calculation,256,False,math-02,True,True,False,3146.3
+Mistral 7B,calculation,256,False,math-03,True,False,False,3079.3
+Mistral 7B,calculation,256,False,math-04,True,False,False,1734.2
+Mistral 7B,calculation,256,False,math-05,True,True,False,2622.2
+Mistral 7B,calculation,256,False,math-06,True,False,False,2761.6
+Mistral 7B,calculation,256,False,math-07,True,False,False,1291.5
+Mistral 7B,calculation,256,False,math-08,True,False,False,1605.3
+Llama 3.2 1B,number_only,80,True,math-01,True,False,False,185.8
+Llama 3.2 1B,number_only,80,True,math-02,True,False,False,54.9
+Llama 3.2 1B,number_only,80,True,math-03,True,False,False,27
+Llama 3.2 1B,number_only,80,True,math-04,True,False,False,39.4
+Llama 3.2 1B,number_only,80,True,math-05,True,False,False,38.5
+Llama 3.2 1B,number_only,80,True,math-06,True,False,False,34.6
+Llama 3.2 1B,number_only,80,True,math-07,True,False,False,151.5
+Llama 3.2 1B,number_only,80,True,math-08,True,False,False,25.7
+Llama 3.2 1B,number_only,256,False,math-01,True,False,False,26
+Llama 3.2 1B,number_only,256,False,math-02,True,False,False,38.6
+Llama 3.2 1B,number_only,256,False,math-03,True,False,False,26
+Llama 3.2 1B,number_only,256,False,math-04,True,False,False,34.8
+Llama 3.2 1B,number_only,256,False,math-05,True,False,False,38.5
+Llama 3.2 1B,number_only,256,False,math-06,True,False,False,34.5
+Llama 3.2 1B,number_only,256,False,math-07,True,False,False,155
+Llama 3.2 1B,number_only,256,False,math-08,True,False,False,25.6
+Llama 3.2 1B,calculation,80,False,math-01,True,True,False,355.7
+Llama 3.2 1B,calculation,80,False,math-02,True,False,True,388.4
+Llama 3.2 1B,calculation,80,False,math-03,True,False,True,391.4
+Llama 3.2 1B,calculation,80,False,math-04,True,False,True,375.6
+Llama 3.2 1B,calculation,80,False,math-05,True,False,True,378.3
+Llama 3.2 1B,calculation,80,False,math-06,True,False,True,361
+Llama 3.2 1B,calculation,80,False,math-07,True,False,True,367.9
+Llama 3.2 1B,calculation,80,False,math-08,True,False,True,396.5
+Llama 3.2 1B,calculation,256,False,math-01,True,True,False,348.6
+Llama 3.2 1B,calculation,256,False,math-02,True,False,False,409.4
+Llama 3.2 1B,calculation,256,False,math-03,True,False,False,718.6
+Llama 3.2 1B,calculation,256,False,math-04,True,False,False,673.3
+Llama 3.2 1B,calculation,256,False,math-05,True,True,False,441.6
+Llama 3.2 1B,calculation,256,False,math-06,True,False,False,773.3
+Llama 3.2 1B,calculation,256,False,math-07,True,True,False,1165.7
+Llama 3.2 1B,calculation,256,False,math-08,True,True,False,717.3

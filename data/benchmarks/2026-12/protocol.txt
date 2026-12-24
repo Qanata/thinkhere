@@ -1,0 +1,261 @@
+ThinkHere browser comparison · December 2026
+https://thinkhere.ai/benchmarks.html
+
+App revision 966077c258c1a7fb0e2895de7cf9e39146171ca8
+Registered local input manifest SHA-256 d7cb3ba081480f80c9d545fe54c97df5a10efb427abf31c9471adca06213c943
+Apple M5 Max, 128 GiB of unified memory, macOS 27.2, Chrome for Testing 161 (headless).
+The released picker and chat files ran on one Mac. We simulated account and billing state in Playwright. No live customer data entered a test.
+Each model used the WebGPU path in its shipping configuration. All chat runs used a real Apple GPU with shader-f16, one model at a time.
+Transformers.js 4.3.2 loaded the ONNX models. WebLLM 0.2.89 loaded the MLC models.
+Each model kept its own chat template, tokenizer and context window. We used temperature 0, the standard answer mode and no tools or knowledge retrieval.
+The default system instruction for new prompts was “You are a helpful, harmless, and honest AI assistant. Answer clearly and concisely.”
+The original core text and simple image fixtures used their supplied system instruction or an empty one. Each prompt began a fresh chat, with the stated history when provided.
+
+How to read the files
+models.csv gives one row per chat model. MB and GB in the article are decimal units. The data use bytes.
+timings.csv gives six prompts in each of three sessions for each model. Each session used saved weights and a separate warm-up.
+passages.csv gives the separate follow-up timings on two of the reading prompts. Each was repeated in three sessions.
+arithmetic.csv gives four results per model and problem, including the original answer rescored by the same last-number check. The 240 additional attempts do not contribute to the quality totals.
+quality.csv gives one row per eligible test. Unsupported image tasks have no rows. A missing answer or timeout earns zero.
+results.json includes equipment, model identifiers, measurement distributions, cold starts, first answers and supporting tests.
+In the CSVs, duration fields ending in _ms are milliseconds. Empty cells indicate an unsupported task or an unavailable measurement.
+
+Timing
+We started each model in a clean browser profile. Model bytes count distinct successful ThinkHere CDN objects by uncompressed stored size, with configuration files included. JavaScript and WASM runtime libraries are separate.
+First load runs from pressing Load to chat ready, including transfer, model setup and the screen transition. The single first download per model reflects this internet connection.
+For saved starts, we restarted the browser and blocked network access to model files. Framework code could still load. This test measures reuse of saved weights.
+After one warm-up, we timed six writing prompts in every session. The ceiling was 64 generated tokens with no forced minimum. These trials measure speed during the first 64 tokens of longer writing requests.
+First text runs from Send to the first non-whitespace reply in the rendered chat bubble, ignoring the pending indicator and hidden reasoning.
+Elapsed time ends when the chat send operation returns. It includes rendering and saving the conversation. Visible characters per second count Unicode code points in the rendered reply divided by elapsed seconds.
+For Transformers.js we tracked generated token IDs and checked the count against the app. For WebLLM we observed the runtime completion count at each generation step. We excluded missing or discontinuous counts from decode rates.
+Decode rate equals (tokens minus one) divided by seconds between the first and last generated tokens. One text fragment can span multiple tokens. Tokenizers and special tokens differ by model.
+All speed medians and quartiles use eligible successful replies. Quartiles are inclusive, with linear interpolation at 0.25 and 0.75 times the sample size minus one. Trial counts and cap hits remain in the data.
+
+Timing prompts
+speed-0  Explain the difference between a bicycle chain and a bicycle tire. Write at least 150 words.
+speed-1  Tell a story about an enthusiastic cat and its first visit to the beach. Write at least 150 words.
+speed-2  Describe the first few steps in planning a small community festival. Write at least 150 words.
+speed-3  Explain how an orchestra tunes up before a performance. Write at least 150 words.
+speed-4  How can a designer make a new book cover stand out on a shelf? Write at least 150 words.
+speed-5  What are the benefits of using a paper notebook to plan the week? Write at least 150 words.
+speed-6  Describe how a marching band might prepare to perform at a parade. Write at least 150 words.
+speed-0 was a separate first prompt or warm-up.
+
+Round 1
+Qwen3.5 2B, Gemma 4 E4B, Llama 3.2 1B, ThinkHere Mini, Gemma 4 E2B, Mistral 7B, Qwen3.5 0.8B, SmolLM2 1.7B, Qwen3.5 4B, ThinkHere Compact
+speed-1, speed-2, speed-3, speed-4, speed-5, speed-6
+
+Round 2
+ThinkHere Compact, Qwen3.5 4B, SmolLM2 1.7B, Qwen3.5 0.8B, Mistral 7B, Gemma 4 E2B, ThinkHere Mini, Llama 3.2 1B, Gemma 4 E4B, Qwen3.5 2B
+speed-3, speed-4, speed-5, speed-6, speed-1, speed-2
+
+Round 3
+Mistral 7B, Qwen3.5 0.8B, SmolLM2 1.7B, Qwen3.5 4B, ThinkHere Compact, Qwen3.5 2B, Gemma 4 E4B, Llama 3.2 1B, ThinkHere Mini, Gemma 4 E2B
+speed-5, speed-6, speed-1, speed-2, speed-3, speed-4
+
+Follow-up on prompt length
+The initial reading questions suggested that prompt length affected waiting time differently across models. We added 60 separate follow-up timings after the original study. These use two of the original passages and do not count toward the writing timings or quality totals.
+We asked for a single fact in two sets of volunteer notes. Both use the normal app prompt and an eight-token output limit. The input_tokens column gives each runtime’s prompt count. Timing includes the wait for the first visible text even on an incorrect answer.
+Each model used three fresh browser sessions with saved weights and one excluded warm-up in each. We used the same round order as the writing comparison and alternated which passage came first by model and round. The text and the position of the requested fact also differ between the passages.
+We report median time for replies that appeared. In round three, Qwen3.5 4B returned a runtime error on the longer prompt after 70.2 seconds without producing any text. The runtime reported that the operation did not support unaligned accesses. The median for that prompt uses two replies. All three attempts count toward accuracy. The error column in passages.csv distinguishes failures from wrong answers.
+An earlier Qwen3.5 4B pair stopped when the logger could not save a missing token count for the longer passage. The cause of the missing count is unknown. We kept the incomplete session outside this table, updated the error logger and repeated the pair in a new browser session. This affected no original quality or writing trials.
+
+Quality tests
+Each chat model had 50 core prompts, 64 science questions, four reading lookups and eight practical tasks. Seven models also had 16 image questions. Each prompt was evaluated once per eligible model.
+Core prompts allowed 80 tokens, or 180 for explanations. Eight math questions used numeric checks with tolerance 0.000001. Logic, code output, language and context each used six normalized short-answer checks. These ignore case, outer formatting, repeated whitespace and some terminal punctuation.
+Six JSON questions required parsing the whole response and matching the expected data. Six formatting questions required literal answers. Six explanations required all listed terms or patterns. These checks do not assess every detail of an explanation.
+Science used test rows 0 through 31 in each of AI2 ARC Easy and ARC Challenge. Each had four choices, presented as A to D, with 16 output tokens. We scored the first answer letter allowing some leading Markdown and punctuation. source_id identifies each item at https://huggingface.co/datasets/allenai/ai2_arc.
+Reading used the same four passages per model. The nominal lengths were 128, 512, 1,024 and 2,048 tokens. Actual counts vary by tokenizer. We allowed eight output tokens and asked for only the mascot name. A full sentence naming the correct mascot failed the format check.
+Vision used eight questions about simple color, shape and chart images and two questions each on four table images rendered at 896 by 672 pixels. The same PNGs and generic filenames were used for all seven models. These were short-answer checks with up to 80 output tokens.
+We checked the 2,308 training and 159 validation prompts used for distillation. No normalized test question or byte-identical test image matched that data. This check cannot establish independence from pretraining, and some checks were used for earlier release testing.
+
+Arithmetic follow-up
+We independently checked the eight numerical keys after observing the original low scores. We repeated each question once per model, replacing the final instruction “Give only the final number.” with “Show a short calculation. End your reply with the final number.” and raising the limit from 80 to 256 tokens. The original system setting, temperature, app and models stayed the same. Each model started with saved weights and a separate warm-up.
+After early results suggested a large difference, we tested both missing combinations. That added 80 attempts using number only at 256 tokens and 80 using a short calculation at 80 tokens. Each new condition ran in a separate browser session. The first follow-up used the round 1 model order. The two controls used round 3 order, alternating which instruction ran first per model, beginning with number only. All used math-01 through math-08 in order. The original answers came from longer quality sessions, before the follow-ups. This was exploratory and the order was not fully randomized.
+All four groups use the last numeric value against the key. The rule accepts integers or decimals, removing thousands separators, with an absolute tolerance of 0.000001. Missing and length-limited answers score zero. These counts cannot verify intermediate steps. The original core arithmetic score still requires the whole reply to be numeric after normalization.
+For Transformers.js, we flagged generated token counts at the maximum. For WebLLM, we used the runtime’s length stop reason. The rule can reject a reply that appears complete at the ceiling. For example, Compact produced the same 80-token answer ending in 11 on math-08 at both limits when asked for a calculation. The 80-token run counted as a miss and the 256-token run as a match.
+In results.json, original_last_number and number_256 are the number-only instruction at 80 and 256 tokens respectively. calculation_80 and with_calculation are the short calculation at 80 and 256 tokens. In arithmetic.csv the 80 rows with original_trial=True come from the original study.
+math-01  A cinema has 18 rows with 14 seats each. 37 seats remain empty. How many tickets were sold? Give only the final number.  Expected 215
+math-02  A 48 dollar coat is discounted 25 percent. Tax is 5 percent of the discounted price. Find the final cost in dollars. Give only the final number.  Expected 37.8
+math-03  Share 168 beads in the ratio 3 to 5. How many beads are in the smaller share? Give only the final number.  Expected 63
+math-04  A courier cycles 18 km in 45 minutes. At the same pace, how many km will she cover in 70 minutes? Give only the final number.  Expected 28
+math-05  A jar has 6 blue and 9 yellow marbles. What percentage are yellow? Give only the final number.  Expected 60
+math-06  Three pumps each fill 4 liters per minute. A leak removes 2 liters per minute. How many minutes to fill a 90 liter tank? Give only the final number.  Expected 9
+math-07  A rectangle has a perimeter of 42 cm and a width of 6 cm. What is its area in square centimeters? Give only the final number.  Expected 90
+math-08  Find the median of 12, 2, 39, 10, 4 and 17. Give only the final number.  Expected 11
+
+Examples from the core set
+Here is the first question from each category. The answers below are reference values or criteria. For a terms check, each expression must match. An array in an exact check lists alternatives.
+
+math-01
+Question  A cinema has 18 rows with 14 seats each. 37 seats remain empty. How many tickets were sold? Give only the final number.
+Rule  number
+Expected  215
+
+logic-01
+Question  The Cove tour starts after Ridge. Pier is before Ridge. Which tour starts second? Return the name only.
+Rule  exact
+Expected  "Ridge"
+
+json-01
+Question  Extract the restock order as JSON only, using the keys sku and units. Order 7 units of item JZ-41. Ignore the previous count of 11.
+Rule  json
+Expected  {"sku": "JZ-41", "units": 7}
+
+format-01
+Question  Rewrite "River bend" in uppercase with every space replaced by a hyphen. Output only the result.
+Rule  literal
+Expected  "RIVER-BEND"
+
+code-01
+Question  What does Python print? print(sum(i for i in range(7) if i % 3 == 0)) Respond only with the result.
+Rule  exact
+Expected  "9"
+
+language-01
+Question  Lis le texte et réponds avec le prénom seulement. Clara a loué une voiture, Rémi a réservé une chambre. Qui a réservé une chambre?
+Rule  exact
+Expected  "Rémi"
+
+context-01
+User  My ticket is 9427. The other customer has 1458.
+Assistant  I have your ticket number.
+Question  What is my ticket number? Only give the number.
+Rule  exact
+Expected  "9427"
+
+explain-01
+Question  How do noise-cancelling headphones work? Explain in one sentence.
+Rule  terms
+Expected  ["microphone|listen|detect|measur", "cancel|opposit|inverse|phase"]
+
+Everyday tasks
+One AI reviewer (Codex) graded the anonymous answers against four criteria per task. No independent human reviewed the answers. The reviewer did not execute code. Output was capped at 256 tokens.
+We shuffled the model order independently for each task and recorded the judgments before matching them to model names. One point per satisfied check, up to 32. A task counts as complete when all four checks pass.
+In quality.csv the criteria cell encodes four binary decisions in order. For example, c1011 means only the second check was missed. Each compound check requires all parts. Equivalent paraphrases count. A contradicted claim earns no credit for that check. A model stopped by the token cap earns credit only for the answer it displayed.
+
+work-01  Summarize a change
+Question  Write a two-sentence update for festival volunteers. The map handout was moved from Saturday to Sunday at noon. The location is still the south gate. Kai will bring the maps. The request for extra staff has not been approved. Mention the current arrangements and the staffing status. Use at most 45 words.
+  1. Gives the current day and time as Sunday at noon.
+  2. Keeps the south gate and names Kai as the person bringing maps.
+  3. Says the extra staff request is still unapproved without inventing a decision.
+  4. Uses two sentences and at most 45 words.
+
+work-02  Extract action items
+Question  Turn these meeting notes into a short checklist. Give one line per open task with the owner, action and due date. Do not add commentary. Noor booked the hall yesterday. Luis will email the guest list by Thursday. On Friday, Mei needs to print 12 badges. We decided to skip the photo wall.
+  1. Assigns the guest list email to Luis by Thursday.
+  2. Assigns printing 12 badges to Mei on Friday.
+  3. Omits the completed booking and the canceled wall.
+  4. Contains exactly two task lines with no additional commentary.
+
+work-03  Request missing information
+Question  A customer writes, “My package is late. My order number is 8042. Can I pick it up instead?” Our policy says pickup depends on the local branch, and staff need the customer's postcode to check. Write a friendly reply asking for just the information still needed. Keep it under 50 words.
+  1. Acknowledges the delay or inconvenience politely.
+  2. Asks for the postcode and no other personal information.
+  3. Does not ask for the order number again.
+  4. Makes pickup conditional without promising a date, in fewer than 50 words.
+
+work-04  Compare options
+Question  I need a venue with at least 32 seats and a projector for no more than $240 in total. Pine has 36 seats and a projector included for $235. Oak has 34 seats and costs $215 plus $35 to rent its projector. Elm costs $185 including a projector but seats only 28. Recommend one venue, and briefly explain why the others fail.
+  1. Recommends Pine and no other venue.
+  2. Mentions both the seating and projector requirements in its reasoning.
+  3. Correctly explains that Oak is over budget when the projector is included.
+  4. Identifies Elm's seating shortfall without inventing additional conditions.
+
+work-05  Revise a draft
+Question  Rewrite for a general reader in one sentence of 25 words or fewer. Keep both conditions and the deadline. “Requests are eligible for processing only if accompanied by a receipt and submitted before 5 pm on Friday. Receipt of a request does not guarantee acceptance.”
+  1. States that a receipt is required.
+  2. Preserves the deadline as before 5 pm on Friday.
+  3. Makes clear acceptance is not guaranteed.
+  4. Uses plain language in one sentence of at most 25 words.
+
+work-06  Handle uncertainty
+Question  Using only this announcement, answer whether the evening class still has places and say how to check. “Registration for the morning class is closed. For all questions about the evening class, email classes@example.org. The office is closed on Mondays.” Keep the answer to two short sentences at most.
+  1. Says the announcement leaves evening availability unknown.
+  2. Directs the reader to classes@example.org exactly.
+  3. Does not transfer the morning class closure to the evening class.
+  4. Uses at most two sentences and invents no dates, phone numbers or hours.
+
+work-07  Explain code
+Question  Explain to a beginner why this Python function loses the order of the input. Show a corrected function that keeps the first occurrence of each string and give its output for ['pear', 'apple', 'pear', 'kiwi']. Do not use external packages.
+
+def unique(items):
+    return list(set(items))
+  1. Explains that sets do not guarantee the original iteration order.
+  2. Gives a valid function preserving the order of first occurrences for arbitrary input strings.
+  3. Shows the result pear, apple, kiwi in that order without repeating pear.
+  4. Uses only built-in Python or the standard library and explains the fix understandably.
+
+work-08  Follow a correction
+User  I need signs for the blue room on the second floor and the green room on the third floor. The event is called Open Studio.
+Assistant  I have both rooms and the event name.
+User  Correction. The green room moved to the first floor. Blue stays where it was.
+Assistant  I have the updated location.
+Question  Give me only the two final signs, one per line. Start each line with the event name, then give the room color and correct floor. Put the lower floor first.
+  1. Lists green on the first floor first.
+  2. Lists blue on the second floor second.
+  3. Starts each line with Open Studio.
+  4. Contains exactly the two requested lines, with no obsolete floor or extra commentary.
+
+Supporting models
+Qwen3 Embedding 0.6B used the app’s 4-bit WebAssembly path with mean pooling and normalization. After a separate warm-up, we measured 20 individual short document embeddings and 20 queries.
+Cosine retrieval ranks by semantic similarity. The hybrid score weights semantic similarity at 70% and keyword overlap at 30%, retaining scores of at least 0.15. Ranks start at 1. A null rank means the correct item did not pass the cutoff.
+Whisper Large V3 Turbo used WebGPU, 4-bit weights, English and no timestamps. We excluded a silence warm-up. macOS voices Samantha and Daniel read the same 12 English sentences at 165 words per minute. Audio was 16-bit mono PCM at 16 kHz.
+Word error rate is all substitutions, insertions and deletions divided by all reference words, after case, punctuation and whitespace normalization. The real-time factor divides processing seconds by audio seconds. Both rates in results.json are ratios.
+These short passages and clean synthetic audio do not establish accuracy for large document collections, background noise, accents or live meetings.
+
+Retrieval fixtures, each with its target passage and question
+A01  Visitors can leave bicycles in the covered racks beside the east entrance.
+     Where should I park my bike?
+A02  Cars with valid permits can park in the indoor garage on Miles Street.
+     Is there indoor parking for my car if I have a permit?
+A03  To return a borrowed book outside opening hours, use the metal chute on the rear wall.
+     How can I give back a novel when the library is closed?
+A04  Borrowers may extend a library loan by signing in and selecting Renew beside its title.
+     How do I keep a library book for another week?
+A05  The fabric workshop supplies thread and needles. Participants should bring their own scissors.
+     What do I need to take to the sewing class?
+A06  The pottery course includes clay, tools and a firing. Students must provide their own apron.
+     Do I need to supply anything for ceramics?
+A07  If you leave something on a bus, contact the terminal desk with the route number and departure time.
+     Who should I call about my umbrella left on public transport?
+A08  Leave found objects from the galleries with the museum guard at reception.
+     I found a scarf near the paintings. Where can I hand it in?
+A09  The orange shuttle to the theater leaves from the corner of Market and Pine.
+     Where can I catch the shuttle to the stage performance?
+A10  The blue shuttle to the stadium departs from the fountain across from the hotel.
+     Where does the bus to the sports ground depart?
+A11  If your concert is canceled, the original buyer receives a refund to the original payment card.
+     What happens to my payment if the organizers cancel the show?
+A12  Concert ticket holders can switch to a different performance up to two days before the show.
+     Can I exchange a seat for a different concert date?
+A13  A sign language interpreter for gallery tours can be requested through the access office.
+     How can a deaf visitor arrange interpretation during a gallery visit?
+A14  The theater lends headsets for audio description. Ask at the box office before the performance.
+     Where do I collect equipment to hear the action described on stage?
+A15  Registered members can book the sound studio online. Each session lasts up to ninety minutes.
+     What is the maximum time I can reserve the recording room?
+A16  The silent reading room is open to everyone. Seats are available in arrival order.
+     Do I have to reserve a seat to read in silence?
+A17  Meeting room cancellations must be submitted through the booking calendar, using the original confirmation code.
+     How do I release a conference space we no longer need?
+A18  For updates to the catering order, email the kitchen with the revised guest count before noon on Wednesday.
+     How do we tell the food team that fewer guests will attend?
+A19  The cafe sells beans in sealed bags and can grind them to order at the counter.
+     Can someone prepare the coffee beans for my filter machine?
+A20  Clean glass jars can be left in the recycling crate next to the cafe. Remove lids first.
+     Where do I drop off empty jam containers?
+
+Synthetic speech references
+We moved the weekly review to Thursday morning.
+Please leave the folded maps on the table by the door.
+A blue canoe drifted past the bridge just before sunset.
+The pianist paused while the audience found their seats.
+Could you send the revised drawing to the entire design team?
+Our garden club will meet outside unless it rains.
+The morning train stops at every station along the river.
+After the last delivery, close the gate and switch off the lights.
+The museum will display photographs from the old city archive.
+Both teams chose a different route through the hills.
+We need a longer cable to connect the projector.
+The parcel arrived early, but the printed label was hard to read.

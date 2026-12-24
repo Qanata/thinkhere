@@ -1,0 +1,181 @@
+model,round,order,prompt,answered,timed_out,hit_limit,verified_stream,elapsed_ms,first_text_ms,visible_characters,characters_per_second,tokens,first_token_ms,last_token_ms,decode_tokens_per_second
+ThinkHere Mini,round1,1,speed-1,True,False,True,True,1004.6,144.4,261,259.8049,64,117.3,1001.6,71.2428
+ThinkHere Mini,round1,2,speed-2,True,False,True,True,1073.5,154,249,231.9516,64,117.3,1072.1,65.9824
+ThinkHere Mini,round1,3,speed-3,True,False,True,True,1054.5,139.7,348,330.0142,64,121.5,1053.4,67.6038
+ThinkHere Mini,round1,4,speed-4,True,False,True,True,1065.7,156,293,274.9367,64,120.6,1063,66.8506
+ThinkHere Mini,round1,5,speed-5,True,False,True,True,1165.3,134.6,317,272.033,64,116.8,1133.2,61.9835
+ThinkHere Mini,round1,6,speed-6,True,False,True,True,1094.1,189.1,344,314.4137,64,171.4,1092.6,68.3891
+ThinkHere Mini,round2,1,speed-3,True,False,True,True,1057.7,138.5,348,329.0158,64,120.7,1055.3,67.4085
+ThinkHere Mini,round2,2,speed-4,True,False,True,True,1057.4,151.3,293,277.0948,64,115.8,1055.8,67.0213
+ThinkHere Mini,round2,3,speed-5,True,False,True,True,1021.6,133.1,317,310.2976,64,116,1020.4,69.6594
+ThinkHere Mini,round2,4,speed-6,True,False,True,True,1053,133.9,344,326.6857,64,116.1,1050.8,67.4013
+ThinkHere Mini,round2,5,speed-1,True,False,True,True,1155.4,154.9,261,225.8958,64,119.7,1122.8,62.8053
+ThinkHere Mini,round2,6,speed-2,True,False,True,True,1073.8,195.2,249,231.8868,64,160.7,1072.4,69.1017
+ThinkHere Mini,round3,1,speed-5,True,False,True,True,1047.3,139.6,317,302.6831,64,121.9,1044.9,68.2557
+ThinkHere Mini,round3,2,speed-6,True,False,True,True,1040.2,135.3,344,330.7056,64,117.7,1039,68.3816
+ThinkHere Mini,round3,3,speed-1,True,False,True,True,1030.7,156.5,261,253.226,64,120.5,1029.5,69.3069
+ThinkHere Mini,round3,4,speed-2,True,False,True,True,1039.1,156.2,249,239.6304,64,121,1036.4,68.8224
+ThinkHere Mini,round3,5,speed-3,True,False,True,True,1258.4,140.5,348,276.5416,64,122.9,1256.8,55.5605
+ThinkHere Mini,round3,6,speed-4,True,False,True,True,1025.7,153.3,293,285.6586,64,118.3,1024.5,69.5211
+ThinkHere Compact,round1,1,speed-1,True,False,True,True,1396.5,226,288,206.2299,64,149.1,1394.8,50.574
+ThinkHere Compact,round1,2,speed-2,True,False,True,True,1486.7,185.2,264,177.5745,64,146.3,1484.9,47.0641
+ThinkHere Compact,round1,3,speed-3,True,False,True,True,1384.5,206.2,326,235.4641,64,148.7,1383,51.0411
+ThinkHere Compact,round1,4,speed-4,True,False,True,True,1381,161.8,325,235.3367,64,142.5,1379.8,50.9173
+ThinkHere Compact,round1,5,speed-5,True,False,True,True,1383.4,163.7,361,260.9513,64,144.4,1381.1,50.942
+ThinkHere Compact,round1,6,speed-6,True,False,True,True,1514.5,167.2,307,202.7072,64,147.3,1513,46.1302
+ThinkHere Compact,round2,1,speed-3,True,False,True,True,1450.3,207.2,326,224.7811,64,149.3,1448.8,48.4802
+ThinkHere Compact,round2,2,speed-4,True,False,True,True,1380.7,164.9,325,235.3878,64,145.5,1379.2,51.0659
+ThinkHere Compact,round2,3,speed-5,True,False,True,True,1382.1,162.6,361,261.1967,64,143.5,1379.2,50.9832
+ThinkHere Compact,round2,4,speed-6,True,False,True,True,1376.6,164.2,307,223.0132,64,144.9,1375,51.2153
+ThinkHere Compact,round2,5,speed-1,True,False,True,True,1368.5,217.4,288,210.4494,64,140.4,1367,51.3615
+ThinkHere Compact,round2,6,speed-2,True,False,True,True,1385.4,185.7,264,190.5587,64,147.5,1382.9,50.9956
+ThinkHere Compact,round3,1,speed-5,True,False,True,True,1454.1,168.7,361,248.2635,64,149.4,1452.5,48.3463
+ThinkHere Compact,round3,2,speed-6,True,False,True,True,1381.3,168.5,307,222.2544,64,149,1379.6,51.1945
+ThinkHere Compact,round3,3,speed-1,True,False,True,True,1382.2,222.5,288,208.3635,64,145.5,1380.7,51.0039
+ThinkHere Compact,round3,4,speed-2,True,False,True,True,1394.6,182.9,264,189.3016,64,143.3,1393.2,50.404
+ThinkHere Compact,round3,5,speed-3,True,False,True,True,1382.3,203.7,326,235.8388,64,145.1,1380.8,50.9832
+ThinkHere Compact,round3,6,speed-4,True,False,True,True,1375.5,163.2,325,236.2777,64,143.4,1374.3,51.1821
+Gemma 4 E2B,round1,1,speed-1,True,False,True,True,785.8,105.9,269,342.3263,64,60.5,784.1,87.0647
+Gemma 4 E2B,round1,2,speed-2,True,False,True,True,776.3,71.7,297,382.5841,64,59.2,774.5,88.0749
+Gemma 4 E2B,round1,3,speed-3,True,False,True,True,784.8,103.5,355,452.3445,64,59.7,783.7,87.0166
+Gemma 4 E2B,round1,4,speed-4,True,False,True,True,788,75.4,324,411.1675,64,63.5,786.4,87.149
+Gemma 4 E2B,round1,5,speed-5,True,False,True,True,775.2,72.5,341,439.8865,64,60.4,774,88.2848
+Gemma 4 E2B,round1,6,speed-6,True,False,True,True,779.3,71.5,373,478.6347,64,60,778.3,87.7071
+Gemma 4 E2B,round2,1,speed-3,True,False,True,True,773,101.4,355,459.2497,64,58.9,771.8,88.3714
+Gemma 4 E2B,round2,2,speed-4,True,False,True,True,772.6,71.9,324,419.3632,64,60.4,771,88.6575
+Gemma 4 E2B,round2,3,speed-5,True,False,True,True,753.9,72.2,341,452.3146,64,60.4,752.7,91.001
+Gemma 4 E2B,round2,4,speed-6,True,False,True,True,756,74.9,373,493.3862,64,63,754.9,91.0536
+Gemma 4 E2B,round2,5,speed-1,True,False,True,True,763.9,104.9,269,352.1403,64,60.2,762.8,89.667
+Gemma 4 E2B,round2,6,speed-2,True,False,True,True,757.9,70.5,297,391.8723,64,58.9,756.8,90.2708
+Gemma 4 E2B,round3,1,speed-5,True,False,True,True,774.6,72.7,341,440.2272,64,60.9,773.3,88.4335
+Gemma 4 E2B,round3,2,speed-6,True,False,True,True,772.4,72.6,373,482.9104,64,60.7,771.3,88.6575
+Gemma 4 E2B,round3,3,speed-1,True,False,True,True,770.8,103.6,269,348.9881,64,60,769.6,88.7824
+Gemma 4 E2B,round3,4,speed-2,True,False,True,True,772.7,73.9,297,384.3665,64,62.2,771.2,88.8575
+Gemma 4 E2B,round3,5,speed-3,True,False,True,True,770.6,102.2,355,460.68,64,58.9,769.5,88.6575
+Gemma 4 E2B,round3,6,speed-4,True,False,True,True,758.7,72.3,324,427.0463,64,60.4,757.6,90.3614
+Gemma 4 E4B,round1,1,speed-1,True,False,True,True,1084.4,125.6,284,261.896,64,94.3,1082.8,63.7329
+Gemma 4 E4B,round1,2,speed-2,True,False,True,True,1077.8,106.9,321,297.8289,64,91.2,1076.6,63.9334
+Gemma 4 E4B,round1,3,speed-3,True,False,True,True,1080.4,106.6,356,329.5076,64,91.2,1078.9,63.7845
+Gemma 4 E4B,round1,4,speed-4,True,False,True,True,1084.9,109.6,301,277.4449,64,94.1,1083.3,63.6878
+Gemma 4 E4B,round1,5,speed-5,True,False,True,True,1099.5,109.8,358,325.6025,64,93.5,1097.9,62.724
+Gemma 4 E4B,round1,6,speed-6,True,False,True,True,1085.1,108.8,341,314.2568,64,93.1,1083.9,63.585
+Gemma 4 E4B,round2,1,speed-3,True,False,True,True,1073.3,107.7,356,331.6873,64,91.8,1071.6,64.2988
+Gemma 4 E4B,round2,2,speed-4,True,False,True,True,1086.7,109.6,301,276.9854,64,94.1,1085.1,63.5721
+Gemma 4 E4B,round2,3,speed-5,True,False,True,True,1089.9,109.7,358,328.4705,64,93.9,1088.4,63.3484
+Gemma 4 E4B,round2,4,speed-6,True,False,True,True,1087,108.8,341,313.7075,64,93.1,1085.6,63.4761
+Gemma 4 E4B,round2,5,speed-1,True,False,True,True,1071.9,123.9,284,264.9501,64,93.5,1070.6,64.4765
+Gemma 4 E4B,round2,6,speed-2,True,False,True,True,1075.6,107,321,298.4381,64,90.9,1074.5,64.0504
+Gemma 4 E4B,round3,1,speed-5,True,False,True,True,1102.9,110.7,358,324.5988,64,94.6,1101.1,62.5931
+Gemma 4 E4B,round3,2,speed-6,True,False,True,True,1097.2,109.5,341,310.7911,64,93.4,1095.9,62.8429
+Gemma 4 E4B,round3,3,speed-1,True,False,True,True,1088.3,126.7,284,260.9575,64,93.9,1086.7,63.4569
+Gemma 4 E4B,round3,4,speed-2,True,False,True,True,1085.2,106.7,321,295.798,64,90.7,1084,63.4249
+Gemma 4 E4B,round3,5,speed-3,True,False,True,True,1080.1,106.6,356,329.5991,64,90.9,1078.7,63.7781
+Gemma 4 E4B,round3,6,speed-4,True,False,True,True,1086.3,111.1,301,277.0874,64,94.1,1084.7,63.5978
+Qwen3.5 0.8B,round1,1,speed-1,True,False,True,True,1836.2,1120.5,278,151.3996,64,1101.9,1835,85.9364
+Qwen3.5 0.8B,round1,2,speed-2,True,False,True,True,1860.8,1123.5,324,174.1187,64,1105.2,1859.6,83.5101
+Qwen3.5 0.8B,round1,3,speed-3,True,False,True,True,1824.6,1091.5,305,167.1599,64,1074.8,1823.2,84.1796
+Qwen3.5 0.8B,round1,4,speed-4,True,False,True,True,2040.4,1312.3,338,165.6538,64,1292.5,2039.2,84.3712
+Qwen3.5 0.8B,round1,5,speed-5,True,False,True,True,1787.1,1092.9,349,195.2885,64,1075.9,1785.9,88.7324
+Qwen3.5 0.8B,round1,6,speed-6,True,False,True,True,1870.4,1178.6,333,178.0368,64,1161.9,1869.2,89.0711
+Qwen3.5 0.8B,round2,1,speed-3,True,False,True,True,1796.6,1070.9,305,169.7651,64,1055,1795.3,85.1006
+Qwen3.5 0.8B,round2,2,speed-4,True,False,True,True,1869.4,1124.3,338,180.8067,64,1107.6,1868.3,82.8185
+Qwen3.5 0.8B,round2,3,speed-5,True,False,True,True,1890.9,1144.9,349,184.5682,64,1125.3,1889.7,82.4176
+Qwen3.5 0.8B,round2,4,speed-6,True,False,True,True,2031.7,1292.1,333,163.9022,64,1272.8,2030,83.2013
+Qwen3.5 0.8B,round2,5,speed-1,True,False,True,True,1868.1,1100,278,148.8143,64,1080.9,1866.7,80.1731
+Qwen3.5 0.8B,round2,6,speed-2,True,False,True,True,1802.6,1104.6,324,179.7404,64,1088,1801.5,88.2971
+Qwen3.5 0.8B,round3,1,speed-5,True,False,True,True,1873.8,1128.8,349,186.2525,64,1112,1872.6,82.8293
+Qwen3.5 0.8B,round3,2,speed-6,True,False,True,True,1833.2,1115.9,333,181.6496,64,1097.5,1831.4,85.8428
+Qwen3.5 0.8B,round3,3,speed-1,True,False,True,True,1816.7,1101.4,278,153.0247,64,1089,1815.2,86.753
+Qwen3.5 0.8B,round3,4,speed-2,True,False,True,True,1949.4,1241.1,324,166.205,64,1222.5,1947.9,86.8486
+Qwen3.5 0.8B,round3,5,speed-3,True,False,True,True,1761.7,1034.3,305,173.1282,64,1017.7,1737.4,87.5365
+Qwen3.5 0.8B,round3,6,speed-4,True,False,True,True,1853.6,1148.5,338,182.3479,64,1129.7,1852.6,87.149
+Qwen3.5 2B,round1,1,speed-1,True,False,True,True,1909.3,1189.2,301,157.6494,64,1138.8,1908.1,81.8926
+Qwen3.5 2B,round1,2,speed-2,True,False,True,True,1858.8,1111.8,384,206.5849,64,1094.1,1857.6,82.5147
+Qwen3.5 2B,round1,3,speed-3,True,False,True,True,1807.7,1084.3,329,181.9992,64,1067,1806.4,85.2042
+Qwen3.5 2B,round1,4,speed-4,True,False,True,True,1900.2,1163.4,348,183.1386,64,1141,1898.6,83.1573
+Qwen3.5 2B,round1,5,speed-5,True,False,True,True,1912.4,1156.2,373,195.0429,64,1134.3,1911.2,81.0915
+Qwen3.5 2B,round1,6,speed-6,True,False,True,True,1859.9,1105.1,361,194.0965,64,1087.8,1858.8,81.7121
+Qwen3.5 2B,round2,1,speed-3,True,False,True,True,1869.5,1096.2,329,175.9829,64,1074.7,1868.3,79.3851
+Qwen3.5 2B,round2,2,speed-4,True,False,True,True,1885,1144.4,348,184.6154,64,1126.5,1883.4,83.2342
+Qwen3.5 2B,round2,3,speed-5,True,False,True,True,1908.2,1170.3,373,195.4722,64,1153.3,1907,83.5876
+Qwen3.5 2B,round2,4,speed-6,True,False,True,True,1850.6,1102.8,361,195.0719,64,1083,1849,82.2454
+Qwen3.5 2B,round2,5,speed-1,True,False,True,True,1887.1,1183.1,301,159.504,64,1136.4,1886,84.0448
+Qwen3.5 2B,round2,6,speed-2,True,False,True,True,2046.8,1308.1,384,187.6099,64,1287.9,2045.7,83.1354
+Qwen3.5 2B,round3,1,speed-5,True,False,True,True,1910.1,1152.2,373,195.2777,64,1134.4,1908.9,81.3428
+Qwen3.5 2B,round3,2,speed-6,True,False,True,True,1837.3,1104.4,361,196.484,64,1087.1,1836.1,84.1121
+Qwen3.5 2B,round3,3,speed-1,True,False,True,True,1911.7,1196.5,301,157.4515,64,1142.5,1910.5,82.0312
+Qwen3.5 2B,round3,4,speed-2,True,False,True,True,1829.2,1084.4,384,209.9278,64,1066.4,1827.9,82.7315
+Qwen3.5 2B,round3,5,speed-3,True,False,True,True,1827.2,1071.2,329,180.0569,64,1053.7,1826,81.5745
+Qwen3.5 2B,round3,6,speed-4,True,False,True,True,2107.9,1368.3,348,165.0932,64,1344,2105.2,82.7641
+Qwen3.5 4B,round1,1,speed-1,True,False,True,True,3389.3,2178.6,286,84.3832,64,2078.8,3387.6,48.1357
+Qwen3.5 4B,round1,2,speed-2,True,False,True,True,3345.7,2050.9,379,113.2797,64,2006.2,3343.9,47.0958
+Qwen3.5 4B,round1,3,speed-3,True,False,True,True,3393.1,1996.4,350,103.1505,64,1953,3391.6,43.7926
+Qwen3.5 4B,round1,4,speed-4,True,False,True,True,3447.2,2144.1,335,97.1803,64,2091.9,3445.9,46.5288
+Qwen3.5 4B,round1,5,speed-5,True,False,True,True,3512.1,2134.3,392,111.6141,64,2088.7,3510.5,44.31
+Qwen3.5 4B,round1,6,speed-6,True,False,True,True,3480.2,2105.4,395,113.4992,64,2059.6,3478.6,44.3975
+Qwen3.5 4B,round2,1,speed-3,True,False,True,True,3346.5,2011.9,350,104.5869,64,1966.5,3344.5,45.7184
+Qwen3.5 4B,round2,2,speed-4,True,False,True,True,3392.7,2141.3,335,98.7414,64,2096.2,3391.2,48.6486
+Qwen3.5 4B,round2,3,speed-5,True,False,True,True,3368.3,2089.9,392,116.3792,64,2047.1,3366.9,47.7345
+Qwen3.5 4B,round2,4,speed-6,True,False,True,True,3296.4,1938.4,395,119.8277,64,1894.9,3295.1,44.9936
+Qwen3.5 4B,round2,5,speed-1,True,False,True,True,3433.8,2170.4,286,83.2896,64,2081.8,3432.3,46.6494
+Qwen3.5 4B,round2,6,speed-2,True,False,True,True,3299.4,2037.8,379,114.8694,64,1994.7,3298.2,48.3314
+Qwen3.5 4B,round3,1,speed-5,True,False,True,True,3411.7,2098.7,392,114.8987,64,2052.8,3410.4,46.4054
+Qwen3.5 4B,round3,2,speed-6,True,False,True,True,3337.9,2060.3,395,118.3379,64,2012,3336.7,47.5579
+Qwen3.5 4B,round3,3,speed-1,True,False,True,True,3427.6,2166.2,286,83.4403,64,2075.1,3424.8,46.677
+Qwen3.5 4B,round3,4,speed-2,True,False,True,True,3344.9,2052.8,379,113.3068,64,2003.4,3343.3,47.0184
+Qwen3.5 4B,round3,5,speed-3,True,False,True,True,3284.6,1975.8,350,106.5579,64,1931.1,3283,46.6011
+Qwen3.5 4B,round3,6,speed-4,True,False,True,True,3398.2,2122.6,335,98.5816,64,2071.9,3396.5,47.5615
+SmolLM2 1.7B,round1,1,speed-1,True,False,True,True,349.7,31.4,293,837.861,64,30.3,348.8,197.8022
+SmolLM2 1.7B,round1,2,speed-2,True,False,True,True,338.3,31.3,331,978.4215,64,30.2,337.5,205.0114
+SmolLM2 1.7B,round1,3,speed-3,True,False,True,True,333.2,31,366,1098.4394,64,29.8,332.4,208.1956
+SmolLM2 1.7B,round1,4,speed-4,True,False,True,True,350,31.7,304,868.5714,64,30.6,349,197.8643
+SmolLM2 1.7B,round1,5,speed-5,True,False,True,True,340.6,31.5,327,960.0705,64,30.3,339.8,203.5541
+SmolLM2 1.7B,round1,6,speed-6,True,False,True,True,339.7,30.9,347,1021.4895,64,29.8,338.7,203.9495
+SmolLM2 1.7B,round2,1,speed-3,True,False,True,True,345.5,31.2,366,1059.3343,64,30,344.6,200.2543
+SmolLM2 1.7B,round2,2,speed-4,True,False,True,True,346.9,31.2,304,876.3332,64,30.1,346,199.4302
+SmolLM2 1.7B,round2,3,speed-5,True,False,True,True,359.7,31.9,327,909.0909,64,30.7,358.8,192.0146
+SmolLM2 1.7B,round2,4,speed-6,True,False,True,True,349.6,31.2,347,992.5629,64,30.1,348.9,197.6161
+SmolLM2 1.7B,round2,5,speed-1,True,False,True,True,352.1,31.1,293,832.15,64,30,351.3,196.0784
+SmolLM2 1.7B,round2,6,speed-2,True,False,True,True,352,30.9,331,940.3409,64,29.8,351.1,196.0784
+SmolLM2 1.7B,round3,1,speed-5,True,False,True,True,350.5,31,327,932.9529,64,30.1,349.5,197.2448
+SmolLM2 1.7B,round3,2,speed-6,True,False,True,True,351.1,31.5,347,988.3224,64,30.2,350.1,196.9365
+SmolLM2 1.7B,round3,3,speed-1,True,False,True,True,346.7,31.4,293,845.111,64,30.2,345.9,199.5565
+SmolLM2 1.7B,round3,4,speed-2,True,False,True,True,361.8,31.6,331,914.8701,64,30.3,361,190.505
+SmolLM2 1.7B,round3,5,speed-3,True,False,True,True,346.1,30.6,366,1057.4978,64,29.6,345.2,199.6198
+SmolLM2 1.7B,round3,6,speed-4,True,False,True,True,332.8,30.5,304,913.4615,64,29.6,331.9,208.4022
+Mistral 7B,round1,1,speed-1,True,False,True,True,883.3,92.6,223,252.4624,64,91.4,882.5,79.6359
+Mistral 7B,round1,2,speed-2,True,False,True,True,894.5,92.9,271,302.9625,64,91.6,893.3,78.583
+Mistral 7B,round1,3,speed-3,True,False,True,True,882,92.6,271,307.2562,64,91.5,880.7,79.8277
+Mistral 7B,round1,4,speed-4,True,False,True,True,882.1,93,244,276.6126,64,91.6,881.2,79.7872
+Mistral 7B,round1,5,speed-5,True,False,True,True,888.9,92.6,285,320.621,64,91.2,888,79.0663
+Mistral 7B,round1,6,speed-6,True,False,True,True,879.6,93.2,251,285.357,64,92.1,878.7,80.0915
+Mistral 7B,round2,1,speed-3,True,False,True,True,881.4,92,271,307.4654,64,90.8,880.3,79.7973
+Mistral 7B,round2,2,speed-4,True,False,True,True,887.3,93.2,244,274.9915,64,91.7,886.2,79.2952
+Mistral 7B,round2,3,speed-5,True,False,True,True,876.9,92.6,285,325.0086,64,91.4,876,80.2957
+Mistral 7B,round2,4,speed-6,True,False,True,True,876.1,92.3,251,286.497,64,91.2,875.3,80.3469
+Mistral 7B,round2,5,speed-1,True,False,True,True,880.5,91.7,223,253.2652,64,90.6,879.7,79.8378
+Mistral 7B,round2,6,speed-2,True,False,True,True,919.6,93.2,271,294.6933,64,91.9,918.3,76.2343
+Mistral 7B,round3,1,speed-5,True,False,True,True,899.6,91.4,285,316.8075,64,90.3,898.7,77.9317
+Mistral 7B,round3,2,speed-6,True,False,True,True,886.3,92.5,251,283.1998,64,90.7,885.3,79.2852
+Mistral 7B,round3,3,speed-1,True,False,True,True,883.1,91.1,223,252.5195,64,90,882.2,79.5254
+Mistral 7B,round3,4,speed-2,True,False,True,True,880.5,91.1,271,307.7797,64,90,879.4,79.8074
+Mistral 7B,round3,5,speed-3,True,False,True,True,870.4,91.5,271,311.3511,64,90.4,869.5,80.8625
+Mistral 7B,round3,6,speed-4,True,False,True,True,880.9,91.5,244,276.9894,64,90.3,879.9,79.7872
+Llama 3.2 1B,round1,1,speed-1,True,False,True,True,268.1,21.9,263,980.9772,64,21,267.3,255.7856
+Llama 3.2 1B,round1,2,speed-2,True,False,True,True,269.3,22.4,360,1336.7991,64,21.6,268.5,255.164
+Llama 3.2 1B,round1,3,speed-3,True,False,True,True,259,21.4,373,1440.1544,64,20.6,258.3,265.04
+Llama 3.2 1B,round1,4,speed-4,True,False,True,True,279.4,21.2,310,1109.5204,64,20.4,278.6,243.9969
+Llama 3.2 1B,round1,5,speed-5,True,False,True,True,276.3,22.3,331,1197.9732,64,21.4,275.4,248.0315
+Llama 3.2 1B,round1,6,speed-6,True,False,True,True,253.3,21.3,326,1287.0114,64,20.5,252.5,271.5517
+Llama 3.2 1B,round2,1,speed-3,True,False,True,True,279.7,21.5,373,1333.5717,64,20.6,278.7,244.0914
+Llama 3.2 1B,round2,2,speed-4,True,False,True,True,279.6,22.2,310,1108.7268,64,21.3,278.6,244.8504
+Llama 3.2 1B,round2,3,speed-5,True,False,True,True,277.2,22.4,331,1194.0837,64,21.5,276.2,247.3498
+Llama 3.2 1B,round2,4,speed-6,True,False,True,True,264.1,21.4,326,1234.3809,64,20.5,263.3,259.4728
+Llama 3.2 1B,round2,5,speed-1,True,False,True,True,260.2,20.9,263,1010.761,64,20.3,259.4,263.4881
+Llama 3.2 1B,round2,6,speed-2,True,False,True,True,261.9,21.3,360,1374.5704,64,20.5,260.9,262.0632
+Llama 3.2 1B,round3,1,speed-5,True,False,True,True,274.8,22,331,1204.5124,64,21.1,273.8,249.3075
+Llama 3.2 1B,round3,2,speed-6,True,False,True,True,265.1,21.9,326,1229.7246,64,21,264.3,258.9396
+Llama 3.2 1B,round3,3,speed-1,True,False,True,True,266.8,22,263,985.7571,64,21.2,266,257.3529
+Llama 3.2 1B,round3,4,speed-2,True,False,True,True,276,22.2,360,1304.3478,64,21.3,275.2,248.1292
+Llama 3.2 1B,round3,5,speed-3,True,False,True,True,252.6,21.2,373,1476.6429,64,20.4,251.9,272.1382
+Llama 3.2 1B,round3,6,speed-4,True,False,True,True,263.1,21.3,310,1178.2592,64,20.4,262.3,260.4382

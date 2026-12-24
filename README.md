@@ -18,18 +18,20 @@ Hugging Face links below open the public model cards.
 
 ### Available models
 
+[Compare all ten models](https://thinkhere.ai/benchmarks.html) by download size, time to first text and task performance. The comparison runs without WebGPU and makes no model requests. The [scoring guide](https://thinkhere.ai/data/benchmarks/2026-12/protocol.txt) describes the browser tests, including the separate search and speech results.
+
 | Model | Size | Runtime | Description |
 |-------|------|---------|-------------|
 | [ThinkHere Mini](https://huggingface.co/ipattis/ThinkHere-Mini-Qwen3.5-0.8B-Qwen4-Distill-ONNX-v1) | 813 MB | Transformers.js | Qwen3.5 0.8B for short questions and single images |
 | [ThinkHere Compact](https://huggingface.co/ipattis/ThinkHere-Compact-Qwen3.5-2B-Qwen4-Distill-ONNX-v1) | 2.08 GB | Transformers.js | Qwen3.5 2B for fuller explanations and single images |
-| Gemma 4 E2B | ~3.4 GB | Transformers.js | Google's next-gen multimodal model — text, image & audio, built-in thinking mode |
-| Gemma 4 E4B | ~5.2 GB | Transformers.js | Google's larger multimodal model — enhanced reasoning with thinking mode |
-| Qwen3.5 0.8B | ~873 MB | Transformers.js | Alibaba's tiny multimodal model — text + vision |
-| Qwen3.5 2B | ~2.22 GB | Transformers.js | Alibaba's small multimodal model — great balance of size and quality |
-| Qwen3.5 4B | ~3.8 GB | Transformers.js | Alibaba's mid-range multimodal model — strong multilingual & vision |
-| SmolLM2 1.7B | ~1 GB | WebLLM | Great balance of size and capability |
-| Mistral 7B | ~4.08 GB | WebLLM | Mistral AI's flagship small model — strong reasoning & coding |
-| Llama 3.2 1B | ~700 MB | WebLLM | Meta's compact model |
+| Gemma 4 E2B | ~3.4 GB | Transformers.js | Text and images with optional thinking mode |
+| Gemma 4 E4B | ~5.2 GB | Transformers.js | Text and images with optional thinking mode |
+| Qwen3.5 0.8B | ~873 MB | Transformers.js | Text and images in under 1 GB |
+| Qwen3.5 2B | ~2.22 GB | Transformers.js | Text, images and table reading |
+| Qwen3.5 4B | ~3.8 GB | Transformers.js | Text, images and structured output |
+| SmolLM2 1.7B | ~965 MB | WebLLM | Text chat in the public demo |
+| Mistral 7B | ~4.08 GB | WebLLM | Text and passage lookup |
+| Llama 3.2 1B | ~704 MB | WebLLM | Meta's compact text model |
 
 ### How Mini and Compact were distilled
 
@@ -40,7 +42,7 @@ The original vision encoder stayed fixed. The ONNX export includes calibrated 4-
 ## Features
 
 ### Multimodal input
-Gemma 4 models support image and audio input alongside text. Attach images via the image button, paste from clipboard, or drag and drop onto the chat. Attached images are displayed in the chat and sent directly to the model for on-device processing. Qwen3.5, Mini and Compact also support image input. Mini and Compact accept one image per message.
+Gemma 4, Qwen3.5, Mini and Compact accept text and images in the app. Attach an image using the image button, paste it from the clipboard or drag it onto the chat. Mini and Compact accept one image per message. Pro voice input uses Whisper to transcribe microphone recordings into editable text on the device.
 
 ### Knowledge base (RAG)
 Upload documents (.txt, .md, .json, .csv, and more) to build a local knowledge base. Documents are chunked, embedded using a dedicated embedding model ([Qwen3-Embedding-0.6B](https://huggingface.co/onnx-community/Qwen3-Embedding-0.6B-ONNX)), and stored in IndexedDB — everything stays in your browser. When RAG is enabled, each query triggers a hybrid search (70% semantic similarity + 30% keyword overlap) and the most relevant chunks are injected into the prompt. Toggle RAG on/off from the Knowledge Base section in settings. Documents persist across page reloads; the embedding model is cached after the first download. Chunks are cached in memory after the first retrieval for fast subsequent queries.
@@ -104,7 +106,11 @@ The `.nojekyll` file is included to ensure GitHub Pages serves files as-is witho
 
 ```
 thinkhere/
-├── index.html      # The entire application (HTML + CSS + JS)
+├── index.html      # Public demo and sign-in
+├── benchmarks.html # Static comparison with local filters
+├── data/benchmarks # Dated results, scoring guide and preview chart
+├── css/            # Site and report styles
+├── js/             # Demo and comparison scripts
 ├── favicon.svg     # Browser tab icon
 ├── 404.html        # Custom 404 page for GitHub Pages
 ├── .nojekyll       # Bypasses Jekyll on GitHub Pages

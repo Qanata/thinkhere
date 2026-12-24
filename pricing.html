@@ -482,11 +482,12 @@
     .faq details p {
       padding: 0 20px 18px;
       font-size: 14px;
-      color: var(--text-muted);
+      color: var(--text);
       line-height: 1.7;
     }
 
-    .faq details p a { color: var(--accent); text-decoration: none; }
+    .faq details p a { color: #ffa87d; text-decoration: underline; text-underline-offset: .2em; }
+    [data-theme="light"] .faq details p a { color: #963714; }
 
     /* Closing CTA */
     .closing {
@@ -607,7 +608,7 @@
             <div class="tier-includes">Everything in No account, plus</div>
             <ul class="tier-list">
               <li><span class="check">&#10003;</span>All 10 chat models, including ThinkHere Mini and Compact</li>
-              <li><span class="check">&#10003;</span>Upload images and audio</li>
+              <li><span class="check">&#10003;</span>Attach images to chats</li>
               <li><span class="check">&#10003;</span>Export your conversations</li>
               <li><span class="check">&#10003;</span>Longer conversations without losing track</li>
             </ul>
@@ -693,7 +694,7 @@
                   <td><span class="check">&#10003;</span></td>
                 </tr>
                 <tr>
-                  <td class="feature-name">Image and audio upload</td>
+                  <td class="feature-name">Image attachments with compatible models</td>
                   <td><span class="dash">&ndash;</span></td>
                   <td><span class="check">&#10003;</span></td>
                   <td><span class="check">&#10003;</span></td>
@@ -811,13 +812,15 @@
             <details>
               <summary>Do I need an account to use ThinkHere?</summary>
               <p>No. Open thinkhere.ai in a supported browser and start chatting straight away. A free account
-                unlocks all 10 models, image and audio upload, and conversation export.</p>
+                unlocks all 10 chat models, image attachments with compatible models, and conversation export.
+                Voice transcription is available with Pro.</p>
             </details>
             <details>
               <summary>Do I need Pro for ThinkHere Mini or Compact?</summary>
               <p>No. Both are included with a free account. Mini downloads 813 MB and Compact downloads 2.08 GB.
                 Each can answer questions about text and one image at a time on a compatible WebGPU device.
-                <a href="guide.html#thinkhere-models">Compare the two models and check your device</a>.</p>
+                Check <a href="guide.html#thinkhere-models">device requirements</a> or
+                <a href="benchmarks.html#students">compare their speed and answer quality</a>.</p>
             </details>
             <details>
               <summary>Does upgrading change where my data goes?</summary>

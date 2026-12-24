@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve PDF cross-reference offsets across platforms.
+*.pdf binary
