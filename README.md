@@ -2,13 +2,13 @@
 
 **Privacy-first AI chat that runs entirely in your browser.** [thinkhere.ai](https://thinkhere.ai)
 
-Your device processes your prompts and images locally. Try SmolLM2 on the public site or sign in at [app.thinkhere.ai](https://app.thinkhere.ai/) for the full chat model library.
+Your device processes your prompts and images locally. Try SmolLM2 on the public site or sign in at [app.thinkhere.ai](https://app.thinkhere.ai/) for all ten chat models.
 
 ## How it works
 
 ThinkHere downloads and runs open-source language models directly in your browser using WebGPU for GPU-accelerated inference. Your browser can reuse downloaded files on later visits.
 
-The upcoming app update uses two chat runtimes.
+ThinkHere uses two chat runtimes.
 
 - **WebLLM + MLC** runs precompiled models on WebGPU.
 - **Transformers.js 4.3.2 + ONNX Runtime Web** loads the text and vision graphs, then generates answers on WebGPU.
@@ -16,9 +16,7 @@ The upcoming app update uses two chat runtimes.
 The public demo and the signed-in app serve model files from `cdn.thinkhere.ai` on Cloudflare R2.
 Hugging Face links below open the public model cards.
 
-### Models in the next app release
-
-Mini and Compact are available on Hugging Face and coming to the ThinkHere app.
+### Available models
 
 | Model | Size | Runtime | Description |
 |-------|------|---------|-------------|

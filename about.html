@@ -577,7 +577,7 @@
 
       <!-- How It Works — Two Runtimes -->
       <section class="how-section">
-        <h2 class="section-title">How we run AI <em>in your browser</em></h2>
+        <h2 class="section-title">Two ways to run AI <em>in your browser</em></h2>
         <p class="how-description">Choose a model and ThinkHere loads the software that runs it.
           Each runtime can use WebGPU to process your prompts on your own device.</p>
 
@@ -638,7 +638,7 @@
                 </svg></div>
               <div class="arch-flow-step step-end">Your GPU</div>
             </div>
-            <p><strong>Transformers.js</strong> loads models in the ONNX format.
+            <p><strong>Transformers.js 4.3.2</strong> loads models in the ONNX format.
               ONNX Runtime Web prepares the model for your device and uses WebGPU to generate answers.</p>
             <div class="arch-label">Trade-offs</div>
             <ul>
@@ -647,7 +647,7 @@
               <li>These models require GPU support for 16-bit shaders.</li>
             </ul>
             <p class="arch-label">Used by</p>
-            <p>Gemma 4 E2B and E4B, Qwen3.5 0.8B, 2B and 4B, and the upcoming Mini and Compact app release</p>
+            <p>ThinkHere Mini and Compact, Gemma 4 E2B and E4B, and Qwen3.5 0.8B, 2B and 4B</p>
           </div>
           <div class="arch-card arch-students">
             <h4>How we trained ThinkHere Mini and Compact</h4>
@@ -655,7 +655,7 @@
               from 2,308 filtered examples, including 281 with images. They learned from final answers and from the
               probabilities the teacher gave other possible next tokens. We used no user conversations.</p>
             <p>We kept the vision encoders fixed and packaged small decoder updates with 4-bit text weights.
-              Both students are public on Hugging Face. The upcoming app update will load the one you choose from ThinkHere’s Cloudflare R2 storage.
+              Only the student you choose downloads from ThinkHere’s Cloudflare R2 storage.
               <a href="guide.html#thinkhere-models">Compare the two models and their test results</a>.</p>
             <div class="arch-label">Model cards on Hugging Face</div>
             <p><a href="https://huggingface.co/ipattis/ThinkHere-Mini-Qwen3.5-0.8B-Qwen4-Distill-ONNX-v1" target="_blank" rel="noopener noreferrer">Mini · 813 MB</a>

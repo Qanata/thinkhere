@@ -391,7 +391,7 @@
             </div>
           </div>
 
-          <p>Check each model’s size before loading it. Our upcoming image chat option
+          <p>First downloads range from about 700 MB to 5.2 GB. For text and images,
             <a href="#thinkhere-models">ThinkHere Mini</a> needs 813 MB.
             Your browser can reuse saved files on later visits.</p>
         </section>
@@ -437,7 +437,7 @@
                   <td><span class="check">&#10003;</span></td>
                 </tr>
                 <tr>
-                  <td class="feature-name">Full model library</td>
+                  <td class="feature-name">All 10 models</td>
                   <td><span class="dash">&mdash;</span></td>
                   <td><span class="check">&#10003;</span></td>
                   <td><span class="check">&#10003;</span></td>
@@ -490,10 +490,8 @@
 
         <section class="doc-section" id="quick-models">
           <h2>Chat Models</h2>
-          <p>Try SmolLM2 1.7B here or explore the full model library with a free account at <a
+          <p>The free tier on thinkhere.ai includes SmolLM2 1.7B. All 10 models are available with a free account at <a
               href="https://app.thinkhere.ai" style="color: var(--accent); text-decoration: none;">app.thinkhere.ai</a>.
-            The table includes <a href="#thinkhere-models">Mini and Compact</a>, two text and image models
-            coming to the app.
           </p>
 
           <div class="models-table-wrap">
@@ -515,7 +513,7 @@
                   <td>Transformers.js</td>
                   <td>813 MB</td>
                   <td><span class="check">&#10003;</span></td>
-                  <td>Coming soon</td>
+                  <td>Logged In</td>
                 </tr>
                 <tr>
                   <td class="model-name"><a href="#thinkhere-models">ThinkHere Compact</a></td>
@@ -523,7 +521,7 @@
                   <td>Transformers.js</td>
                   <td>2.08 GB</td>
                   <td><span class="check">&#10003;</span></td>
-                  <td>Coming soon</td>
+                  <td>Logged In</td>
                 </tr>
                 <tr>
                   <td class="model-name">Gemma 4 E2B</td>
@@ -636,8 +634,6 @@
           <span id="qwen4" aria-hidden="true"></span>
           <span class="section-number">ThinkHere models · v1</span>
           <h2 class="section-heading" id="thinkhere-models-title">Mini and Compact</h2>
-          <p class="body"><strong>Available now on Hugging Face.</strong> Each model card includes an example
-            you can run in a browser with WebGPU.</p>
           <p class="body">Both models can answer a question about a photo, explain a passage or summarize a short document.
             Choose Mini for the smaller download. Compact answered more of our test questions correctly.</p>
           <div class="student-options">
@@ -667,12 +663,12 @@
             a 16-bit vision encoder in ONNX. Only the student runs in your browser. No teacher or extra adapter download is needed.</p>
           <h3>What to expect</h3>
           <p class="body">The Hugging Face model cards report 23 of 58 checks passed for Mini and 29 for Compact.
-            We repeated those checks in a pre-release build of the ThinkHere app using Transformers.js 4.3.2.
+            We repeated the same checks in the ThinkHere app using Transformers.js 4.3.2.
             Mini passed 24 and Compact passed 29. In this run, both answered all eight image questions correctly
             and missed all eight arithmetic questions. Both struggled to predict code output.
             Verify calculations and run code independently. These results cover a small test set on one device.</p>
-          <h3>Using the upcoming app release</h3>
-          <p class="body">Once the update is live, open <a href="https://app.thinkhere.ai/">the app</a> with a Free or Pro account.
+          <h3>Load a model in ThinkHere</h3>
+          <p class="body">Open <a href="https://app.thinkhere.ai/">the app</a> with a Free or Pro account.
             In <strong>Models</strong>, choose <strong>ThinkHere Mini</strong> or <strong>ThinkHere Compact</strong>,
             then select <strong>Load</strong>. Model files come from ThinkHere’s Cloudflare R2 storage. Hugging Face hosts the
             documentation and a separate public copy. Your prompts and images stay on your device.</p>
@@ -755,7 +751,7 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               3. Use ThinkHere without an account</h3>
             <p class="body">You can chat with SmolLM2 1.7B on the home page. A free account lets you choose
-              among the available models, attach images to compatible models and export chats.
+              any of the ten models, attach images to compatible models and export chats.
               <a href="#quick-tiers">Compare plans</a>.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
@@ -765,7 +761,7 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               4. Create a free account in ThinkHere</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              A free account gives you the full chat model library. To sign up, click
+              A free account gives you all ten chat models. To sign up, click
               <strong>Create Account</strong> on the ThinkHere homepage and provide your name and email address.
             </p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
@@ -799,7 +795,8 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               6. How ThinkHere runs AI in the browser</h3>
-            <p class="body">ThinkHere selects a runtime for each model. WebLLM runs MLC models and Transformers.js runs ONNX models. The <a href="#thinkhere-models">Mini and Compact</a> release uses Transformers.js 4.3.2.</p>
+            <p class="body">ThinkHere selects a runtime for each model. WebLLM runs MLC models and Transformers.js 4.3.2
+              runs ONNX models, including <a href="#thinkhere-models">Mini and Compact</a>.</p>
             <ul class="doc-list">
               <li>Your browser downloads and stores the selected model on this device.</li>
               <li>The runtime prepares the model and uses WebGPU for hardware acceleration.</li>
@@ -1006,9 +1003,9 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               18. Which models are available in ThinkHere?</h3>
-            <p class="body">Use SmolLM2 1.7B without an account or sign in for the full
-              <a href="#quick-models">model library</a>. The model selector shows download sizes and device guidance.
-              For text and images, try Gemma 4 or Qwen3.5. <a href="#thinkhere-models">Mini and Compact</a> are coming to the app.</p>
+            <p class="body">Use SmolLM2 1.7B without an account or sign in for all ten
+              <a href="#quick-models">chat models</a>. The model selector shows download sizes and device guidance.
+              For text and images, try <a href="#thinkhere-models">Mini or Compact</a>, Gemma 4 or Qwen3.5.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -1073,7 +1070,7 @@
               <li>If the model fails to load, you may not have enough free RAM — close other applications and try again,
                 or
                 select a smaller model</li>
-              <li>For image chat with a smaller download, try Qwen3.5 0.8B.
+              <li>For image chat with a smaller download, try <a href="#thinkhere-models">ThinkHere Mini</a>.
               </li>
             </ul>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
@@ -1206,10 +1203,10 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               31. How to check whether WebGPU is enabled</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Open <a href="https://app.thinkhere.ai/">ThinkHere</a> and choose <strong>Models</strong>.
-              The device bar reports whether the browser can use WebGPU. The upcoming Mini and Compact cards
-              also check for 16-bit shader support before downloading either model.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Read the <a href="#my-browser-says-webgpu-is-unavailable">WebGPU troubleshooting steps</a> if your
-              browser cannot use WebGPU.</p>
+              The device bar reports whether the browser can use WebGPU and 16-bit shaders. Check it before loading a model.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If you see <strong>Requires WebGPU with 16-bit shaders</strong>, your current browser and GPU
+              do not offer <code>shader-f16</code>. Try another browser or device.
+              Read the <a href="#my-browser-says-webgpu-is-unavailable">WebGPU troubleshooting steps</a> if every card is disabled.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
         </section>
@@ -1312,7 +1309,8 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               38. Do I need an account to use ThinkHere?</h3>
-            <p class="body">No. You can try SmolLM2 1.7B on the home page. Sign in for the full model library. See <a href="pricing.html#compare">Compare plans</a>
+            <p class="body">No. You can try SmolLM2 1.7B on the home page. Sign in for a choice of ten models
+              including <a href="#thinkhere-models">Mini and Compact</a>. See <a href="pricing.html#compare">Compare plans</a>
               for the full list of features.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
