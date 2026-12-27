@@ -5,7 +5,7 @@
   const theme = byId("theme");
   const root = document.documentElement;
   function revealLinkedSection() {
-    if (["#passages", "#arithmetic", "#tasks"].includes(location.hash)) {
+    if (["#passages", "#arithmetic", "#tasks", "#json-example", "#inkling-repeats"].includes(location.hash)) {
       byId(location.hash.slice(1)).open = true;
     }
   }
@@ -25,8 +25,8 @@
 
   const notes = {
     core: "Each correct answer earns one point across eight kinds of text questions.",
-    practical: "One AI reviewer scored four checks for each of eight everyday tasks with names hidden.",
-    complete: "Each task must meet all four requirements. One AI reviewer scored the anonymous answers.",
+    practical: "One AI reviewer scored four checks for each of eight everyday tasks using the same rubric.",
+    complete: "Each task must meet all four requirements. One AI reviewer scored the answers.",
     simple_images: "Color, shape and chart questions. We checked the requested answer format as well as the fact.",
     table_images: "Two lookups per screenshot across four tables. Only models that accept images appear.",
     arc_easy: "Correct initial answer letters on the first 32 AI2 ARC Easy test questions.",
@@ -45,9 +45,9 @@
     visible: ["First text", 1, "Time from Send to the first visible answer text. Lower is faster."],
     chars: ["Chars/s", -1, "Visible characters divided by total reply time, including the initial wait. Higher is faster."],
     decode: ["Tokens/s", -1, "Verified tokens after the first per second of decoding. Token sizes differ across families. Higher is faster."],
-    elapsed: ["Finish", 1, "Time from Send to the end of the reply. All 180 writing trials reached the 64-token limit."],
+    elapsed: ["Finish", 1, "Time from Send to the end of the reply. Each writing prompt had a 64-token limit."],
     cold: ["First load", 1, "One download per model, from Load to chat ready. Timing includes setup and depends on the connection."],
-    restart: ["Reload", 1, "Time from Load to chat ready with saved model files. Three browser restarts. Lower is faster."]
+    restart: ["Reload", 1, "Time from Load to chat ready with saved model files. Three sessions per model. Lower is faster."]
   };
 
   const data = JSON.parse(byId("metrics").textContent);
@@ -147,4 +147,50 @@
   vision.addEventListener("change", () => { wantsImages = vision.checked; update(); });
   update();
   byId("controls").hidden = false;
+
+  // Read the captured replies locally. The model output is always plain text.
+  const samples = byId("reply-samples");
+  if (!samples) return;
+  const examples = new Map(JSON.parse(samples.textContent).map(item => [item.item, item]));
+  const example = byId("reply-choice");
+  const peer = byId("reply-peer");
+  function node(tag, text) {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    return el;
+  }
+  function showReplies() {
+    const item = examples.get(example.value);
+    const pair = [item.replies[0], item.replies[Number(peer.value)]];
+    const history = item.history.map(([role, text]) => (role === "user" ? "You" : "Assistant") + " · " + text);
+    byId("reply-question").textContent = [...history, item.prompt].join("\n\n");
+    const cards = pair.map(reply => {
+      const article = document.createElement("article");
+      const cutoff = reply.at_limit ? ` · Reached ${item.limit} tokens` : "";
+      article.append(node("h3", reply.model), node("small", reply.result + cutoff));
+      const pre = document.createElement("pre");
+      pre.append(node("code", reply.answer));
+      article.append(pre);
+      if (item.criteria) {
+        const list = document.createElement("ul");
+        item.criteria.forEach((criterion, i) => {
+          const li = document.createElement("li");
+          li.append(node("strong", reply.met[i] ? "Met" : "Missed"), " · ", criterion);
+          list.append(li);
+        });
+        article.append(list);
+      }
+      return article;
+    });
+    byId("reply-cards").replaceChildren(...cards);
+    byId("reply-note").textContent = item.criteria
+      ? "One AI reviewer scored each requirement. All four had to pass for a complete task. We read code without running it."
+      : "Expected data · " + JSON.stringify(item.expected) +
+        "\nWe checked the whole reply. A Markdown code block fails even if it contains the right data.";
+    byId("reply-status").textContent = [item.title, ...pair.map(r => r.model + " · " + r.result)].join(". ");
+  }
+  example.addEventListener("change", showReplies);
+  peer.addEventListener("change", showReplies);
+  showReplies();
+  byId("reply-controls").hidden = false;
 })();

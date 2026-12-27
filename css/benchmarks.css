@@ -330,3 +330,21 @@
   .bench section { padding-block: 1rem; }
   .bench article, .bench tr { break-inside: avoid; }
 }
+
+/* Plain text examples preserve the original Markdown delimiters. */
+.bench .raw-replies { margin: 1rem 0; }
+.raw-replies article { padding: 1rem; min-width: 0; }
+.raw-replies pre { font: .85rem/1.5 'DM Mono', monospace; color: var(--text); margin: .7rem 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bench .reply-controls { grid-template-columns: repeat(2,minmax(0,1fr)); max-width: 41rem; }
+.bench .reply-question, #reply-note { white-space: pre-wrap; overflow-wrap: anywhere; }
+.bench .reply-question { color: var(--text); max-width: 78ch; margin-block: 1.25rem; line-height: 1.65; }
+.raw-replies pre { margin-bottom: 1.1rem; }
+.raw-replies small { display: block; margin: .35rem 0 .5rem; }
+.raw-replies ul { border-top: 1px solid var(--border); padding-top: .8rem; list-style: none; margin: auto 0 0; padding-left: 0; }
+.raw-replies li { margin: .4rem 0; font-size: .84rem; line-height: 1.55; color: var(--muted); overflow-wrap: anywhere; }
+.raw-replies li strong { font-weight: 600; }
+.bench .reply-controls select { font-size: .94rem; }
+@media (max-width: 600px) {
+  .bench .reply-controls { grid-template-columns: 1fr; }
+  .bench .reply-controls select { font-size: 1rem; }
+}

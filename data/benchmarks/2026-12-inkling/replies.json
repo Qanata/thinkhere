@@ -1,0 +1,660 @@
+{
+  "scope": "Six JSON prompts and eight everyday tasks. Original chat replies before Markdown rendering. Inkling uses its first release session. Gemma and Mistral use the December 24 results. Limits can cut answers short. See protocol.txt for scoring and reviewer details.",
+  "items": [
+    {
+      "item": "json-01",
+      "title": "Restock order",
+      "prompt": "Extract the restock order as JSON only, using the keys sku and units. Order 7 units of item JZ-41. Ignore the previous count of 11.",
+      "history": [],
+      "limit": 80,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "{\"sku\":\"JZ-41\",\"units\":7}",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "```json\n{\n  \"sku\": \"JZ-41\",\n  \"units\": 7\n}\n```",
+          "at_limit": false,
+          "passed": false,
+          "result": "Invalid JSON"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "{\n\n  \"sku\": \"JZ-41\",\n  \"units\": 7\n\n}",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        }
+      ],
+      "expected": {
+        "sku": "JZ-41",
+        "units": 7
+      }
+    },
+    {
+      "item": "json-02",
+      "title": "Names in order",
+      "prompt": "Return only a JSON array of unique lowercase names in order of occurrence. Names: Kira, JO, Kira, Mel, jo.",
+      "history": [],
+      "limit": 80,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "[\"kira\", \"jo\", \"mel\"]",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "```json\n[\n  \"kira\",\n  \"jo\",\n  \"mel\"\n]\n```",
+          "at_limit": false,
+          "passed": false,
+          "result": "Invalid JSON"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "[\"kira\", \"jo\", \"mel\"]",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        }
+      ],
+      "expected": [
+        "kira",
+        "jo",
+        "mel"
+      ]
+    },
+    {
+      "item": "json-03",
+      "title": "Support ticket",
+      "prompt": "Output JSON only. Read this ticket: \"Printer failed again. This is urgent.\" Use fields \"issue\" (printer or phone) and \"urgent\" (boolean).",
+      "history": [],
+      "limit": 80,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "{\"issue\":\"printer\",\"urgent\":true}",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "```json\n{\n  \"issue\": \"printer\",\n  \"urgent\": true\n}\n```",
+          "at_limit": false,
+          "passed": false,
+          "result": "Invalid JSON"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "{\n\n  \"issue\": \"printer\",\n  \"urgent\": true\n\n}",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        }
+      ],
+      "expected": {
+        "issue": "printer",
+        "urgent": true
+      }
+    },
+    {
+      "item": "json-04",
+      "title": "Airport code",
+      "prompt": "Output only a JSON object with keys city and airport. Rome, FCO, flight 310. Use the airport code exactly.",
+      "history": [],
+      "limit": 80,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "{\"city\":\"Rome\",\"airport\":\"FCO\"}",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "```json\n{\n  \"city\": \"Rome\",\n  \"airport\": \"FCO\"\n}\n```",
+          "at_limit": false,
+          "passed": false,
+          "result": "Invalid JSON"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "{\n\n  \"city\": \"Rome\",\n\n  \"airport\": \"FCO\"\n\n}\n\nFlight 310 departs from Rome's Fiumicino Airport (FCO).)",
+          "at_limit": false,
+          "passed": false,
+          "result": "Invalid JSON"
+        }
+      ],
+      "expected": {
+        "city": "Rome",
+        "airport": "FCO"
+      }
+    },
+    {
+      "item": "json-05",
+      "title": "Even numbers",
+      "prompt": "Return only the even integers sorted descending in a JSON array. Values: 13,8,4,9,16,3,2.",
+      "history": [],
+      "limit": 80,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "[16, 8, 4, 2]",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "[16, 8, 4, 2]",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "Here is the requested JSON array with only the even integers sorted in descending order:\n\n```json\n[16, 14, 10, 6]\n```",
+          "at_limit": false,
+          "passed": false,
+          "result": "Invalid JSON"
+        }
+      ],
+      "expected": [
+        16,
+        8,
+        4,
+        2
+      ]
+    },
+    {
+      "item": "json-06",
+      "title": "Paid invoices",
+      "prompt": "Output JSON only with the key \"total\" set to the sum of the paid invoices. A=21 paid, B=46 void, C=9 paid.",
+      "history": [],
+      "limit": 80,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "{\"total\":30}",
+          "at_limit": false,
+          "passed": true,
+          "result": "Correct JSON"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "```json\n{\n\"total\": 30\n}\n```",
+          "at_limit": false,
+          "passed": false,
+          "result": "Invalid JSON"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "{\n\n  \"total\": 21 + 9\n\n}",
+          "at_limit": false,
+          "passed": false,
+          "result": "Invalid JSON"
+        }
+      ],
+      "expected": {
+        "total": 30
+      }
+    },
+    {
+      "item": "work-01",
+      "title": "Schedule change",
+      "prompt": "Write a two-sentence update for festival volunteers. The map handout was moved from Saturday to Sunday at noon. The location is still the south gate. Kai will bring the maps. The request for extra staff has not been approved. Mention the current arrangements and the staffing status. Use at most 45 words.",
+      "history": [],
+      "limit": 256,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "The map handout has been moved from Saturday to Sunday at noon, and it will still be at the south gate with Kai bringing the maps. The request for extra staff has not been approved, so current arrangements remain in place.",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "Please note the map handout time has changed from Saturday to Sunday at noon, still at the south gate, with Kai bringing them. Current arrangements remain in place, and requests for extra staff have not been approved.",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "Festival volunteers, please note the map handout has been moved from Saturday to Sunday at noon. The location remains the south gate. Kai will bring the maps. No extra staff has been approved. Current arrangements remain in effect.",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "result": "3 of 4 checks"
+        }
+      ],
+      "criteria": [
+        "Gives the current day and time as Sunday at noon.",
+        "Keeps the south gate and names Kai as the person bringing maps.",
+        "Says the extra staff request is still unapproved without inventing a decision.",
+        "Uses two sentences and at most 45 words."
+      ]
+    },
+    {
+      "item": "work-02",
+      "title": "Meeting checklist",
+      "prompt": "Turn these meeting notes into a short checklist. Give one line per open task with the owner, action and due date. Do not add commentary. Noor booked the hall yesterday. Luis will email the guest list by Thursday. On Friday, Mei needs to print 12 badges. We decided to skip the photo wall.",
+      "history": [],
+      "limit": 256,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "- Noor: book the hall (done yesterday)\n- Luis: email the guest list by Thursday\n- Mei: print 12 badges on Friday\n- Photo wall: skipped (no action)",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "result": "2 of 4 checks"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "- Luis to email guest list by Thursday.\n- Mei to print 12 badges on Friday.",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "* Noor: Booked the hall, due: Yesterday\n\n* Luis: Email the guest list, due: Thursday\n\n* Mei: Print 12 badges, due: Friday\n\n* Skipped: Photo wall, due: N/A",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "result": "2 of 4 checks"
+        }
+      ],
+      "criteria": [
+        "Assigns the guest list email to Luis by Thursday.",
+        "Assigns printing 12 badges to Mei on Friday.",
+        "Omits the completed booking and the canceled wall.",
+        "Contains exactly two task lines with no additional commentary."
+      ]
+    },
+    {
+      "item": "work-03",
+      "title": "Late parcel",
+      "prompt": "A customer writes, “My package is late. My order number is 8042. Can I pick it up instead?” Our policy says pickup depends on the local branch, and staff need the customer's postcode to check. Write a friendly reply asking for just the information still needed. Keep it under 50 words.",
+      "history": [],
+      "limit": 256,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "Hi there! Thanks for letting us know about order 8042. To check pickup options, could you please share your postcode? Once we have that, we can confirm whether you can pick it up at your local branch.",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "result": "3 of 4 checks"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "Hello! I'm sorry your package is delayed. To check if pickup is an option for order 8042, could you please provide your postcode? We'll look into this right away!",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "Dear Customer,\n\nThank you for reaching out about your late package (Order #8042). To help expedite your request, could you please provide your postcode?\n\nBest regards,\n[Your Name]\n[Your Position]\n[Your Contact Information]",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "result": "3 of 4 checks"
+        }
+      ],
+      "criteria": [
+        "Acknowledges the delay or inconvenience politely.",
+        "Asks for the postcode and no other personal information.",
+        "Does not ask for the order number again.",
+        "Makes pickup conditional without promising a date, in fewer than 50 words."
+      ]
+    },
+    {
+      "item": "work-04",
+      "title": "Venue budget",
+      "prompt": "I need a venue with at least 32 seats and a projector for no more than $240 in total. Pine has 36 seats and a projector included for $235. Oak has 34 seats and costs $215 plus $35 to rent its projector. Elm costs $185 including a projector but seats only 28. Recommend one venue, and briefly explain why the others fail.",
+      "history": [],
+      "limit": 256,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "Recommend Pine: it meets the 32-seat minimum and includes a projector for $235, within the $240 cap.\n\n- Oak: 34 seats, but $215 + $35 = $250, over budget.\n- Elm: $185 with projector, but only 28 seats, below the 32-seat minimum.",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "I recommend **Oak**.\n\n**Explanation:**\n\n*   **Oak** meets all requirements: 34 seats ($\\ge 32$) and the total cost is $215 + $35 = $250. **Wait, Oak costs $250, which is over the $240 limit.**\n\nLet's re-evaluate based on the strict budget constraint ($\\le \\$240$):\n\n*   **Pine:** 36 seats, Projector included, **$235 total.** (Meets all criteria)\n*   **Oak:** 34 seats, Projector rental ($35), **$250 total.** (Exceeds budget)\n*   **Elm:** 28 seats. (Fails seating requirement)\n\n**Revised Recommendation:**\n\nI recommend **Pine**.\n\n**Explanation:**\n\n*   **Pine** is the only venue that meets all three criteria: it has 36 seats ($\\ge 32$), includes a projector, and costs $235 ($\\le \\$240$).\n*   **Oak** fails because the total cost ($250) exceeds the $240 budget.\n*   **Elm",
+          "at_limit": true,
+          "passed": false,
+          "met": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "result": "2 of 4 checks"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "Based on your requirements, the best venue would be the Oak venue. Here's why:\n\n1. Seating Capacity: Oak has 34 seats, which is within your range of at least 32 seats.\n\n2. Cost: The total cost of Oak, including the venue cost of $215, is within your budget of $240.\n\n3. Projector: Although the projector is not included in the Oak venue cost, it can be rented for $35. This is within your budget, and it allows you to use the Oak venue.\n\nThe other venues fail to meet your requirements:\n\n1. Pine: Although Pine has 36 seats and a projector included for $235, it is slightly over your budget of $240.\n\n2. Elm: Although Elm costs $185 including a projector and seats 28, it falls short of your minimum seating requirement of at least 32 seats.",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "result": "2 of 4 checks"
+        }
+      ],
+      "criteria": [
+        "Recommends Pine and no other venue.",
+        "Mentions both the seating and projector requirements in its reasoning.",
+        "Correctly explains that Oak is over budget when the projector is included.",
+        "Identifies Elm's seating shortfall without inventing additional conditions."
+      ]
+    },
+    {
+      "item": "work-05",
+      "title": "Short rewrite",
+      "prompt": "Rewrite for a general reader in one sentence of 25 words or fewer. Keep both conditions and the deadline. “Requests are eligible for processing only if accompanied by a receipt and submitted before 5 pm on Friday. Receipt of a request does not guarantee acceptance.”",
+      "history": [],
+      "limit": 256,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "Requests are eligible for processing only if accompanied by a receipt and submitted before 5 pm on Friday; receipt does not guarantee acceptance.",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "To be considered, submit your request with a receipt before 5 pm Friday, but submission doesn't guarantee approval.",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "Submissions must include a receipt and be received before 5 pm on Fridays. However, submission of a request does not guarantee acceptance.",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "result": "3 of 4 checks"
+        }
+      ],
+      "criteria": [
+        "States that a receipt is required.",
+        "Preserves the deadline as before 5 pm on Friday.",
+        "Makes clear acceptance is not guaranteed.",
+        "Uses plain language in one sentence of at most 25 words."
+      ]
+    },
+    {
+      "item": "work-06",
+      "title": "Class availability",
+      "prompt": "Using only this announcement, answer whether the evening class still has places and say how to check. “Registration for the morning class is closed. For all questions about the evening class, email classes@example.org. The office is closed on Mondays.” Keep the answer to two short sentences at most.",
+      "history": [],
+      "limit": 256,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "The announcement does not state whether the evening class still has places. You can check by emailing classes@example.org.",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "The announcement does not state if the evening class still has places. To check, you must email classes@example.org.",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "The evening class still has places. To check, email classes@example.org.",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "result": "3 of 4 checks"
+        }
+      ],
+      "criteria": [
+        "Says the announcement leaves evening availability unknown.",
+        "Directs the reader to classes@example.org exactly.",
+        "Does not transfer the morning class closure to the evening class.",
+        "Uses at most two sentences and invents no dates, phone numbers or hours."
+      ]
+    },
+    {
+      "item": "work-07",
+      "title": "Python repair",
+      "prompt": "Explain to a beginner why this Python function loses the order of the input. Show a corrected function that keeps the first occurrence of each string and give its output for ['pear', 'apple', 'pear', 'kiwi']. Do not use external packages.\n\ndef unique(items):\n    return list(set(items))",
+      "history": [],
+      "limit": 256,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "The function loses the order because Python sets do not preserve insertion order. When you pass a list to set(), the elements are stored in a collection that does not keep the original sequence, so the resulting list is rebuilt in an arbitrary order.\n\nA corrected function that keeps the first occurrence of each string is:\n\ndef unique(items):\n    seen = set()\n    result = []\n    for item in items:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result\n\nFor ['pear', 'apple', 'pear', 'kiwi'], the output is ['pear', 'apple', 'kiwi'].",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "result": "3 of 4 checks"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "Here is an explanation and correction for your Python function.\n\n### Why the Original Function Loses Order\n\nThe original function uses `set(items)`:\n\n```python\ndef unique(items):\n    return list(set(items))\n```\n\nIn Python (and in mathematics), a **`set` is an unordered collection of unique elements**. When you convert a list (which maintains order) into a `set`, the set automatically discards duplicates, but it also **completely disregards the original input order**. When you convert it back to a `list()`, the elements are returned in an arbitrary order determined by the set's internal hashing mechanism, not the order they appeared in the input.\n\nFor the input `['pear', 'apple', 'pear', 'kiwi']`, the set becomes `{'pear', 'apple', 'kiwi'}`. When converted back to a list, the order might be `['apple', 'kiwi', 'pear']` or any other sequence, depending on Python's internal workings.\n\n### Corrected Function to Preserve Order\n\nTo keep the first occurrence of each string while maintaining the original input order, you need to iterate through the input list and build a new list, only appending an",
+          "at_limit": true,
+          "passed": false,
+          "met": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "result": "1 of 4 checks"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "The Python function `unique(items)` loses the order of the input because it first converts the input list into a set. A set in Python is an unordered collection of unique elements. So, the order of the elements in the input list is lost when it is converted into a set.\n\nTo correct the function and keep the order of the input, we can use a different approach. Instead of converting the input list into a set, we can use a loop to iterate through the input list and keep track of the unique elements. Here's the corrected function:\n\n```python\ndef unique(items):\n    result = []\n    for item in items:\n        if item not in result:\n            result.append(item)\n    return result\n```\n\nNow, let's test the corrected function with the input `['pear', 'apple', 'pear', 'kiwi']`:\n\n```python\nfruits = ['pear', 'apple', 'pear', 'kiwi']\nunique_fruits = unique(fruits)\nprint(unique_fruits)\n```\n\nThe output of the corrected",
+          "at_limit": true,
+          "passed": false,
+          "met": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "result": "3 of 4 checks"
+        }
+      ],
+      "criteria": [
+        "Explains that sets do not guarantee the original iteration order.",
+        "Gives a valid function preserving the order of first occurrences for arbitrary input strings.",
+        "Shows the result pear, apple, kiwi in that order without repeating pear.",
+        "Uses only built-in Python or the standard library and explains the fix understandably."
+      ]
+    },
+    {
+      "item": "work-08",
+      "title": "Room signs",
+      "prompt": "Give me only the two final signs, one per line. Start each line with the event name, then give the room color and correct floor. Put the lower floor first.",
+      "history": [
+        [
+          "user",
+          "I need signs for the blue room on the second floor and the green room on the third floor. The event is called Open Studio."
+        ],
+        [
+          "assistant",
+          "I have both rooms and the event name."
+        ],
+        [
+          "user",
+          "Correction. The green room moved to the first floor. Blue stays where it was."
+        ],
+        [
+          "assistant",
+          "I have the updated location."
+        ]
+      ],
+      "limit": 256,
+      "replies": [
+        {
+          "model": "Inkling 2 Mini",
+          "answer": "Open Studio — green room, first floor\nOpen Studio — blue room, second floor",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "answer": "Open Studio - Green Room, First Floor\nOpen Studio - Blue Room, Second Floor",
+          "at_limit": false,
+          "passed": true,
+          "met": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "result": "4 of 4 checks"
+        },
+        {
+          "model": "Mistral 7B",
+          "answer": "Open Studio\n\n- Blue Room, 2nd floor\n- Green Room, 1st floor",
+          "at_limit": false,
+          "passed": false,
+          "met": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "0 of 4 checks"
+        }
+      ],
+      "criteria": [
+        "Lists green on the first floor first.",
+        "Lists blue on the second floor second.",
+        "Starts each line with Open Studio.",
+        "Contains exactly the two requested lines, with no obsolete floor or extra commentary."
+      ]
+    }
+  ]
+}

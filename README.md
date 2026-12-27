@@ -8,17 +8,20 @@ Your device processes your prompts and images locally. Try SmolLM2 on the public
 
 ThinkHere downloads and runs open-source language models directly in your browser using WebGPU for GPU-accelerated inference. Your browser can reuse downloaded files on later visits.
 
-ThinkHere uses two chat runtimes.
+The next ThinkHere release uses three chat runtimes.
 
-- **WebLLM + MLC** runs precompiled models on WebGPU.
+- **WebLLM + MLC** runs SmolLM2 and Llama.
+- **Inkling 2 Mini** uses a [dedicated WebGPU engine](https://huggingface.co/spaces/scasella91/Inkling-2-Mini-WebGPU-Studio/tree/5bed7b80adf67ec585dbbcc87a86419ec7df4056) and verified, versioned downloads in the origin private file system.
 - **Transformers.js 4.3.2 + ONNX Runtime Web** loads the text and vision graphs, then generates answers on WebGPU.
 
 The public demo and the signed-in app serve model files from `cdn.thinkhere.ai` on Cloudflare R2.
 Hugging Face links below open the public model cards.
 
-### Available models
+### Models in the next release
 
-[Compare all ten models](https://thinkhere.ai/benchmarks.html) by download size, time to first text and task performance. The comparison runs without WebGPU and makes no model requests. The [scoring guide](https://thinkhere.ai/data/benchmarks/2026-12/protocol.txt) describes the browser tests, including the separate search and speech results.
+Inkling 2 Mini replaces Mistral 7B in the next signed-in app update. The [current comparison](https://thinkhere.ai/data/benchmarks/2026-12/ThinkHere-model-comparison.pdf) still includes Mistral.
+
+[Compare all ten models](https://thinkhere.ai/benchmarks.html) by download size, time to first text and task performance. The comparison runs without WebGPU and makes no model requests. The [scoring guide](https://thinkhere.ai/data/benchmarks/2026-12-inkling/protocol.txt) describes the browser tests, including the separate search and speech results.
 
 | Model | Size | Runtime | Description |
 |-------|------|---------|-------------|
@@ -30,8 +33,12 @@ Hugging Face links below open the public model cards.
 | Qwen3.5 2B | ~2.22 GB | Transformers.js | Text, images and table reading |
 | Qwen3.5 4B | ~3.8 GB | Transformers.js | Text, images and structured output |
 | SmolLM2 1.7B | ~965 MB | WebLLM | Text chat in the public demo |
-| Mistral 7B | ~4.08 GB | WebLLM | Text and passage lookup |
+| [Inkling 2 Mini](https://huggingface.co/scasella91/Inkling-2-Mini-GT-VQ4D-WebGPU/tree/454defa9ed7a7dfa0eaedd1d47427e53f106805c) | 7.23 GB | WebGPU | Text only, 4,096 tokens, desktop Full GPU |
 | Llama 3.2 1B | ~704 MB | WebLLM | Meta's compact text model |
+
+### Inkling 2 Mini
+
+The next release uses the GT-VQ4D High-IQ v2 text export by scasella91 with Full GPU residency and 4-bit GT-KV. The 4,096-token window includes input and output. The browser allocated about 6.8 GiB of GPU buffers on our test Mac, excluding other memory. [See the comparison](https://thinkhere.ai/benchmarks.html#inkling-2-mini) and [Apache 2.0 licence](https://www.apache.org/licenses/LICENSE-2.0). After the switch, users can remove an old Mistral 7B download through Manage cached data without clearing chats.
 
 ### How Mini and Compact were distilled
 
@@ -51,7 +58,7 @@ Upload documents (.txt, .md, .json, .csv, and more) to build a local knowledge b
 Choose from built-in presets (Coding Assistant, Writing Editor, Translator, Concise Mode) or write a custom system prompt. Collapsed by default in the settings panel above the chat. Typing a custom prompt switches the dropdown to "Custom" automatically. Mini and Compact both support system instructions.
 
 ### Generation controls
-Adjust temperature, top-p, and max tokens via sliders in the settings panel.
+Pro users can adjust generation settings where supported. Inkling 2 Mini always uses greedy decoding and supports Max Tokens.
 
 ### Markdown rendering
 Assistant responses are rendered as formatted markdown — headings, lists, code blocks with syntax highlighting, tables, and inline formatting all display properly.
@@ -69,7 +76,7 @@ Drag and drop a file onto the chat (or use the attach button) to inject its cont
 A live estimate of the current context window usage is displayed below the chat input, with a visual progress bar and warning thresholds.
 
 ### Stop generation
-Interrupt a response mid-stream with the stop button. Works with both backends (WebLLM and Transformers.js).
+Interrupt a response mid-stream with the stop button. Works across all three runtimes.
 
 ## Browser requirements
 

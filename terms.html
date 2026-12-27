@@ -84,8 +84,8 @@
         <div class="nav-divider"></div>
         <div class="nav-other-label">Other Documents</div>
         <ul class="nav-other">
-          <li><a href="thinkhere-privacy-policy.html">Privacy Policy</a></li>
-          <li><a href="thinkhere-usage-policies.html">Usage Policies</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="usage.html">Usage Policies</a></li>
         </ul>
       </div>
 
@@ -154,13 +154,10 @@
           <span class="section-number">04 — How It Works</span>
           <h2 class="section-heading">Browser-Based Local AI</h2>
           <span class="sub-label">4.1 — Local inference</span>
-          <p class="body">ThinkHere uses WebGPU and the WebLLM framework to run language models directly in your
-            browser.
-            When you load a model for the first time, the model weights are downloaded from our servers and stored in
-            your
-            browser's Cache Storage. All subsequent inference — every response the AI generates — happens on your
-            hardware.
-            No network request carries your conversation to any server at any point.</p>
+          <p class="body">ThinkHere runs chat models in your browser using WebGPU. WebLLM runs SmolLM2, Llama and Mistral,
+            Transformers.js runs the image-capable models, and the upcoming Inkling 2 Mini uses its own WebGPU engine.
+            Your browser downloads the chosen model and stores it in Cache Storage or its private file system.
+            Your device generates responses locally. No network request carries your conversation to a server during inference.</p>
           <span class="sub-label">4.2 — Your conversations</span>
           <p class="body">Your conversations are stored in your browser's local storage. They are not transmitted to
             Qanata
@@ -190,8 +187,7 @@
             export, and long conversation memory. A free account is and will always remain free.
           </p>
           <span class="sub-label">5.3 — Pro tier</span>
-          <p class="body">The Pro tier includes system prompts, temperature and generation
-            controls, a knowledge base with retrieval-augmented generation (RAG), and voice transcription, alongside
+          <p class="body">The Pro tier includes system prompts, generation controls where supported, a knowledge base with retrieval-augmented generation (RAG), and voice transcription, alongside
             priority support. All tiers, including the Pro tier, will continue to run AI inference
             locally in your browser. See Section 16 for the billing framework.</p>
         </div>
@@ -202,9 +198,11 @@
           <h2 class="section-heading">What You Need to Run ThinkHere</h2>
           <p class="body">Because ThinkHere runs on your local hardware, your device must meet minimum requirements:</p>
           <ul class="doc-list">
-            <li>Browser: Chrome 113+, Edge 113+, or Safari 18+ with WebGPU enabled</li>
-            <li>Storage space: at least 600 MB for the smallest model; larger models require more</li>
-            <li>RAM: at least 4 GB for the smallest model; larger models require more</li>
+            <li>Use a current browser with WebGPU and 16-bit shaders (shader-f16).</li>
+            <li>Allow space for your chosen download, from about 700 MB to 5.2 GB.</li>
+            <li>Allow at least 4 GB of RAM for SmolLM2. Larger models require more.</li>
+            <li>The upcoming Inkling 2 Mini requires desktop WebGPU, private file storage and enough GPU memory.
+              Our test used about 6.8 GiB of GPU buffers in addition to browser overhead.</li>
             <li>Best experience: desktop or laptop with a dedicated or integrated GPU</li>
             <li>iPhone: not currently supported due to iOS memory constraints</li>
             <li>iPad: M-series iPads may work, though performance may vary</li>
@@ -259,7 +257,7 @@
             <h2 class="section-heading">What You Must Not Do</h2>
             <p class="body">You must not use ThinkHere for any unlawful purpose or in ways that cause harm to others.
               The full
-              prohibited-use rules are set out in our <a href="thinkhere-usage-policies.html">Usage Policies</a>. In
+              prohibited-use rules are set out in our <a href="usage.html">Usage Policies</a>. In
               summary,
               you must not use ThinkHere to generate harmful, abusive, or illegal content; produce material that
               exploits or
@@ -300,7 +298,9 @@
               vary
               by model. Your use of any model in ThinkHere must comply with that model's licence. We will maintain links
               to
-              applicable model licences in our documentation.</p>
+              applicable model licences in our documentation.
+              The model and adapted runtime for <a href="guide.html#inkling-2-mini">Inkling 2 Mini</a>
+              use the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 licence</a>.</p>
             <span class="sub-label">10.5 — IP complaints</span>
             <p class="body">If you believe ThinkHere or its source code infringes your intellectual property rights,
               please
@@ -322,7 +322,7 @@
               your own device. Your account data — name, email, password hash, and preferences — is processed by Qanata
               Labs
               solely to enable sign-in, settings, and feature access.</p>
-            <p class="body">Our <a href="thinkhere-privacy-policy.html">Privacy Policy</a> sets out in full who the data
+            <p class="body">Our <a href="privacy.html">Privacy Policy</a> sets out in full who the data
               controller is, what data we collect, the legal bases for that collection, how long we retain it, and your
               rights. The Privacy Policy is incorporated into these Terms by reference.</p>
           </div>
@@ -389,7 +389,7 @@
               unexpectedly, change without notice, or be withdrawn at any time.</p>
             <p class="body">This is particularly relevant for ThinkHere given its dependence on evolving browser
               technologies
-              (WebGPU, Cache Storage) and third-party model formats. Browser updates or model changes may affect feature
+              (WebGPU, Cache Storage and the origin private file system) and third-party model formats. Browser updates or model changes may affect feature
               behaviour in ways outside our control. Where a feature is experimental, we will indicate this clearly in
               the
               ThinkHere interface.</p>

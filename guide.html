@@ -515,6 +515,7 @@
           <p>Try SmolLM2 1.7B without signing in. A free account gives you all 10 chat models at
             <a href="https://app.thinkhere.ai">app.thinkhere.ai</a>.
           </p>
+          <p><strong>Next app release</strong> · Inkling 2 Mini will take the place of Mistral 7B. Until then, the app offers <a href="benchmarks.html#mistral-7b">Mistral 7B</a> for text (4.08 GB).</p>
           <p><a href="benchmarks.html">Compare model speed and answer quality</a> on the same computer.
             For a specific job, see which models <a href="benchmarks.html#tasks">followed every instruction</a>
             on eight everyday tasks, from editing a notice to fixing Python code.</p>
@@ -597,12 +598,12 @@
                   <td><span class="tag free">Free</span></td>
                 </tr>
                 <tr>
-                  <td class="model-name">Mistral 7B</td>
-                  <td>Mistral AI</td>
-                  <td>WebLLM</td>
-                  <td>~4.08 GB</td>
+                  <td class="model-name"><a href="#inkling-2-mini">Inkling 2 Mini</a></td>
+                  <td>Inkling 2</td>
+                  <td>WebGPU</td>
+                  <td>7.23 GB</td>
                   <td>No</td>
-                  <td>Logged In</td>
+                  <td>Next release</td>
                 </tr>
                 <tr>
                   <td class="model-name">Llama 3.2 1B</td>
@@ -619,8 +620,30 @@
           <p>Sizes are approximate first downloads. Allow additional room for browser storage and GPU memory.
             Multimodal models can answer questions about images as well as text.
             <a href="#thinkhere-models">Compare ThinkHere Mini and Compact</a>.</p>
-          <p class="runtime-note">SmolLM2, Mistral and Llama use WebLLM. The seven image models use Transformers.js.
-            Mini and Compact belong to the Qwen3.5 family.</p>
+          <p class="runtime-note">SmolLM2, Llama and the current Mistral build use WebLLM. The seven image models use Transformers.js.
+            Inkling 2 Mini uses a dedicated WebGPU engine.</p>
+
+          <h3 id="inkling-2-mini" style="margin:36px 0 16px;scroll-margin-top:90px">When to use Inkling 2 Mini</h3>
+          <p>In the next release, a free account will include <strong>More Models → Inkling 2 Mini</strong>.
+            Try it when you need a short answer in a precise format, such as a JSON record you can paste into another tool.
+            Inkling passed all six strict JSON tests on our Mac. On the other 44 core questions, Inkling scored 25
+            and Gemma 4 E4B scored 26. Gemma accepts images, started sooner and completed more everyday tasks in full.
+            <a href="benchmarks.html#inkling-2-mini">See the examples and scores</a>.</p>
+          <p><strong>Check your device first.</strong> This text-only model needs a desktop or laptop with WebGPU,
+            16-bit shaders and browser file storage. The first download is 7.23 GB. Our test used about 6.8 GiB
+            in GPU buffers, with extra memory needed by the browser. On a smaller device, start with Llama 3.2 1B.</p>
+          <p><strong>Keep the prompt short.</strong> Your instructions, recent conversation, attached text and the reply
+            share 4,096 tokens. Earlier turns remain in your saved chat when they no longer fit. A long passage can take
+            minutes to read. Inkling always chooses the most likely next token. Pro users can adjust Max Tokens and
+            the system prompt. Temperature and Top-P do not apply.</p>
+          <p>Your browser checks each file before use and keeps completed files if you cancel.
+            After the update, you can remove a previous Mistral 7B download under <strong>Models → Manage cached data → Remove Mistral files</strong>.
+            Your conversations and other models stay on your device.</p>
+          <p class="runtime-note">We use the
+            <a href="https://huggingface.co/scasella91/Inkling-2-Mini-GT-VQ4D-WebGPU/tree/454defa9ed7a7dfa0eaedd1d47427e53f106805c" target="_blank" rel="noopener noreferrer">GT-VQ4D text export</a>
+            of <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini" target="_blank" rel="noopener noreferrer">Thinking Machines Lab’s Inkling 2 Mini</a>
+            and an adapted <a href="https://huggingface.co/spaces/scasella91/Inkling-2-Mini-WebGPU-Studio/tree/5bed7b80adf67ec585dbbcc87a86419ec7df4056" target="_blank" rel="noopener noreferrer">WebGPU engine by scasella91</a>.
+            Both are available under the <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener noreferrer">Apache 2.0 licence</a>.</p>
 
           <h3 style="margin: 36px 0 16px;">Supporting models</h3>
           <p>Two more models power Pro features on your device. Knowledge base search runs in WebAssembly.
@@ -834,7 +857,8 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               6. How ThinkHere runs AI in the browser</h3>
             <p class="body">ThinkHere selects a runtime for each model. WebLLM runs MLC models and Transformers.js 4.3.2
-              runs ONNX models, including <a href="#thinkhere-models">Mini and Compact</a>.</p>
+              runs ONNX models, including <a href="#thinkhere-models">Mini and Compact</a>.
+              <a href="#inkling-2-mini">Inkling 2 Mini</a> runs directly on WebGPU.</p>
             <ul class="doc-list">
               <li>Your browser downloads and stores the selected model on this device.</li>
               <li>The runtime prepares the model and uses WebGPU for hardware acceleration.</li>
@@ -890,16 +914,12 @@
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">When
               you close the ThinkHere tab, the active AI session ends and the model is unloaded from
               memory. Your browser normally keeps downloaded files and can reuse them next time.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">If you
-              are signed in, your conversation history is saved in your browser's local storage and
-              will be available when you return. If you are using ThinkHere without an account, or in a
-              private/incognito
-              window, the conversation is not retained after the tab closes.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The demo and the signed-in app keep separate chat histories in your browser’s IndexedDB.
+              Closing a tab normally leaves saved chats and model files in place. In a private window,
+              the browser can remove both when the private session ends.</p>
             <div class="notice-banner" style="margin:20px 0; max-width: 800px;">
 
-              <p>Qanata Lab has no access to your conversation history. It exists only in your browser's local storage,
-                on
-                your device.</p>
+              <p>Removing an individual model download keeps your saved chats. Clearing all site data removes both.</p>
             </div>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
@@ -914,15 +934,10 @@
               11. How ThinkHere protects your privacy</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
               ThinkHere's privacy model is architectural, not just policy-based. The AI model runs on your
-              device using WebGPU. Your prompts and responses are processed locally and stored only in your browser's
-              local
-              storage. No network request carries your conversation to any server at any point during inference.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              only outbound requests ThinkHere makes are: downloading model weights on first use (standard
-              HTTPS), and account authentication if you are signed in. Neither involves your conversation content.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">You
-              can verify this yourself — ThinkHere is open source under the MIT licence and the full
-              codebase is publicly available.</p>
+              device using WebGPU. Your device processes prompts locally and saves chats in IndexedDB. No network request carries your conversation to any server at any point during inference.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Your browser connects to load the app, runtime libraries and model files, and to manage account access.
+              These requests do not contain your questions or the model’s replies.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">You can review the <a href="https://github.com/Qanata/thinkhere">public demo source</a> and the <a href="#inkling-2-mini">Inkling model and WebGPU engine</a>.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 
@@ -935,9 +950,7 @@
               device. There is no cloud inference provider in the pipeline — not for any tier, not for any model
               available
               in ThinkHere.</p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              only data that leaves your device is: model weight downloads on first use, and standard
-              account authentication requests if you are signed in. Your conversation content is never part of either.
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Your browser uses the network to load the app, libraries and model files and to manage your account. Your device generates the answer locally.
             </p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
@@ -948,7 +961,7 @@
               13. Who can read my conversations?</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Nobody
               at Qanata Lab can read your conversations. Because inference runs locally and
-              conversations are stored only in your browser's local storage, they never reach our servers.</p>
+              your browser saves chats on your device, they never reach our servers.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
               only people who can access your ThinkHere conversations are those with physical or
               account-level access to your device and browser. Treat your conversation history the same way you would
@@ -962,12 +975,11 @@
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               14. Where conversations are stored</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              Conversations are stored in your browser's local storage, on your device. They are not synced to
-              Qanata Lab's servers and are not associated with your account even if you are signed in.</p>
+              Your browser saves conversations in IndexedDB on your device. Signing in does not sync chats across devices.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">This
               means:</p>
             <ul class="doc-list">
-              <li>Clearing your browser's local storage will delete your conversation history</li>
+              <li>Clearing site data removes locally saved conversations and model files</li>
               <li>Using ThinkHere in a private or incognito window means conversations are not retained after the
                 session
               </li>
@@ -1063,7 +1075,7 @@
               20. How much RAM do I need?</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">You
               need at least <strong>4 GB of RAM</strong> to run SmolLM2 1.7B. Larger
-              models require more — the in-app model selector shows recommended RAM for each option.</p>
+              models require more. Check the model card for its download size and hardware requirements.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">RAM
               available to ThinkHere is shared with your operating system, browser, and other open
               applications. If you are close to the minimum, closing other tabs and applications before loading a model
@@ -1085,7 +1097,8 @@
               For short questions, look at <strong>time to first text</strong>. For longer replies, compare how
               many visible characters each model produces per second, including the initial wait.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">
-              We timed six writing prompts in three browser sessions per model on one Apple M5 Max.
+              We timed six writing prompts in three sessions per model on one Apple M5 Max.
+              We tested Inkling in a separate Chrome run. Treat cross-session timings as a guide.
               <a href="benchmarks.html#comparison">See how the ten models compared</a>. Your GPU, browser,
               available memory and prompt length can all change the timing.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
@@ -1095,11 +1108,9 @@
             <h3
               style="font-family:var(--font-sans); font-size:1.4rem; font-weight:600; color:var(--text); margin:36px 0 16px;">
               22. How to choose the best model for your device</h3>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Start
-              with the smallest model your use case allows. SmolLM2 1.7B is a solid default — it runs on
-              4 GB of RAM and handles most everyday tasks well. Move up to a larger model only if you need higher
-              quality
-              output and your hardware is comfortable at the current level.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">For quick text chat, try SmolLM2. Choose ThinkHere Mini for a small image-capable download or
+              Gemma 4 E4B for more detailed instructions. On a desktop with plenty of GPU memory,
+              look for <a href="#inkling-2-mini">Inkling 2 Mini</a> in the next release for short, structured responses.</p>
             <ul class="doc-list">
               <li>If responses feel slow, switch to a lighter model</li>
               <li>If the model fails to load, you may not have enough free RAM — close other applications and try again,
@@ -1328,7 +1339,7 @@
               37. Is ThinkHere really private?</h3>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Yes.
               ThinkHere's privacy is architectural. The AI model runs on your device using WebGPU, and
-              your prompts and responses are stored only in your browser's local storage. No network request carries
+              your browser saves chats in IndexedDB on this device. No network request carries
               your
               conversation to any server during inference — not for any tier, not for any model.</p>
             <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">You
@@ -1358,9 +1369,8 @@
               your device using WebGPU. There is no remote AI server processing your prompts — not even in the
               background.
             </p>
-            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">The
-              only connection ThinkHere makes to external servers is downloading model weights on first
-              use, and account authentication if you are signed in. Neither involves your conversation content.</p>
+            <p class="body" style="font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:16px;">Your browser connects to load the app, runtime libraries and model files, and to manage account access.
+              These requests do not contain your questions or the model’s replies.</p>
             <div class="back-link"><a href="#top">↑ Back to top</a></div>
           </article>
 

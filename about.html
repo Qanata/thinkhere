@@ -575,9 +575,9 @@
         </div>
       </section>
 
-      <!-- How It Works — Two Runtimes -->
+      <!-- How It Works — Browser Runtimes -->
       <section class="how-section">
-        <h2 class="section-title">Two ways to run AI <em>in your browser</em></h2>
+        <h2 class="section-title">How AI runs <em>in your browser</em></h2>
         <p class="how-description">Choose a model and ThinkHere loads the software that runs it.
           Each runtime can use WebGPU to process your prompts on your own device.</p>
 
@@ -614,7 +614,7 @@
               <li>Model must be specifically compiled for MLC</li>
             </ul>
             <p class="arch-label">Used by</p>
-            <p>SmolLM2 1.7B, Mistral 7B, Llama 3.2 1B</p>
+            <p>SmolLM2 1.7B, Mistral 7B and Llama 3.2 1B</p>
           </div>
           <div class="arch-card">
             <h4>Transformers.js + ONNX Runtime Web</h4>
@@ -648,6 +648,15 @@
             </ul>
             <p class="arch-label">Used by</p>
             <p>ThinkHere Mini and Compact, Gemma 4 E2B and E4B, and Qwen3.5 0.8B, 2B and 4B</p>
+          </div>
+          <div class="arch-card arch-students">
+            <h4>Coming next · Inkling 2 Mini on WebGPU</h4>
+            <p>This text model uses a dedicated WebGPU engine. Your browser verifies the 7.23 GB download
+              one file at a time, saves it in private browser storage and loads the model on your GPU.
+              The prompt and reply share 4,096 tokens.</p>
+            <p>Use it for short questions and structured output on a desktop with ample GPU memory.
+              Long passages can take minutes. <a href="guide.html#inkling-2-mini">Check device requirements</a>
+              or <a href="benchmarks.html#inkling-2-mini">compare Inkling with Gemma</a>.</p>
           </div>
           <div class="arch-card arch-students">
             <h4>How we trained ThinkHere Mini and Compact</h4>
