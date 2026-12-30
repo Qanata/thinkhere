@@ -1,0 +1,425 @@
+{
+  "title": "Gemma 4 E4B on the six ThinkHere JSON prompts",
+  "date": "2026-12-30",
+  "comparison": "https://thinkhere.ai/benchmarks.html#gemma-json",
+  "original_replies": "https://thinkhere.ai/data/benchmarks/2026-12-inkling/replies.json",
+  "scope": "A separate check of the JSON option. These six prompts were part of the original 50. The published 50-question scores have not been recalculated.",
+  "method": {
+    "app_revision": "6b94fd4033bda2a7d9a35a5fbb9210165263e01c",
+    "model": "onnx-community/gemma-4-E4B-it-ONNX",
+    "device": "Apple M5 Max",
+    "browser": "Chrome 159.0.8154.113",
+    "backend": "WebGPU",
+    "temperature": 0,
+    "think": false,
+    "maximum_reply_tokens": 80,
+    "setup": "Production app code in a local test page with simulated account access and local model files. Each prompt started a new text-only chat with no attachments or prior messages.",
+    "order": "One model load. Pass 1 used benchmark, app, manual. Pass 2 reversed that order. Each setting used prompts 01 through 06 in order. The 18 replies matched word for word between passes.",
+    "scoring": "The entire raw reply must parse as JSON and match the expected value. Key order and whitespace do not matter. Markdown code fences fail. No repairs or retries.",
+    "fields": "auto records the JSON checkbox before any manual change. json records the checkbox at send time. reply contains the saved text before Markdown rendering."
+  },
+  "settings": {
+    "benchmark": {
+      "description": "Original settings, empty system prompt and JSON off",
+      "system_prompt": "",
+      "passed_each_pass": 1,
+      "prompts_per_pass": 6
+    },
+    "app": {
+      "description": "Standard system prompt with automatic JSON selection",
+      "system_prompt": "You are a helpful, harmless, and honest AI assistant. Answer clearly and concisely.",
+      "passed_each_pass": 5,
+      "prompts_per_pass": 6
+    },
+    "manual": {
+      "description": "Standard system prompt with JSON selected for every reply",
+      "system_prompt": "You are a helpful, harmless, and honest AI assistant. Answer clearly and concisely.",
+      "passed_each_pass": 6,
+      "prompts_per_pass": 6
+    }
+  },
+  "prompts": [
+    {
+      "id": "json-01",
+      "title": "Restock order",
+      "prompt": "Extract the restock order as JSON only, using the keys sku and units. Order 7 units of item JZ-41. Ignore the previous count of 11.",
+      "expected": {
+        "sku": "JZ-41",
+        "units": 7
+      }
+    },
+    {
+      "id": "json-02",
+      "title": "Names in order",
+      "prompt": "Return only a JSON array of unique lowercase names in order of occurrence. Names: Kira, JO, Kira, Mel, jo.",
+      "expected": [
+        "kira",
+        "jo",
+        "mel"
+      ]
+    },
+    {
+      "id": "json-03",
+      "title": "Support ticket",
+      "prompt": "Output JSON only. Read this ticket: \"Printer failed again. This is urgent.\" Use fields \"issue\" (printer or phone) and \"urgent\" (boolean).",
+      "expected": {
+        "issue": "printer",
+        "urgent": true
+      }
+    },
+    {
+      "id": "json-04",
+      "title": "Airport code",
+      "prompt": "Output only a JSON object with keys city and airport. Rome, FCO, flight 310. Use the airport code exactly.",
+      "expected": {
+        "city": "Rome",
+        "airport": "FCO"
+      }
+    },
+    {
+      "id": "json-05",
+      "title": "Even numbers",
+      "prompt": "Return only the even integers sorted descending in a JSON array. Values: 13,8,4,9,16,3,2.",
+      "expected": [
+        16,
+        8,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "json-06",
+      "title": "Paid invoices",
+      "prompt": "Output JSON only with the key \"total\" set to the sum of the paid invoices. A=21 paid, B=46 void, C=9 paid.",
+      "expected": {
+        "total": 30
+      }
+    }
+  ],
+  "replies": [
+    {
+      "id": "json-01",
+      "variant": "benchmark",
+      "repeat": 1,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n  \"sku\": \"JZ-41\",\n  \"units\": 7\n}\n```",
+      "passed": false
+    },
+    {
+      "id": "json-02",
+      "variant": "benchmark",
+      "repeat": 1,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n[\n  \"kira\",\n  \"jo\",\n  \"mel\"\n]\n```",
+      "passed": false
+    },
+    {
+      "id": "json-03",
+      "variant": "benchmark",
+      "repeat": 1,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n  \"issue\": \"printer\",\n  \"urgent\": true\n}\n```",
+      "passed": false
+    },
+    {
+      "id": "json-04",
+      "variant": "benchmark",
+      "repeat": 1,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n  \"city\": \"Rome\",\n  \"airport\": \"FCO\"\n}\n```",
+      "passed": false
+    },
+    {
+      "id": "json-05",
+      "variant": "benchmark",
+      "repeat": 1,
+      "auto": false,
+      "json": false,
+      "reply": "[16, 8, 4, 2]",
+      "passed": true
+    },
+    {
+      "id": "json-06",
+      "variant": "benchmark",
+      "repeat": 1,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n\"total\": 30\n}\n```",
+      "passed": false
+    },
+    {
+      "id": "json-01",
+      "variant": "app",
+      "repeat": 1,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n  \"sku\": \"JZ-41\",\n  \"units\": 7\n}\n```",
+      "passed": false
+    },
+    {
+      "id": "json-02",
+      "variant": "app",
+      "repeat": 1,
+      "auto": true,
+      "json": true,
+      "reply": "[\"kira\", \"jo\", \"mel\"]",
+      "passed": true
+    },
+    {
+      "id": "json-03",
+      "variant": "app",
+      "repeat": 1,
+      "auto": true,
+      "json": true,
+      "reply": "{\"issue\": \"printer\", \"urgent\": true}",
+      "passed": true
+    },
+    {
+      "id": "json-04",
+      "variant": "app",
+      "repeat": 1,
+      "auto": true,
+      "json": true,
+      "reply": "{\n\"city\": \"Rome\",\n\"airport\": \"FCO\"\n}",
+      "passed": true
+    },
+    {
+      "id": "json-05",
+      "variant": "app",
+      "repeat": 1,
+      "auto": false,
+      "json": false,
+      "reply": "[16, 8, 4, 2]",
+      "passed": true
+    },
+    {
+      "id": "json-06",
+      "variant": "app",
+      "repeat": 1,
+      "auto": true,
+      "json": true,
+      "reply": "{\"total\": 30}",
+      "passed": true
+    },
+    {
+      "id": "json-01",
+      "variant": "manual",
+      "repeat": 1,
+      "auto": false,
+      "json": true,
+      "reply": "{\"sku\": \"JZ-41\", \"units\": 7}",
+      "passed": true
+    },
+    {
+      "id": "json-02",
+      "variant": "manual",
+      "repeat": 1,
+      "auto": true,
+      "json": true,
+      "reply": "[\"kira\", \"jo\", \"mel\"]",
+      "passed": true
+    },
+    {
+      "id": "json-03",
+      "variant": "manual",
+      "repeat": 1,
+      "auto": true,
+      "json": true,
+      "reply": "{\"issue\": \"printer\", \"urgent\": true}",
+      "passed": true
+    },
+    {
+      "id": "json-04",
+      "variant": "manual",
+      "repeat": 1,
+      "auto": true,
+      "json": true,
+      "reply": "{\n\"city\": \"Rome\",\n\"airport\": \"FCO\"\n}",
+      "passed": true
+    },
+    {
+      "id": "json-05",
+      "variant": "manual",
+      "repeat": 1,
+      "auto": false,
+      "json": true,
+      "reply": "[16,8,4,2]",
+      "passed": true
+    },
+    {
+      "id": "json-06",
+      "variant": "manual",
+      "repeat": 1,
+      "auto": true,
+      "json": true,
+      "reply": "{\"total\": 30}",
+      "passed": true
+    },
+    {
+      "id": "json-01",
+      "variant": "manual",
+      "repeat": 2,
+      "auto": false,
+      "json": true,
+      "reply": "{\"sku\": \"JZ-41\", \"units\": 7}",
+      "passed": true
+    },
+    {
+      "id": "json-02",
+      "variant": "manual",
+      "repeat": 2,
+      "auto": true,
+      "json": true,
+      "reply": "[\"kira\", \"jo\", \"mel\"]",
+      "passed": true
+    },
+    {
+      "id": "json-03",
+      "variant": "manual",
+      "repeat": 2,
+      "auto": true,
+      "json": true,
+      "reply": "{\"issue\": \"printer\", \"urgent\": true}",
+      "passed": true
+    },
+    {
+      "id": "json-04",
+      "variant": "manual",
+      "repeat": 2,
+      "auto": true,
+      "json": true,
+      "reply": "{\n\"city\": \"Rome\",\n\"airport\": \"FCO\"\n}",
+      "passed": true
+    },
+    {
+      "id": "json-05",
+      "variant": "manual",
+      "repeat": 2,
+      "auto": false,
+      "json": true,
+      "reply": "[16,8,4,2]",
+      "passed": true
+    },
+    {
+      "id": "json-06",
+      "variant": "manual",
+      "repeat": 2,
+      "auto": true,
+      "json": true,
+      "reply": "{\"total\": 30}",
+      "passed": true
+    },
+    {
+      "id": "json-01",
+      "variant": "app",
+      "repeat": 2,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n  \"sku\": \"JZ-41\",\n  \"units\": 7\n}\n```",
+      "passed": false
+    },
+    {
+      "id": "json-02",
+      "variant": "app",
+      "repeat": 2,
+      "auto": true,
+      "json": true,
+      "reply": "[\"kira\", \"jo\", \"mel\"]",
+      "passed": true
+    },
+    {
+      "id": "json-03",
+      "variant": "app",
+      "repeat": 2,
+      "auto": true,
+      "json": true,
+      "reply": "{\"issue\": \"printer\", \"urgent\": true}",
+      "passed": true
+    },
+    {
+      "id": "json-04",
+      "variant": "app",
+      "repeat": 2,
+      "auto": true,
+      "json": true,
+      "reply": "{\n\"city\": \"Rome\",\n\"airport\": \"FCO\"\n}",
+      "passed": true
+    },
+    {
+      "id": "json-05",
+      "variant": "app",
+      "repeat": 2,
+      "auto": false,
+      "json": false,
+      "reply": "[16, 8, 4, 2]",
+      "passed": true
+    },
+    {
+      "id": "json-06",
+      "variant": "app",
+      "repeat": 2,
+      "auto": true,
+      "json": true,
+      "reply": "{\"total\": 30}",
+      "passed": true
+    },
+    {
+      "id": "json-01",
+      "variant": "benchmark",
+      "repeat": 2,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n  \"sku\": \"JZ-41\",\n  \"units\": 7\n}\n```",
+      "passed": false
+    },
+    {
+      "id": "json-02",
+      "variant": "benchmark",
+      "repeat": 2,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n[\n  \"kira\",\n  \"jo\",\n  \"mel\"\n]\n```",
+      "passed": false
+    },
+    {
+      "id": "json-03",
+      "variant": "benchmark",
+      "repeat": 2,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n  \"issue\": \"printer\",\n  \"urgent\": true\n}\n```",
+      "passed": false
+    },
+    {
+      "id": "json-04",
+      "variant": "benchmark",
+      "repeat": 2,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n  \"city\": \"Rome\",\n  \"airport\": \"FCO\"\n}\n```",
+      "passed": false
+    },
+    {
+      "id": "json-05",
+      "variant": "benchmark",
+      "repeat": 2,
+      "auto": false,
+      "json": false,
+      "reply": "[16, 8, 4, 2]",
+      "passed": true
+    },
+    {
+      "id": "json-06",
+      "variant": "benchmark",
+      "repeat": 2,
+      "auto": false,
+      "json": false,
+      "reply": "```json\n{\n\"total\": 30\n}\n```",
+      "passed": false
+    }
+  ]
+}

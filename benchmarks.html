@@ -16,7 +16,7 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Inkling 2 Mini passed six JSON tests and completed five of eight everyday tasks. Gemma 4 E4B passed one JSON test and completed six everyday tasks. Separate Chrome runs on the same M5 Max.">
+  <meta property="og:image:alt" content="In the original comparison, Inkling 2 Mini passed six JSON tests and completed five of eight everyday tasks. Gemma 4 E4B passed one JSON test and completed six everyday tasks. Separate Chrome runs on the same M5 Max.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=DM+Mono:wght@400;500&amp;display=swap">
   <link rel="stylesheet" href="css/style.css?v=60993b1a46a9">
@@ -362,7 +362,7 @@
           <tr><th scope="row">First text</th><td>2.20 s</td><td>110 ms</td></tr>
           <tr><th scope="row">Long passage</th><td>100.30 s</td><td>1.77 s</td></tr>
           <tr><th scope="row">Core text</th><td>31/50</td><td>27/50</td></tr>
-          <tr><th scope="row">Ready-to-use JSON</th><td>6/6</td><td>1/6</td></tr>
+          <tr><th scope="row">JSON in original test</th><td>6/6</td><td>1/6</td></tr>
           <tr><th scope="row">Core excluding JSON</th><td>25/44</td><td>26/44</td></tr>
           <tr><th scope="row">Logic puzzles</th><td>1/6</td><td>2/6</td></tr>
           <tr><th scope="row">ARC science</th><td>58/64</td><td>58/64</td></tr>
@@ -372,7 +372,9 @@
         </tbody>
       </table>
       <p class="small" id="ink-note">Median wait for the first words across 18 writing trials and, separately, three lookups in the same long text. The passage used 1,923 tokens for Inkling and 1,948 for Gemma. We ran the models on the same Mac in different Chrome versions. JSON and logic are part of the 50 core tests.</p>
-      <p><strong>JSON gave Inkling its lead.</strong> On the other 44 core questions, Gemma led by one. Both got 22 of those right. Inkling alone solved three and Gemma alone solved four. Inkling scored 31, 33 and 33 out of 50 in three sessions. It passed all six JSON checks each time. <a href="data/benchmarks/2026-12-inkling/paired-text.csv" download>Compare scores by question (CSV)</a>.</p>
+      <p><strong>JSON gave Inkling its lead in the original tests.</strong> On the other 44 core questions, Gemma led by one. Both got 22 of those right. Inkling alone solved three and Gemma alone solved four. Inkling scored 31, 33 and 33 out of 50 in three sessions. It passed all six JSON checks each time. <a href="data/benchmarks/2026-12-inkling/paired-text.csv" download>Compare scores by question (CSV)</a>.</p>
+      <p id="gemma-json"><strong>What changes with Gemma’s JSON option?</strong> On 30 December 2026 we ran the same six prompts again. Gemma passed <strong>1/6</strong> with the original settings, <strong>5/6</strong> with the standard system prompt and automatic JSON selection, and <strong>6/6</strong> with JSON on for every reply. With automatic selection, only the <a href="#json-example">restock order</a> failed. Gemma got the values right but wrapped them in a Markdown code block.</p>
+      <p class="small">We used Chrome 159 on the same Mac, with Think off, temperature zero and an 80-token reply limit. Two passes in one session gave identical answers. We kept the original 50-question scores above. <a href="data/benchmarks/2026-12-30/gemma-json.json" download>Download all 36 replies and settings (JSON)</a>.</p>
       <details id="inkling-repeats">
         <summary>Did Inkling give the same answers after a reload?</summary>
         <p>After a short-context pilot scored 32/50 and the release scored 31/50, we repeated the 50 core questions and eight everyday tasks twice more. All three sessions below used the app’s 4,096-token setting and always chose the highest-scoring next token. We still saw variations in the replies. The first session supplies the scores above.</p>
@@ -388,7 +390,7 @@
       </details>
       <details id="json-example">
         <summary>Compare the original replies on all 14 JSON and everyday prompts</summary>
-        <p class="small">Read the answers as the models wrote them. We kept Markdown and any unfinished sentences. Each prompt had the same reply limit for all three models.</p>
+        <p class="small">Read the answers as the models wrote them. We kept Markdown and any unfinished sentences. Each prompt had the same reply limit for all three models. <a href="#gemma-json">See how Gemma did with JSON on</a>.</p>
         <div class="controls reply-controls" id="reply-controls" hidden>
           <label>Example
             <select id="reply-choice">
