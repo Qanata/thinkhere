@@ -8,7 +8,7 @@ Your device processes your prompts and images locally. Try SmolLM2 on the public
 
 ThinkHere downloads and runs open-source language models directly in your browser using WebGPU for GPU-accelerated inference. Your browser can reuse downloaded files on later visits.
 
-The next ThinkHere release uses three chat runtimes.
+ThinkHere uses three chat runtimes.
 
 - **WebLLM + MLC** runs SmolLM2 and Llama.
 - **Inkling 2 Mini** uses a [dedicated WebGPU engine](https://huggingface.co/spaces/scasella91/Inkling-2-Mini-WebGPU-Studio/tree/5bed7b80adf67ec585dbbcc87a86419ec7df4056) and verified, versioned downloads in the origin private file system.
@@ -17,9 +17,7 @@ The next ThinkHere release uses three chat runtimes.
 The public demo and the signed-in app serve model files from `cdn.thinkhere.ai` on Cloudflare R2.
 Hugging Face links below open the public model cards.
 
-### Models in the next release
-
-Inkling 2 Mini replaces Mistral 7B in the next signed-in app update. The [current comparison](https://thinkhere.ai/data/benchmarks/2026-12/ThinkHere-model-comparison.pdf) still includes Mistral.
+### Available models
 
 [Compare all ten models](https://thinkhere.ai/benchmarks.html) by download size, time to first text and task performance. The comparison runs without WebGPU and makes no model requests. The [scoring guide](https://thinkhere.ai/data/benchmarks/2026-12-inkling/protocol.txt) describes the browser tests, including the separate search and speech results.
 
@@ -38,7 +36,7 @@ Inkling 2 Mini replaces Mistral 7B in the next signed-in app update. The [curren
 
 ### Inkling 2 Mini
 
-The next release uses the GT-VQ4D High-IQ v2 text export by scasella91 with Full GPU residency and 4-bit GT-KV. The 4,096-token window includes input and output. The browser allocated about 6.8 GiB of GPU buffers on our test Mac, excluding other memory. [See the comparison](https://thinkhere.ai/benchmarks.html#inkling-2-mini) and [Apache 2.0 licence](https://www.apache.org/licenses/LICENSE-2.0). After the switch, users can remove an old Mistral 7B download through Manage cached data without clearing chats.
+The app uses the GT-VQ4D High-IQ v2 text export by scasella91 with Full GPU residency and 4-bit GT-KV. The 4,096-token window includes input and output. The browser allocated about 6.8 GiB of GPU buffers on our test Mac, excluding other memory. [See the comparison](https://thinkhere.ai/benchmarks.html#inkling-2-mini) and [Apache 2.0 licence](https://www.apache.org/licenses/LICENSE-2.0). Users can remove a retired Mistral 7B download through Manage cached data without clearing chats.
 
 ### How Mini and Compact were distilled
 

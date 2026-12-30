@@ -154,8 +154,8 @@
           <span class="section-number">04 — How It Works</span>
           <h2 class="section-heading">Browser-Based Local AI</h2>
           <span class="sub-label">4.1 — Local inference</span>
-          <p class="body">ThinkHere runs chat models in your browser using WebGPU. WebLLM runs SmolLM2, Llama and Mistral,
-            Transformers.js runs the image-capable models, and the upcoming Inkling 2 Mini uses its own WebGPU engine.
+          <p class="body">ThinkHere runs chat models in your browser using WebGPU. WebLLM runs SmolLM2 and Llama,
+            Transformers.js runs the image-capable models, and Inkling 2 Mini uses its own WebGPU engine.
             Your browser downloads the chosen model and stores it in Cache Storage or its private file system.
             Your device generates responses locally. No network request carries your conversation to a server during inference.</p>
           <span class="sub-label">4.2 — Your conversations</span>
@@ -199,9 +199,9 @@
           <p class="body">Because ThinkHere runs on your local hardware, your device must meet minimum requirements:</p>
           <ul class="doc-list">
             <li>Use a current browser with WebGPU and 16-bit shaders (shader-f16).</li>
-            <li>Allow space for your chosen download, from about 700 MB to 5.2 GB.</li>
+            <li>Allow space for your chosen download, from about 700 MB to 7.23 GB.</li>
             <li>Allow at least 4 GB of RAM for SmolLM2. Larger models require more.</li>
-            <li>The upcoming Inkling 2 Mini requires desktop WebGPU, private file storage and enough GPU memory.
+            <li>Inkling 2 Mini requires desktop WebGPU, private file storage and enough GPU memory.
               Our test used about 6.8 GiB of GPU buffers in addition to browser overhead.</li>
             <li>Best experience: desktop or laptop with a dedicated or integrated GPU</li>
             <li>iPhone: not currently supported due to iOS memory constraints</li>
